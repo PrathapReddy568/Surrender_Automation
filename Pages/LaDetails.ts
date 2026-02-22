@@ -132,6 +132,7 @@ async LaDetailFn(LaFName:string,LaMName:string,LaLName:string,LaDOB:string,LaFat
     await this.Nationality.click();
     await this.Nationality1.click();
     await this.Next.click();
+    await console.log("git log");
     
 }
 }
