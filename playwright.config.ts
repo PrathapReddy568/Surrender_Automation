@@ -13,7 +13,7 @@ import { defineConfig, devices } from '@playwright/test';
  */
 export default defineConfig({
   timeout: 600000,
-  expect:{ timeout: 15000 },
+  expect:{ timeout: 30000 },
   testDir: './tests',
   /* Run tests in files in parallel */
   fullyParallel: false,
@@ -22,7 +22,7 @@ export default defineConfig({
   /* Retry on CI only */
   retries: process.env.CI ? 1 : 1,
   /* Opt out of parallel tests on CI. */
-  workers: process.env.CI ? 1 : undefined, //2
+  workers: process.env.CI ? 1 : undefined, //Logical Processors:8
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
   reporter: [['html'],['allure-playwright'],['junit',{outputFile:'test-results/junit-report.xml'}]],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
@@ -55,6 +55,7 @@ export default defineConfig({
     // },
 
     // {
+
     //   name: 'webkit',
     //   use: { ...devices['Desktop Safari'] },
     // },

@@ -49,6 +49,7 @@ export class OtherDetails {
     this.Next=this.OtherDetail.getByText('Next',{exact:true});
 }
     async OtherDetailFn(category:any,FatherName:any,FatherAge:any,MotherName:any,MotherAge:any){
+        await this.OtherDetail.waitForTimeout(3000);
         await this.OtherQ1.click();
         await this.OtherQ2.click();
         await this.OtherQ3.click();

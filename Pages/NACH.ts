@@ -76,24 +76,25 @@ export class NACHcls{
         if(category?.trim().toUpperCase()!="POS"){
         const FrtPageUpload= path.join(__dirname,'..','TestData','Photo.jpg'); // FrontPage
         await this.FrtPage.setInputFiles(FrtPageUpload);
-        await this.Nach.waitForTimeout(2000);
+        await this.Nach.waitForTimeout(3000);
         const BackPageUpload=path.join(__dirname,"../Testdata/Photo1.jpg")// BackPage
         await this.BackPage.setInputFiles(BackPageUpload);
-        await this.Nach.waitForTimeout(2000);
+        await this.Nach.waitForTimeout(3000);
         const bnkUpload = path.join(__dirname,'..','TestData','photo2.jpg');//Bank Proof
         await this.bnkBook.setInputFiles(bnkUpload);
-        
+        await this.Nach.waitForTimeout(3000);
     }else{
         const FrtPageUpload= path.join(__dirname,'..','TestData','Photo.jpg'); // FrontPage
         await this.FrnPagePOS.setInputFiles(FrtPageUpload);
-        await this.Nach.waitForTimeout(2000);
+        await this.Nach.waitForTimeout(3000);
         const BackPageUpload=path.join(__dirname,"../Testdata/Photo1.jpg")// BackPage
         await this.BackPagePOS.setInputFiles(BackPageUpload);
-        await this.Nach.waitForTimeout(2000);
+        await this.Nach.waitForTimeout(3000);
         const bnkUpload = path.join(__dirname,'..','TestData','photo2.jpg');//Bank Proof
-        await this.bnkBookPOS.setInputFiles(bnkUpload);   
+        await this.bnkBookPOS.setInputFiles(bnkUpload);  
+        await this.Nach.waitForTimeout(3000);
     }
-        await this.Nach.waitForTimeout(2000);
+        await this.Nach.waitForTimeout(3000);
         await this.NEXT.click();
 
     }

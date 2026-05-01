@@ -1,5 +1,0 @@
-"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","342423","ProposalNavigation1","chromium","2026-02-18","passed","2026-02-18","ProposalJourney","TestWF.spec.ts","",""
-"","0","ProposalNavigation4","chromium","2026-02-18","skipped","2026-02-18","ProposalJourney","TestWF.spec.ts","",""
-"","182767","ProposalNavigation2","chromium","2026-02-18","passed","2026-02-18","ProposalJourney","TestWF.spec.ts","",""
-"","251320","ProposalNavigation3","chromium","2026-02-18","failed","2026-02-18","ProposalJourney","TestWF.spec.ts","",""

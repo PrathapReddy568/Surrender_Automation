@@ -8,7 +8,9 @@
     "End2End": "npx playwright test tests/TestWF.spec.ts",
     "RetestFailCases": "npx playwright test --last-failed",
     "ExecuteWithTrace": "npx playwright test tests/TestWF.spec.ts --trace on",
-    "Report": "npx playwright show -report"
+    "Report": "npx playwright show -report",
+    "test": "playwright test",
+    "allure": "allure serve allure-results"
   },
   "keywords": [],
   "author": "",

@@ -9,6 +9,8 @@ Source: Page
     Next: any;
     SourceConfirm: any;
     sourceCode2: any;
+    sourceCode3: any;
+   sourceCode4: any;
 
 
 
@@ -20,6 +22,8 @@ this.SourceBy1=this.Source.getByText('Direct',{exact:true});
 this.sourceCode=this.Source.locator("//div[@name='SourceCode1']");
 this.sourceCode2=this.Source.getByText('M04139-MAYUR BAROT',{exact:true});
 this.sourceCode1=this.Source.getByText('J02076-JEET YOGESH KANSARA	',{exact:true});
+this.sourceCode3=this.Source.getByText('S12250-SATYARANJAN BEHERA',{exact:true});
+this.sourceCode4=this.Source.getByText('A07116-ARTI AKASH THITE	',{exact:true});
 this.Next=this.Source.getByText('Next',{exact:true});
 this.SourceConfirm=this.Source.locator("(//button[@type='button'])[6]");
 
@@ -29,12 +33,21 @@ async SourcePageFn(UserID:string){
    await this.SourceBy.click();
    await this.SourceBy1.click();
    await this.sourceCode.click();
-   if(UserID=="M04139"){
+//Switch statement is used to select the Source code.
+switch (UserID) {
+  case "M04139":
     await this.sourceCode2.click();
-   }else{
-//User ID==J02076
-   await this.sourceCode1.click();
-   }
+    break;
+  case "J02076":
+    await this.sourceCode1.click();
+    break;
+  case "S12250":
+    await this.sourceCode3.click();
+    break;
+  default:
+   //A07116
+    await this.sourceCode4.click();
+}
    await this.Next.click(); 
    await this.SourceConfirm.click();
    

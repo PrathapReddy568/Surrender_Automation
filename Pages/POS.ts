@@ -34,6 +34,12 @@ Plandetail
     BINo: any;
     BIYes: any;
     BIDownloaded: any;
+    AIPMat: import("playwright-core").Locator;
+    AIPDeath: import("playwright-core").Locator;
+    AIPDeath1: import("playwright-core").Locator;
+    AIPDeathFreq: import("playwright-core").Locator;
+    AIP_PT: import("playwright-core").Locator;
+    AIP_PPT: import("playwright-core").Locator;
     
 constructor(page:Page){
 this.Plandetail=page;
@@ -67,6 +73,13 @@ this.Next=this.Plandetail.getByText('Next',{exact:true});
 this.BINo=this.Plandetail.locator("//div[@class='BI_mainModal_footer']//child::div[@class='outline']/button");
 this.BIYes=this.Plandetail.locator("//div[@class='BI_mainModal_footer']//child::div[@class='Custom_button']/button");
 this.BIDownloaded=this.Plandetail.locator("//div[@class='Bi_Confirm_Modal_btn']//button[@type='button']");
+//AIP V06 POS locators
+this.AIPMat=this.Plandetail.getByText('Assured Income-Installments',{exact:true}).first();
+this.AIPDeath=this.Plandetail.getByText('Assured Income-Installments',{exact:true}).last();
+this.AIPDeath1=this.Plandetail.locator("//div[@name='DeathPayoutMode']");
+this.AIPDeathFreq=this.Plandetail.locator("div[title='Yearly'] div[class='ant-select-item-option-content']")
+this.AIP_PT=this.Plandetail.locator("//div[@class='ant-select-item-option-content'][normalize-space()='10']")
+this.AIP_PPT=this.Plandetail.locator("//div[@class='ant-select-item ant-select-item-option ant-select-item-option-active']//div[@class='ant-select-item-option-content'][normalize-space()='10']")
 
 }
 //Creating the mathod for getting the planName locator & returing the same
@@ -96,6 +109,39 @@ async POS_SL(PLANname:string,BI:string,PremiumAmt:number,Sno:number){// passing 
     await this.SL_PT.click();
     await this.PPT.click();
     await this.SL_PPT.click();
+    await this.PremiumAmt.fill(String(PremiumAmt));
+    await this.PlanValidate.click();
+    await expect(this.PlanValidateAssertion).toBeVisible({timeout:30000});
+    await this.Calculate.click();
+    await expect(this.calcAssertion).toBeVisible({timeout:30000});
+    await this.Next.click();
+    const BI_Yes= this.BIYes;
+    const BI_No = this.BINo;
+    const BI_downloaded = this.BIDownloaded;
+    await BI_Download.Bi_download(this.Plandetail,BI,PLANname,Sno,BI_Yes,BI_No,BI_downloaded);
+
+}
+async POS_AIP(PLANname:string,BI:string,PremiumAmt:number,Sno:number){// passing the PlanName as argument from excel file.
+    const plan = this.getPLanLocator(PLANname); //Storing the planLocator into plan variable
+    await plan.click();
+    await this.AgeProof.click();
+    await this.AgeProof1.click();
+    await this.LifeCover.click();
+    await this.LifeCover1.click();
+    await this.MatBenefit.click();
+    await this.AIPMat.click();
+    await this.MatPayOut.click();
+    await this.MatPayFreq.click();
+    await this.deathBenOpt.click();
+    await this.AIPDeath.click();
+    await this.AIPDeath1.click();
+    await this.AIPDeathFreq.click();
+    await this.PremiumFreq.click();
+    await this.SL_PremFreq.click();
+    await this.PT.click();
+    await this.AIP_PT.click();
+    await this.PPT.click();
+    await this.AIP_PPT.click();
     await this.PremiumAmt.fill(String(PremiumAmt));
     await this.PlanValidate.click();
     await expect(this.PlanValidateAssertion).toBeVisible({timeout:30000});
