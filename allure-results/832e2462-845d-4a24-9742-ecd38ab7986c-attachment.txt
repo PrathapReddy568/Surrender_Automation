@@ -1,0 +1,5 @@
+URL: blob:https://slicuatg.shriramlife.in/5d398c04-e424-430c-b2de-fcbffbad2010
+pdf-viewer: 0
+embed: 1
+#save: 0
+#download: 0

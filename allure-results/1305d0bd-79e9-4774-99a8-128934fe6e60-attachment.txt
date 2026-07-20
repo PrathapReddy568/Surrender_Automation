@@ -1,0 +1,25 @@
+Logged in to DO user
+false
+Entered ULIP loop in surrender tracker
+Surrender Value card opened
+Surrender policy data captured
+Promise { <pending> }
+{ 'Eligible Surrender Value': '90650.19' }
+{ 'Eligible Surrender Value': '90650.19', 'Surrender Charges': '1000' }
+{
+  'Eligible Surrender Value': '90650.19',
+  'Surrender Charges': '1000',
+  'GST On Surrender Charges': '180'
+}
+{
+  'Eligible Surrender Value': '90650.19',
+  'Surrender Charges': '1000',
+  'GST On Surrender Charges': '180',
+  'Securities Transaction Tax': '0.9065019'
+}
+{
+  'Eligible Surrender Value': '90650.19',
+  'Surrender Charges': '1000',
+  'GST On Surrender Charges': '180',
+  'Securities Transaction Tax': '0.9065019'
+}

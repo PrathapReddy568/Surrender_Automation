@@ -1,0 +1,44 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e5]:
+        - img "Shriram Life Insurance" [ref=e7]
+        - generic [ref=e9]: Service Helpdesk - 1800-103-6116
+    - generic [ref=e14]:
+      - img [ref=e17]
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - paragraph [ref=e22] [cursor=pointer]: Policy Details
+          - generic [ref=e23]:
+            - paragraph [ref=e25] [cursor=pointer]: Personal Details
+            - generic [ref=e28]:
+              - generic [ref=e30]:
+                - combobox [ref=e31]:
+                  - option "Select" [selected]
+                  - option "Single"
+                  - option "Married"
+                  - option "Divorced"
+                  - option "Widowed"
+                - generic: Marital Status at the Time of Demise
+              - generic [ref=e33]:
+                - textbox [ref=e34]:
+                  - /placeholder: " "
+                - generic: Name of the last employer
+              - generic [ref=e36]:
+                - textbox [ref=e37]:
+                  - /placeholder: " "
+                - generic: Last Occupation
+              - generic [ref=e39]:
+                - textbox [ref=e40]:
+                  - /placeholder: " "
+                - generic: Alternate number (if any)
+          - paragraph [ref=e43] [cursor=pointer]: Other Details
+        - generic [ref=e45]:
+          - button "Back" [ref=e47] [cursor=pointer]
+          - button "Proceed" [ref=e49] [cursor=pointer]
+      - text:  
+  - generic [ref=e50]: Branch/Area/Location
+```

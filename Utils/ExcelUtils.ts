@@ -25,16 +25,20 @@ export class ExcelUtils {
 
       // Step 3: Date formatting logic (UNCHANGED)
       cleanedData.forEach((row: any) => {
-        if (typeof row.LaDOB === 'number') {
-          row.LaDOB = xlsx.SSF.format("dd-mm-yyyy", row.LaDOB);
+        if (typeof row.FromDt === 'number') {
+          row.FromDt = xlsx.SSF.format("dd-mm-yyyy", row.FromDt);
         }
 
-        if (typeof row.NomineeDOB === 'number') {
-          row.NomineeDOB = xlsx.SSF.format("dd-mm-yyyy", row.NomineeDOB);
+        if (typeof row.Todate === 'number') {
+          row.Todate = xlsx.SSF.format("dd-mm-yyyy", row.Todate);
         }
+        if(typeof row.SelectMonth === 'number'){
+          row.SelectMonth = xlsx.SSF.format("mmm-yyyy", row.SelectMonth);
+        }
+  
       });
 
-      //console.log(cleanedData); 
+      //console.log(cleanedData);  // to verify data is reading
       return cleanedData;
 
     } catch (error) {
@@ -44,37 +48,3 @@ export class ExcelUtils {
     }
   }
 }
-
-
-// import xlsx from 'xlsx'
-// export class ExcelUtils{
-    
-//     static GetExcelData(FilePath:string,SheetName:string){
-//         try{
-//           const workBook = xlsx.readFile(FilePath);
-//           const sheet = workBook.Sheets[SheetName]
-//           //Read RAW JSON
-//           const JsonData = xlsx.utils.sheet_to_json(sheet)
-          
-// JsonData.forEach((row:any)=>{
-//         if (typeof row.LaDOB==='number'){
-//     row.LaDOB=xlsx.SSF.format("dd-mm-yyyy",row.LaDOB)        
-//             }
-//         if(typeof row.NomineeDOB==='number'){
-//     row.NomineeDOB=xlsx.SSF.format("dd-mm-yyyy",row.NomineeDOB)        
-//         }
-//         }
-        
-//     );
-//     //console.log(JsonData); 
-//     return JsonData  
-          
-//         }catch(error){
-//             console.log("File Not found", FilePath);
-//             console.log(error);
-//         }
-
-//     }
-// }
-
-//ExcelUtils.GetExcelData("D:/FrameWorkPW/TestData/Data.xlsx","ScrutinyData");

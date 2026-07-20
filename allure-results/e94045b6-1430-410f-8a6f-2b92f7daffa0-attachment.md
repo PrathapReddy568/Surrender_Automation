@@ -1,0 +1,103 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e7]:
+        - heading "Payouts" [level=1] [ref=e9]
+        - link "🏠 Back to Dashboard" [ref=e12] [cursor=pointer]:
+          - /url: /UAT_Deployment/Dashboard/Index
+          - generic [ref=e13]: 🏠
+          - generic [ref=e14]: Back to Dashboard
+      - generic [ref=e17]:
+        - generic [ref=e18]: "An error occurred: Execution Timeout Expired. The timeout period elapsed prior to completion of the operation or the server is not responding. Operation cancelled by user. The statement has been terminated. The statement has been terminated. The statement has been terminated."
+        - generic [ref=e19]: Payout process started.
+        - generic [ref=e20]: Execution Timeout Expired. The timeout period elapsed prior to completion of the operation or the server is not responding. Operation cancelled by user. The statement has been terminated. The statement has been terminated. The statement has been terminated.
+        - generic [ref=e21]:
+          - generic [ref=e22]:
+            - generic [ref=e24]:
+              - generic [ref=e25]: DB Server
+              - combobox "DB Server" [ref=e26]:
+                - option "Select DB Server"
+                - option "10.6.3.61"
+                - option "10.6.3.62"
+                - option "10.6.3.63"
+                - option "10.6.2.144"
+                - option "10.6.2.175"
+                - option "10.6.2.244"
+                - option "10.6.2.151"
+                - option "10.6.2.20"
+                - option "10.6.2.227"
+                - option "10.6.2.3"
+                - option "10.6.3.64" [selected]
+                - option "10.6.2.167"
+                - option "10.6.3.65"
+            - generic [ref=e28]:
+              - generic [ref=e29]: Payout Option
+              - combobox "Payout Option" [ref=e30]:
+                - option "Select Payout Option"
+                - option "Maturity Basic"
+                - option "Survival Benefit"
+                - option "Bonus"
+                - option "Annuity Payouts"
+                - option "BatchID Generation" [selected]
+                - option "Payment entries for all payouts"
+                - option "Payment reversal entries for all payouts"
+                - option "SCB Reverse File Process"
+                - option "EFT File Generation"
+                - option "HDFC reverse feed upload"
+                - option "ECP-Due Generation V03"
+                - option "ECP-Due Generation V01 and V02"
+                - option "Periodic payments F & A movement overall job"
+            - generic [ref=e32]:
+              - generic [ref=e33]: Process Date
+              - textbox "Process Date" [ref=e34]
+          - button "Process Payout" [ref=e37] [cursor=pointer]
+        - generic [ref=e38]:
+          - generic [ref=e39]:
+            - heading "Execution Progress" [level=2] [ref=e40]
+            - generic [ref=e41]: Execution Timeout Expired. The timeout period elapsed prior to completion of the operation or the server is not responding. Operation cancelled by user. The statement has been terminated. The statement has been terminated. The statement has been terminated.
+          - generic [ref=e45]: 50%
+          - generic [ref=e46]:
+            - generic [ref=e47]:
+              - generic [ref=e48]: Run ID
+              - generic [ref=e49]: 56cfdfba-3af6-49b6-8548-9ae492278ef6
+            - generic [ref=e50]:
+              - generic [ref=e51]: Payout Option
+              - generic [ref=e52]: BatchID Generation
+            - generic [ref=e53]:
+              - generic [ref=e54]: DB Server
+              - generic [ref=e55]: 10.6.3.64\sql2022
+            - generic [ref=e56]:
+              - generic [ref=e57]: Status
+              - generic [ref=e59]: Failed
+          - table [ref=e61]:
+            - rowgroup [ref=e62]:
+              - row "Step Type Process Status Message Completed At" [ref=e63]:
+                - columnheader "Step" [ref=e64]
+                - columnheader "Type" [ref=e65]
+                - columnheader "Process" [ref=e66]
+                - columnheader "Status" [ref=e67]
+                - columnheader "Message" [ref=e68]
+                - columnheader "Completed At" [ref=e69]
+            - rowgroup [ref=e70]:
+              - row "1 SQLJob EXEC shrilife..USP_SLSE_AutoPayout_PaymentProcess Completed Completed 2026-06-11 21:03:49" [ref=e71]:
+                - cell "1" [ref=e72]
+                - cell "SQLJob" [ref=e73]
+                - cell "EXEC shrilife..USP_SLSE_AutoPayout_PaymentProcess" [ref=e74]
+                - cell "Completed" [ref=e75]:
+                  - generic [ref=e76]: Completed
+                - cell "Completed" [ref=e77]
+                - cell "2026-06-11 21:03:49" [ref=e78]
+              - row "2 SQLJob EXEC shrilife..USP_SLSE_AutoBatchGeneration Failed Execution Timeout Expired. The timeout period elapsed prior to completion of the operation or the server is not responding. Operation cancelled by user. The statement has been terminated. The statement has been terminated. The statement has been terminated. 2026-06-11 21:04:19" [ref=e79]:
+                - cell "2" [ref=e80]
+                - cell "SQLJob" [ref=e81]
+                - cell "EXEC shrilife..USP_SLSE_AutoBatchGeneration" [ref=e82]
+                - cell "Failed" [ref=e83]:
+                  - generic [ref=e84]: Failed
+                - cell "Execution Timeout Expired. The timeout period elapsed prior to completion of the operation or the server is not responding. Operation cancelled by user. The statement has been terminated. The statement has been terminated. The statement has been terminated." [ref=e85]
+                - cell "2026-06-11 21:04:19" [ref=e86]
+    - separator [ref=e87]
+```

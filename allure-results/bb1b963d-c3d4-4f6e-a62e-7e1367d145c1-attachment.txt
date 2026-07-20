@@ -1,0 +1,1 @@
+locator('//tr[.//div[normalize-space()=\'Total Premium Paid\']]//div[contains(@class,\'col-7\')]').last()

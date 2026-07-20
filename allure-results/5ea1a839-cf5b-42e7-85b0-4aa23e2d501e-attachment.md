@@ -1,0 +1,286 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e7]:
+  - banner [ref=e9]:
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - button "menu" [ref=e13] [cursor=pointer]:
+          - img "menu" [ref=e15]:
+            - img [ref=e16]
+        - img "img" [ref=e19]
+      - generic [ref=e20]:
+        - paragraph [ref=e21]:
+          - img "Location" [ref=e22]
+          - generic [ref=e23]: Head Office
+        - link "HomeIcon" [ref=e24] [cursor=pointer]:
+          - /url: /ServiceExcellence/home
+          - img "HomeIcon" [ref=e25]
+        - link "NotificationIcon" [ref=e26] [cursor=pointer]:
+          - /url: "#"
+          - img "NotificationIcon" [ref=e27]
+        - link "UserIcon Hi BOLISETTY SREENIVASULU down" [ref=e32] [cursor=pointer]:
+          - /url: "#"
+          - img "UserIcon" [ref=e33]
+          - paragraph [ref=e35]: Hi BOLISETTY SREENIVASULU
+          - img "down" [ref=e36]:
+            - img [ref=e37]
+  - main [ref=e39]:
+    - generic [ref=e41]:
+      - generic [ref=e44]: F&A Payment Approval
+      - generic [ref=e45]:
+        - generic [ref=e46]:
+          - generic [ref=e48]:
+            - generic [ref=e50] [cursor=pointer]:
+              - generic [ref=e52]:
+                - combobox [ref=e54]
+                - generic "Surrender" [ref=e55]
+              - generic:
+                - img:
+                  - img
+            - generic: Payout Type*
+          - generic [ref=e57]:
+            - generic [ref=e60]:
+              - textbox [ref=e61]: 01-06-2026
+              - generic:
+                - img "calendar":
+                  - img
+              - button "close-circle" [ref=e62] [cursor=pointer]:
+                - img "close-circle" [ref=e63]:
+                  - img [ref=e64]
+            - generic: From Date
+          - generic [ref=e67]:
+            - generic [ref=e70]:
+              - textbox [ref=e71]: 03-07-2026
+              - generic:
+                - img "calendar":
+                  - img
+              - button "close-circle" [ref=e72] [cursor=pointer]:
+                - img "close-circle" [ref=e73]:
+                  - img [ref=e74]
+            - generic: To Date
+          - button "search Search" [ref=e78] [cursor=pointer]:
+            - img "search" [ref=e80]:
+              - img [ref=e81]
+            - generic [ref=e83]: Search
+          - button "download Download" [ref=e86] [cursor=pointer]:
+            - img "download" [ref=e88]:
+              - img [ref=e89]
+            - generic [ref=e91]: Download
+        - generic [ref=e92]:
+          - switch "Expand Collapse" [checked] [ref=e95] [cursor=pointer]:
+            - generic [ref=e97]:
+              - generic: Expand
+              - generic: Collapse
+          - generic [ref=e102]:
+            - generic [ref=e104]:
+              - table [ref=e106]:
+                - rowgroup [ref=e121]:
+                  - row "Select all more Date search DO Name search Policy No. search Ben. Type search Ben. Name search Nationality search Payment Mode search Remarks Payment Type View" [ref=e122]:
+                    - columnheader [ref=e123]
+                    - columnheader "Select all" [ref=e124]:
+                      - checkbox "Select all" [checked] [ref=e128] [cursor=pointer]
+                    - columnheader "more Date search" [ref=e130]:
+                      - generic [ref=e131]:
+                        - generic [ref=e133]:
+                          - img "more" [ref=e134] [cursor=pointer]:
+                            - img [ref=e135]
+                          - text: Date
+                        - button "search" [ref=e137] [cursor=pointer]:
+                          - img "search" [ref=e138]:
+                            - img [ref=e139]
+                    - columnheader "DO Name search" [ref=e141]:
+                      - generic [ref=e142]:
+                        - generic [ref=e143]: DO Name
+                        - button "search" [ref=e144] [cursor=pointer]:
+                          - img "search" [ref=e145]:
+                            - img [ref=e146]
+                    - columnheader "Policy No. search" [ref=e148]:
+                      - generic [ref=e149]:
+                        - generic [ref=e150]: Policy No.
+                        - button "search" [ref=e151] [cursor=pointer]:
+                          - img "search" [ref=e152]:
+                            - img [ref=e153]
+                    - columnheader "Ben. Type search" [ref=e155]:
+                      - generic [ref=e156]:
+                        - generic [ref=e157]: Ben. Type
+                        - button "search" [ref=e158] [cursor=pointer]:
+                          - img "search" [ref=e159]:
+                            - img [ref=e160]
+                    - columnheader "Ben. Name search" [ref=e162]:
+                      - generic [ref=e163]:
+                        - generic [ref=e164]: Ben. Name
+                        - button "search" [ref=e165] [cursor=pointer]:
+                          - img "search" [ref=e166]:
+                            - img [ref=e167]
+                    - columnheader "Nationality search" [ref=e169]:
+                      - generic [ref=e170]:
+                        - generic [ref=e171]: Nationality
+                        - button "search" [ref=e172] [cursor=pointer]:
+                          - img "search" [ref=e173]:
+                            - img [ref=e174]
+                    - columnheader "Payment Mode search" [ref=e176]:
+                      - generic [ref=e177]:
+                        - generic [ref=e178]: Payment Mode
+                        - button "search" [ref=e179] [cursor=pointer]:
+                          - img "search" [ref=e180]:
+                            - img [ref=e181]
+                    - columnheader "Remarks" [ref=e183]
+                    - columnheader "Payment Type" [ref=e184]
+                    - columnheader "View" [ref=e185]
+                    - columnheader [ref=e186]
+              - table [ref=e188]:
+                - rowgroup [ref=e202]:
+                  - row "Collapse row 10-06-2026 SECUNDERABAD DO NP071400070201 Life Assured JAKKANI ODAIAH Indian EFT eye" [ref=e203]:
+                    - cell "Collapse row" [ref=e204]:
+                      - button "Collapse row" [expanded] [ref=e205] [cursor=pointer]
+                    - cell [ref=e206]:
+                      - checkbox [checked] [active] [ref=e209] [cursor=pointer]
+                    - cell "10-06-2026" [ref=e211]:
+                      - generic [ref=e212]: 10-06-2026
+                    - cell "SECUNDERABAD DO" [ref=e213]:
+                      - generic [ref=e214]: SECUNDERABAD DO
+                    - cell "NP071400070201" [ref=e215]:
+                      - mark [ref=e217]: NP071400070201
+                    - cell "Life Assured" [ref=e218]:
+                      - generic [ref=e219]: Life Assured
+                    - cell "JAKKANI ODAIAH" [ref=e220]:
+                      - generic [ref=e221]: JAKKANI ODAIAH
+                    - cell "Indian" [ref=e222]:
+                      - generic [ref=e223]: Indian
+                    - cell "EFT" [ref=e224]:
+                      - generic [ref=e225]: EFT
+                    - cell [ref=e226]:
+                      - textbox [ref=e231]
+                    - cell [ref=e232]:
+                      - generic [ref=e235] [cursor=pointer]:
+                        - combobox [ref=e239]
+                        - generic:
+                          - img:
+                            - img
+                    - cell "eye" [ref=e241]:
+                      - img "eye" [ref=e243] [cursor=pointer]:
+                        - img [ref=e244]
+                  - 'row "Bank Details Account No : 063010100125184 IFSC Code : UBIN0806307 Beneficiary Name : JAKKANI ODAIAH Verified Mode : Auto Status : Approved Approved Date : 05-07-2026 TDS Details Current Payout : 100967.03 Income Component : 0 TDS Amount : 0 Previous Payout : 0 Total Premium Paid : 117675 TDS Percentage : 20 PAN Details PAN No : - PAN Holder Name : - PAN Holder DOB : - PAN Status : - 15 G/H Status : - Spec Person Status : - Benefit Amount Basic Benefit Amount : 100967.03 Additions Amount : 0 Other Deductions : 0 TDS Amount : 0 Net Benefit Amount : 100967.03" [ref=e246]':
+                    - 'cell "Bank Details Account No : 063010100125184 IFSC Code : UBIN0806307 Beneficiary Name : JAKKANI ODAIAH Verified Mode : Auto Status : Approved Approved Date : 05-07-2026 TDS Details Current Payout : 100967.03 Income Component : 0 TDS Amount : 0 Previous Payout : 0 Total Premium Paid : 117675 TDS Percentage : 20 PAN Details PAN No : - PAN Holder Name : - PAN Holder DOB : - PAN Status : - 15 G/H Status : - Spec Person Status : - Benefit Amount Basic Benefit Amount : 100967.03 Additions Amount : 0 Other Deductions : 0 TDS Amount : 0 Net Benefit Amount : 100967.03" [ref=e247]':
+                      - generic [ref=e249]:
+                        - generic [ref=e250]:
+                          - generic [ref=e251]: Bank Details
+                          - generic [ref=e252]:
+                            - generic [ref=e254]:
+                              - generic [ref=e255]: Account No
+                              - generic [ref=e256]: ":"
+                              - generic [ref=e257]: "063010100125184"
+                            - generic [ref=e259]:
+                              - generic [ref=e260]: IFSC Code
+                              - generic [ref=e261]: ":"
+                              - generic [ref=e262]: UBIN0806307
+                            - generic [ref=e264]:
+                              - generic [ref=e265]: Beneficiary Name
+                              - generic [ref=e266]: ":"
+                              - generic [ref=e267]: JAKKANI ODAIAH
+                            - generic [ref=e269]:
+                              - generic [ref=e270]: Verified Mode
+                              - generic [ref=e271]: ":"
+                              - generic [ref=e272]: Auto
+                            - generic [ref=e274]:
+                              - generic [ref=e275]: Status
+                              - generic [ref=e276]: ":"
+                              - generic [ref=e277]: Approved
+                            - generic [ref=e279]:
+                              - generic [ref=e280]: Approved Date
+                              - generic [ref=e281]: ":"
+                              - generic [ref=e282]: 05-07-2026
+                        - generic [ref=e283]:
+                          - generic [ref=e284]: TDS Details
+                          - generic [ref=e285]:
+                            - generic [ref=e287]:
+                              - generic [ref=e288]: Current Payout
+                              - generic [ref=e289]: ":"
+                              - generic [ref=e290]: "100967.03"
+                            - generic [ref=e292]:
+                              - generic [ref=e293]: Income Component
+                              - generic [ref=e294]: ":"
+                              - generic [ref=e295]: "0"
+                            - generic [ref=e297]:
+                              - generic [ref=e298]: TDS Amount
+                              - generic [ref=e299]: ":"
+                              - generic [ref=e300]: "0"
+                            - generic [ref=e302]:
+                              - generic [ref=e303]: Previous Payout
+                              - generic [ref=e304]: ":"
+                              - generic [ref=e305]: "0"
+                            - generic [ref=e307]:
+                              - generic [ref=e308]: Total Premium Paid
+                              - generic [ref=e309]: ":"
+                              - generic [ref=e310]: "117675"
+                            - generic [ref=e312]:
+                              - generic [ref=e313]: TDS Percentage
+                              - generic [ref=e314]: ":"
+                              - generic [ref=e315]: "20"
+                        - generic [ref=e316]:
+                          - generic [ref=e317]: PAN Details
+                          - generic [ref=e318]:
+                            - generic [ref=e320]:
+                              - generic [ref=e321]: PAN No
+                              - generic [ref=e322]: ":"
+                              - generic [ref=e323]: "-"
+                            - generic [ref=e325]:
+                              - generic [ref=e326]: PAN Holder Name
+                              - generic [ref=e327]: ":"
+                              - generic [ref=e328]: "-"
+                            - generic [ref=e330]:
+                              - generic [ref=e331]: PAN Holder DOB
+                              - generic [ref=e332]: ":"
+                              - generic [ref=e333]: "-"
+                            - generic [ref=e335]:
+                              - generic [ref=e336]: PAN Status
+                              - generic [ref=e337]: ":"
+                              - generic [ref=e338]: "-"
+                            - generic [ref=e340]:
+                              - generic [ref=e341]: 15 G/H Status
+                              - generic [ref=e342]: ":"
+                              - generic [ref=e343]: "-"
+                            - generic [ref=e345]:
+                              - generic [ref=e346]: Spec Person Status
+                              - generic [ref=e347]: ":"
+                              - generic [ref=e348]: "-"
+                        - generic [ref=e349]:
+                          - generic [ref=e350]: Benefit Amount
+                          - generic [ref=e351]:
+                            - generic [ref=e353]:
+                              - generic [ref=e354]: Basic Benefit Amount
+                              - generic [ref=e355]: ":"
+                              - generic [ref=e356]: "100967.03"
+                            - generic [ref=e358]:
+                              - generic [ref=e359]: Additions Amount
+                              - generic [ref=e360]: ":"
+                              - generic [ref=e361]: "0"
+                            - generic [ref=e363]:
+                              - generic [ref=e364]: Other Deductions
+                              - generic [ref=e365]: ":"
+                              - generic [ref=e366]: "0"
+                            - generic [ref=e368]:
+                              - generic [ref=e369]: TDS Amount
+                              - generic [ref=e370]: ":"
+                              - generic [ref=e371]: "0"
+                            - generic [ref=e373]:
+                              - generic [ref=e374]: Net Benefit Amount
+                              - generic [ref=e375]: ":"
+                              - generic [ref=e376]: "100967.03"
+            - list [ref=e377]:
+              - listitem "Previous Page" [ref=e378]:
+                - button "left" [disabled] [ref=e379]:
+                  - img "left" [ref=e380]:
+                    - img [ref=e381]
+              - listitem "1" [ref=e383] [cursor=pointer]:
+                - generic [ref=e384]: "1"
+              - listitem "Next Page" [ref=e385]:
+                - button "right" [disabled] [ref=e386]:
+                  - img "right" [ref=e387]:
+                    - img [ref=e388]
+        - button "check Verify" [ref=e392] [cursor=pointer]:
+          - img "check" [ref=e394]:
+            - img [ref=e395]
+          - generic [ref=e397]: Verify
+```

@@ -1,0 +1,161 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e5]:
+  - generic [ref=e7]:
+    - banner [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - button "menu" [ref=e13] [cursor=pointer]:
+            - img "menu" [ref=e15]:
+              - img [ref=e16]
+          - img "img" [ref=e19]
+        - generic [ref=e20]:
+          - paragraph [ref=e21]:
+            - img "Location" [ref=e22]
+            - generic [ref=e23]: Head Office
+          - link "HomeIcon" [ref=e24] [cursor=pointer]:
+            - /url: /ServiceExcellence/home
+            - img "HomeIcon" [ref=e25]
+          - link "NotificationIcon" [ref=e26] [cursor=pointer]:
+            - /url: "#"
+            - img "NotificationIcon" [ref=e27]
+          - link "UserIcon Hi Aversion down" [ref=e32] [cursor=pointer]:
+            - /url: "#"
+            - img "UserIcon" [ref=e33]
+            - paragraph [ref=e35]: Hi Aversion
+            - img "down" [ref=e36]:
+              - img [ref=e37]
+    - main [ref=e39]:
+      - generic [ref=e41]:
+        - generic [ref=e44]: Aversion Tracker
+        - generic [ref=e45]:
+          - generic [ref=e47]:
+            - tablist [ref=e48]:
+              - generic [ref=e50]:
+                - tab "Request" [selected] [ref=e52] [cursor=pointer]
+                - tab "Query" [ref=e54] [cursor=pointer]
+            - generic:
+              - generic:
+                - tabpanel "Request"
+          - generic [ref=e55]:
+            - button "download Download" [ref=e60] [cursor=pointer]:
+              - img "download" [ref=e62]:
+                - img [ref=e63]
+              - generic [ref=e65]: Download
+            - generic [ref=e66]:
+              - paragraph [ref=e67]: "Note: Supported formats are .tif, .tiff, .jpg, .jpeg, .pdf, .png, .bmp. Convert the file to a supported format before uploading."
+              - paragraph [ref=e68]: The maximum file size should be 2MB.
+              - generic [ref=e73]:
+                - table [ref=e77]:
+                  - rowgroup [ref=e92]:
+                    - row "more Policy No search Request Id search Life Assured search Beneficiary & Type Registered Mobile No. search FUP search Raised Date search Policy Status search FR Status Quotation Status Emergency Request filter Action" [ref=e93]:
+                      - columnheader "more Policy No search" [ref=e94]:
+                        - generic [ref=e95]:
+                          - generic [ref=e97]:
+                            - img "more" [ref=e98] [cursor=pointer]:
+                              - img [ref=e99]
+                            - text: Policy No
+                          - button "search" [ref=e101] [cursor=pointer]:
+                            - img "search" [ref=e102]:
+                              - img [ref=e103]
+                      - columnheader "Request Id search" [ref=e105]:
+                        - generic [ref=e106]:
+                          - generic [ref=e107]: Request Id
+                          - button "search" [ref=e108] [cursor=pointer]:
+                            - img "search" [ref=e109]:
+                              - img [ref=e110]
+                      - columnheader "Life Assured search" [ref=e112]:
+                        - generic [ref=e113]:
+                          - generic [ref=e114]: Life Assured
+                          - button "search" [ref=e115] [cursor=pointer]:
+                            - img "search" [ref=e116]:
+                              - img [ref=e117]
+                      - columnheader "Beneficiary & Type" [ref=e119]
+                      - columnheader "Registered Mobile No. search" [ref=e120]:
+                        - generic [ref=e121]:
+                          - generic [ref=e122]: Registered Mobile No.
+                          - button "search" [ref=e123] [cursor=pointer]:
+                            - img "search" [ref=e124]:
+                              - img [ref=e125]
+                      - columnheader "FUP search" [ref=e127]:
+                        - generic [ref=e128]:
+                          - generic [ref=e129]: FUP
+                          - button "search" [ref=e130] [cursor=pointer]:
+                            - img "search" [ref=e131]:
+                              - img [ref=e132]
+                      - columnheader "Raised Date search" [ref=e134]:
+                        - generic [ref=e135]:
+                          - generic [ref=e136]: Raised Date
+                          - button "search" [ref=e137] [cursor=pointer]:
+                            - img "search" [ref=e138]:
+                              - img [ref=e139]
+                      - columnheader "Policy Status search" [ref=e141]:
+                        - generic [ref=e142]:
+                          - generic [ref=e143]: Policy Status
+                          - button "search" [ref=e144] [cursor=pointer]:
+                            - img "search" [ref=e145]:
+                              - img [ref=e146]
+                      - columnheader "FR Status" [ref=e148]
+                      - columnheader "Quotation" [ref=e149]
+                      - columnheader "Status" [ref=e150]
+                      - columnheader "Emergency Request filter" [ref=e151]:
+                        - generic [ref=e152]:
+                          - generic [ref=e153]: Emergency Request
+                          - button "filter" [ref=e154] [cursor=pointer]:
+                            - img "filter" [ref=e155]:
+                              - img [ref=e156]
+                      - columnheader "Action" [ref=e158]
+                  - rowgroup [ref=e159]:
+                    - row "NN012305034219 770209 VASUDHA VEMULA VASUDHA VEMULA - Life Assured 1111111111 23/06/2026 No FR download Pending check-circle Yes edit" [ref=e160]:
+                      - cell "NN012305034219" [ref=e161]:
+                        - mark [ref=e163]: NN012305034219
+                      - cell "770209" [ref=e164]:
+                        - generic [ref=e165]: "770209"
+                      - cell "VASUDHA VEMULA" [ref=e166]:
+                        - generic [ref=e167]: VASUDHA VEMULA
+                      - cell "VASUDHA VEMULA - Life Assured" [ref=e168]:
+                        - generic [ref=e169]:
+                          - paragraph [ref=e170]: VASUDHA VEMULA
+                          - text: "-"
+                          - paragraph [ref=e171]: Life Assured
+                      - cell "1111111111" [ref=e172]:
+                        - generic [ref=e173]: "1111111111"
+                      - cell [ref=e174]
+                      - cell "23/06/2026" [ref=e176]:
+                        - generic [ref=e177]: 23/06/2026
+                      - cell [ref=e178]
+                      - cell "No FR" [ref=e180]
+                      - cell "download" [ref=e181]:
+                        - button "download" [active] [ref=e185] [cursor=pointer]:
+                          - img "download" [ref=e187]:
+                            - img [ref=e188]
+                      - cell "Pending" [ref=e190]:
+                        - generic [ref=e191]: Pending
+                      - cell "check-circle Yes" [ref=e192]:
+                        - generic [ref=e193]:
+                          - img "check-circle" [ref=e194]:
+                            - img [ref=e195]
+                          - text: "Yes"
+                      - cell "edit" [ref=e198]:
+                        - button "edit" [ref=e201] [cursor=pointer]:
+                          - img "edit" [ref=e203]:
+                            - img [ref=e204]
+                - list [ref=e206]:
+                  - listitem "Previous Page" [ref=e207]:
+                    - button "left" [disabled] [ref=e208]:
+                      - img "left" [ref=e209]:
+                        - img [ref=e210]
+                  - listitem "1" [ref=e212] [cursor=pointer]:
+                    - generic [ref=e213]: "1"
+                  - listitem "Next Page" [ref=e214]:
+                    - button "right" [disabled] [ref=e215]:
+                      - img "right" [ref=e216]:
+                        - img [ref=e217]
+  - generic [ref=e220]:
+    - alert [ref=e221]:
+      - img [ref=e223]
+      - generic [ref=e225]: Problem Occured while Processing
+    - button "close" [ref=e226] [cursor=pointer]:
+      - img [ref=e227]
+```

@@ -1,0 +1,102 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e5]:
+  - banner [ref=e7]:
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - img "Menu" [ref=e11] [cursor=pointer]
+        - img "img" [ref=e13]
+      - generic [ref=e14]:
+        - link "HomeIcon" [ref=e16] [cursor=pointer]:
+          - /url: /STATIMLIASTRA/mainDashboard
+          - img "HomeIcon" [ref=e18]
+        - generic [ref=e23] [cursor=pointer]: A
+        - paragraph [ref=e24] [cursor=pointer]:
+          - generic [ref=e25]: Hi ARTI AKASH THITE
+          - img [ref=e26]
+  - main [ref=e28]:
+    - generic [ref=e34]:
+      - generic [ref=e35]:
+        - img "arrow symbol" [ref=e36] [cursor=pointer]
+        - text: Non POS Proposal
+      - generic [ref=e37]:
+        - generic [ref=e38]:
+          - text: Address Details
+          - img "info-circle" [ref=e40] [cursor=pointer]:
+            - img [ref=e41]
+        - generic [ref=e44]: Permanent address
+      - generic [ref=e45]:
+        - generic [ref=e47]:
+          - generic [ref=e52]:
+            - textbox "Door Number" [ref=e53]: Karankote village
+            - generic: Door Number *
+          - generic [ref=e58]:
+            - textbox "Street" [ref=e59]: Labour colony
+            - generic: Street *
+          - generic [ref=e64]:
+            - textbox "PinCode" [active] [ref=e65]: "501158"
+            - generic: PinCode *
+          - generic [ref=e69]:
+            - generic [ref=e71] [cursor=pointer]:
+              - combobox [ref=e74]
+              - generic:
+                - img:
+                  - img
+            - generic: Area/Village *
+          - generic [ref=e79]:
+            - generic [ref=e81] [cursor=pointer]:
+              - combobox [ref=e84]
+              - generic:
+                - img:
+                  - img
+            - generic: City/District *
+          - generic [ref=e89]:
+            - generic [ref=e91] [cursor=pointer]:
+              - combobox [ref=e94]
+              - generic:
+                - img:
+                  - img
+            - generic: State *
+          - generic [ref=e99] [cursor=pointer]:
+            - checkbox "Others" [checked] [ref=e101]
+            - generic [ref=e103]: Others
+          - generic [ref=e105]:
+            - generic [ref=e106]:
+              - generic [ref=e107]: Is the Communication Address the Same as your Permanent Address?
+              - generic [ref=e108]:
+                - button "Yes" [ref=e109] [cursor=pointer]:
+                  - generic [ref=e110]: "Yes"
+                - button "No" [ref=e111] [cursor=pointer]:
+                  - generic [ref=e112]: "No"
+            - img "info-circle" [ref=e114] [cursor=pointer]:
+              - img [ref=e115]
+          - generic [ref=e118]:
+            - generic [ref=e123]:
+              - textbox "LA Mobile Number" [ref=e124]
+              - generic: LA Mobile Number *
+            - button "Verify" [ref=e126] [cursor=pointer]:
+              - generic [ref=e127]: Verify
+          - generic [ref=e130]:
+            - generic [ref=e131]: Do You Wish to be Contacted on WhatsApp?
+            - generic [ref=e132]:
+              - button "Yes" [ref=e133] [cursor=pointer]:
+                - generic [ref=e134]: "Yes"
+              - button "No" [ref=e135] [cursor=pointer]:
+                - generic [ref=e136]: "No"
+          - generic [ref=e141]:
+            - textbox "Email ID" [ref=e142]
+            - generic: Email ID
+          - generic [ref=e145]:
+            - generic [ref=e146]: Do you wish to receive physical policy bond ?
+            - generic [ref=e147]:
+              - button "Yes" [ref=e148] [cursor=pointer]:
+                - generic [ref=e149]: "Yes"
+              - button "No" [ref=e150] [cursor=pointer]:
+                - generic [ref=e151]: "No"
+        - generic [ref=e153]:
+          - button "Back" [ref=e157] [cursor=pointer]:
+            - generic [ref=e158]: Back
+          - button "Next" [ref=e161] [cursor=pointer]:
+            - generic [ref=e162]: Next
+```

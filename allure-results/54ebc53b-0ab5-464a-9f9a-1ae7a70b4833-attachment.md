@@ -1,0 +1,154 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e7] [cursor=pointer]:
+  - banner [ref=e9]:
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - button "menu" [ref=e13]:
+          - img "menu" [ref=e15]:
+            - img [ref=e16]
+        - img "img" [ref=e19]
+      - generic [ref=e20]:
+        - paragraph [ref=e21]:
+          - img "Location" [ref=e22]
+          - generic [ref=e23]: Head Office
+        - link "HomeIcon" [ref=e24]:
+          - /url: /ServiceExcellence/home
+          - img "HomeIcon" [ref=e25]
+        - link "NotificationIcon" [ref=e26]:
+          - /url: "#"
+          - img "NotificationIcon" [ref=e27]
+        - link "UserIcon Hi Aversion down" [ref=e32]:
+          - /url: "#"
+          - img "UserIcon" [ref=e33]
+          - paragraph [ref=e35]: Hi Aversion
+          - img "down" [ref=e36]:
+            - img [ref=e37]
+  - main [ref=e39]:
+    - generic [ref=e40]:
+      - generic [ref=e43]: Aversion Tracker
+      - generic [ref=e44]:
+        - generic [ref=e46]:
+          - tablist [ref=e47]:
+            - generic [ref=e49]:
+              - tab "Request" [selected] [ref=e51]
+              - tab "Query" [ref=e53]
+          - generic:
+            - generic:
+              - tabpanel "Request"
+        - generic [ref=e54]:
+          - button "download Download" [ref=e59]:
+            - img "download" [ref=e61]:
+              - img [ref=e62]
+            - generic [ref=e64]: Download
+          - generic [ref=e65]:
+            - paragraph [ref=e66]: "Note: Supported formats are .tif, .tiff, .jpg, .jpeg, .pdf, .png, .bmp. Convert the file to a supported format before uploading."
+            - paragraph [ref=e67]: The maximum file size should be 2MB.
+            - generic [ref=e72]:
+              - table [ref=e76]:
+                - rowgroup [ref=e91]:
+                  - row "more Policy No search Request Id search Life Assured search Beneficiary & Type Registered Mobile No. search FUP search Raised Date search Policy Status search FR Status Quotation Status Emergency Request filter Action" [ref=e92]:
+                    - columnheader "more Policy No search" [ref=e93]:
+                      - generic [ref=e94]:
+                        - generic [ref=e96]:
+                          - img "more" [ref=e97]:
+                            - img [ref=e98]
+                          - text: Policy No
+                        - button "search" [ref=e100]:
+                          - img "search" [ref=e101]:
+                            - img [ref=e102]
+                    - columnheader "Request Id search" [ref=e104]:
+                      - generic [ref=e105]:
+                        - generic [ref=e106]: Request Id
+                        - button "search" [ref=e107]:
+                          - img "search" [ref=e108]:
+                            - img [ref=e109]
+                    - columnheader "Life Assured search" [ref=e111]:
+                      - generic [ref=e112]:
+                        - generic [ref=e113]: Life Assured
+                        - button "search" [ref=e114]:
+                          - img "search" [ref=e115]:
+                            - img [ref=e116]
+                    - columnheader "Beneficiary & Type" [ref=e118]
+                    - columnheader "Registered Mobile No. search" [ref=e119]:
+                      - generic [ref=e120]:
+                        - generic [ref=e121]: Registered Mobile No.
+                        - button "search" [ref=e122]:
+                          - img "search" [ref=e123]:
+                            - img [ref=e124]
+                    - columnheader "FUP search" [ref=e126]:
+                      - generic [ref=e127]:
+                        - generic [ref=e128]: FUP
+                        - button "search" [ref=e129]:
+                          - img "search" [ref=e130]:
+                            - img [ref=e131]
+                    - columnheader "Raised Date search" [ref=e133]:
+                      - generic [ref=e134]:
+                        - generic [ref=e135]: Raised Date
+                        - button "search" [ref=e136]:
+                          - img "search" [ref=e137]:
+                            - img [ref=e138]
+                    - columnheader "Policy Status search" [ref=e140]:
+                      - generic [ref=e141]:
+                        - generic [ref=e142]: Policy Status
+                        - button "search" [ref=e143]:
+                          - img "search" [ref=e144]:
+                            - img [ref=e145]
+                    - columnheader "FR Status" [ref=e147]
+                    - columnheader "Quotation" [ref=e148]
+                    - columnheader "Status" [ref=e149]
+                    - columnheader "Emergency Request filter" [ref=e150]:
+                      - generic [ref=e151]:
+                        - generic [ref=e152]: Emergency Request
+                        - button "filter" [ref=e153]:
+                          - img "filter" [ref=e154]:
+                            - img [ref=e155]
+                    - columnheader "Action" [ref=e157]
+                - rowgroup [ref=e158]:
+                  - row "NN012309323002 769825 MOTE ANIL KUMAR MOTE ANIL KUMAR - Life Assured 9642914060 09/06/2026 No FR download Pending check-circle Yes edit" [ref=e159]:
+                    - cell "NN012309323002" [ref=e160]:
+                      - mark [ref=e162]: NN012309323002
+                    - cell "769825" [ref=e163]:
+                      - generic [ref=e164]: "769825"
+                    - cell "MOTE ANIL KUMAR" [ref=e165]:
+                      - generic [ref=e166]: MOTE ANIL KUMAR
+                    - cell "MOTE ANIL KUMAR - Life Assured" [ref=e167]:
+                      - generic [ref=e168]:
+                        - paragraph [ref=e169]: MOTE ANIL KUMAR
+                        - text: "-"
+                        - paragraph [ref=e170]: Life Assured
+                    - cell "9642914060" [ref=e171]:
+                      - generic [ref=e172]: "9642914060"
+                    - cell [ref=e173]
+                    - cell "09/06/2026" [ref=e175]:
+                      - generic [ref=e176]: 09/06/2026
+                    - cell [ref=e177]
+                    - cell "No FR" [ref=e179]
+                    - cell "download" [ref=e180]:
+                      - button "download" [active] [ref=e184]:
+                        - img "download" [ref=e186]:
+                          - img [ref=e187]
+                    - cell "Pending" [ref=e189]:
+                      - generic [ref=e190]: Pending
+                    - cell "check-circle Yes" [ref=e191]:
+                      - generic [ref=e192]:
+                        - img "check-circle" [ref=e193]:
+                          - img [ref=e194]
+                        - text: "Yes"
+                    - cell "edit" [ref=e197]:
+                      - button "edit" [ref=e200]:
+                        - img "edit" [ref=e202]:
+                          - img [ref=e203]
+              - list [ref=e205]:
+                - listitem "Previous Page" [ref=e206]:
+                  - button "left" [disabled] [ref=e207]:
+                    - img "left" [ref=e208]:
+                      - img [ref=e209]
+                - listitem "1" [ref=e211]:
+                  - generic [ref=e212]: "1"
+                - listitem "Next Page" [ref=e213]:
+                  - button "right" [disabled] [ref=e214]:
+                    - img "right" [ref=e215]:
+                      - img [ref=e216]
+```

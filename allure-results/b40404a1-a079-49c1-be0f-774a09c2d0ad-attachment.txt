@@ -1,0 +1,16 @@
+Logged in to DO user
+false
+Entered ULIP loop in surrender tracker
+Surrender Value card opened
+Surrender policy data captured
+Surrender Benefit details captured
+{
+  'Tyaseer fund': [
+    '1941.10919053',
+    '46.700200358',
+    '90650.19',
+    '90650.19',
+    '0',
+    '09-07-2026'
+  ]
+}

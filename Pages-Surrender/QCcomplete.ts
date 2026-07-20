@@ -1,0 +1,114 @@
+import{Page,expect} from '@playwright/test'
+import { ExcelWriter } from '../Utils/ExcelWriteProposal';
+import path from 'node:path';
+import { Config } from '../Config/Config';
+export class QCcomplete{
+    page: Page;
+    Uname: import("playwright-core").Locator;
+    Password: import("playwright-core").Locator;
+    LoginBtn: import("playwright-core").Locator;
+    menu: import("playwright-core").Locator;
+    Transactions: import("playwright-core").Locator;
+    PolicyServices: import("playwright-core").Locator;
+    Payouts: import("playwright-core").Locator;
+    SurrenderProcess: import("playwright-core").Locator;
+    PolicySearch: import("playwright-core").Locator;
+    PolicySearch1: import("playwright-core").Locator;
+    SearchBtn: import("playwright-core").Locator;
+    viewIcon: import("playwright-core").Locator;
+    View: import("playwright-core").Locator;
+    DORemarks: import("playwright-core").Locator;
+    DORemarks1: import("playwright-core").Locator;
+    QCcomplete: import("playwright-core").Locator;
+    QCcomplete1: import("playwright-core").Locator;
+    NoDataFound: import("playwright-core").Locator;
+    SelectMonth: import("playwright-core").Locator;
+    Searchmonth: import("playwright-core").Locator;
+
+    constructor(page:Page){
+        this.page=page;
+        this.Uname = this.page.locator('#customInputUsername');
+        this.Password = this.page.locator('#customInputPassword');
+        this.LoginBtn = this.page.locator('#login');
+        this.menu = page.locator("//button[@class='ant-btn css-1m63z2v ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-icon-only']")
+        this.Transactions = page.getByRole('link',{name:'TRANSACTIONS'})
+        this.PolicyServices = page.getByRole('link',{name:'POLICY SERVICES'})
+        this.Payouts = page.getByRole('link',{name:'PAYOUTS'}).nth(0)
+        this.SurrenderProcess = page.getByRole('link',{name:'SURRENDER DISCONTINUANCE REQUEST'})
+        this.PolicySearch = page.locator('th',{hasText:'Policy Number'}).locator('span.ant-dropdown-trigger.ant-table-filter-trigger')
+        this.PolicySearch1 = page.locator("//input[@class='ant-input css-1m63z2v ant-input-outlined']")
+        this.SearchBtn = page.locator("//button[@class='ant-btn css-1m63z2v ant-btn-default ant-btn-color-default ant-btn-variant-outlined custom-antd-button undefined']").nth(0);
+        this.NoDataFound = page.locator("//div[@class='ant-empty-description']");
+        this.viewIcon = page.locator("//span[@class='anticon anticon-eye mx-4']");
+        this.View = page.locator('tr').locator('td').filter({has:this.viewIcon})
+        this.DORemarks = page.getByText('DO Remarks',{exact:true});
+        this.DORemarks1 = page.locator('.ant-input.css-1m63z2v.ant-input-outlined').nth(1);
+        this.QCcomplete = page.getByText('QC Completed',{exact:true});
+        this.QCcomplete1 = page.locator('button').filter({hasText:'Yes'});
+        this.SelectMonth = page.locator('.ant-picker-input').locator('input')
+        this.Searchmonth = page.locator('.ant-btn.css-1m63z2v.ant-btn-round.ant-btn-default.ant-btn-color-default.ant-btn-variant-outlined.custom-antd-button.undefined').nth(0)
+        
+        
+    }
+async Login(UserName:any,Password:any){
+    await this.page.goto(Config.BASE_URL);
+    await this.page.waitForLoadState('networkidle');
+    await this.Uname.fill(UserName);
+    await this.Password.fill(Password);
+    await this.page.pause();
+    await this.LoginBtn.click();
+    await this.menu.click();
+    await this.Transactions.click();
+    await this.PolicyServices.click();
+    await this.Payouts.click();
+    await this.SurrenderProcess.click();
+    await this.page.waitForLoadState('networkidle');
+    console.log("QC Logged in")
+    
+}
+
+async QCprocess(PolicyNo:any,DORemarks:any,SelectMonth:any){
+    if(SelectMonth!== undefined){
+    await this.SelectMonth.fill(SelectMonth);
+    await this.Searchmonth.click();
+    await this.page.waitForTimeout(10000);
+    await this.Searchmonth.click();
+    await this.page.waitForLoadState('networkidle');
+        const NoData1 = await this.NoDataFound.isVisible();
+    if(NoData1){
+        console.log(`No data available in selected month - ${SelectMonth}`);
+        return;
+}
+}
+    await this.PolicySearch.click();
+    await this.PolicySearch1.fill(PolicyNo);
+    await this.SearchBtn.click();
+    
+    const NoData = await this.NoDataFound.isVisible();
+    if(NoData){
+        const NoData = await this.NoDataFound.innerText();
+        await this.page.screenshot({path: `Screenshots/QC${NoData}_${PolicyNo}.png`});
+        const excelPath = path.join(__dirname,'..','TestData','SurrenderProcessed.xlsx');
+                            ExcelWriter.SurrnederWrite(excelPath,'QCeligible',PolicyNo,NoData);
+        console.log(`QC data not available `)                    
+                    await this.page.waitForTimeout(3000);    
+    }else{
+
+    await this.View.click();
+    await this.page.waitForLoadState('networkidle');
+    await this.DORemarks.click();
+    await this.DORemarks1.fill(DORemarks);
+    await this.QCcomplete.click();
+    console.log("Screenshot took and saved in :Screenshots/QC/");
+    await this.page.screenshot({path: `Screenshots/QC/${PolicyNo}.png`});
+    try{
+    await this.QCcomplete1.click();
+    await this.page.waitForLoadState('networkidle');
+    console.log(`QC Completed-${PolicyNo}`);
+    }catch(error){
+    console.log(`QC not completed-${PolicyNo}`);    
+    }
+    }
+    
+}
+}

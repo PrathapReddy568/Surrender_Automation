@@ -1,0 +1,252 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e7]:
+    - banner [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - button "menu" [ref=e13] [cursor=pointer]:
+            - img "menu" [ref=e15]:
+              - img [ref=e16]
+          - img "img" [ref=e19]
+        - generic [ref=e20]:
+          - paragraph [ref=e21]:
+            - img "Location" [ref=e22]
+            - generic [ref=e23]: Head Office
+          - link "HomeIcon" [ref=e24] [cursor=pointer]:
+            - /url: /ServiceExcellence/home
+            - img "HomeIcon" [ref=e25]
+          - link "NotificationIcon" [ref=e26] [cursor=pointer]:
+            - /url: "#"
+            - img "NotificationIcon" [ref=e27]
+          - link "UserIcon Hi BOLISETTY SREENIVASULU down" [ref=e32] [cursor=pointer]:
+            - /url: "#"
+            - img "UserIcon" [ref=e33]
+            - paragraph [ref=e35]: Hi BOLISETTY SREENIVASULU
+            - img "down" [ref=e36]:
+              - img [ref=e37]
+    - main [ref=e39]:
+      - generic [ref=e41]:
+        - generic [ref=e44]: F&A Payment Approval
+        - generic [ref=e45]:
+          - generic [ref=e46]:
+            - generic [ref=e48]:
+              - generic [ref=e50] [cursor=pointer]:
+                - generic [ref=e52]:
+                  - combobox [ref=e54]
+                  - generic "Surrender" [ref=e55]
+                - generic:
+                  - img:
+                    - img
+              - generic: Payout Type*
+            - generic [ref=e57]:
+              - generic [ref=e60]:
+                - textbox [active] [ref=e61]: 27-05-2026
+                - generic:
+                  - img "calendar":
+                    - img
+                - button "close-circle" [ref=e62] [cursor=pointer]:
+                  - img "close-circle" [ref=e63]:
+                    - img [ref=e64]
+              - generic: From Date
+            - generic [ref=e67]:
+              - generic [ref=e70]:
+                - textbox [disabled] [ref=e71]
+                - generic:
+                  - img "calendar":
+                    - img
+              - generic: To Date
+            - button "search Search" [ref=e74] [cursor=pointer]:
+              - img "search" [ref=e76]:
+                - img [ref=e77]
+              - generic [ref=e79]: Search
+            - button "download Download" [disabled] [ref=e82]:
+              - generic:
+                - img "download":
+                  - img
+              - generic: Download
+          - generic [ref=e83]:
+            - switch "Expand Collapse" [ref=e86] [cursor=pointer]:
+              - generic [ref=e88]:
+                - generic: Expand
+                - generic: Collapse
+            - generic [ref=e95]:
+              - table [ref=e97]:
+                - rowgroup [ref=e112]:
+                  - row "Select all more Date search DO Name search Policy No. search Ben. Type search Ben. Name search Nationality search Payment Mode search Remarks Payment Type View" [ref=e113]:
+                    - columnheader [ref=e114]
+                    - columnheader "Select all" [ref=e115]:
+                      - generic [ref=e117]:
+                        - generic:
+                          - checkbox "Select all" [disabled]
+                    - columnheader "more Date search" [ref=e118]:
+                      - generic [ref=e119]:
+                        - generic [ref=e121]:
+                          - img "more" [ref=e122] [cursor=pointer]:
+                            - img [ref=e123]
+                          - text: Date
+                        - button "search" [ref=e125] [cursor=pointer]:
+                          - img "search" [ref=e126]:
+                            - img [ref=e127]
+                    - columnheader "DO Name search" [ref=e129]:
+                      - generic [ref=e130]:
+                        - generic [ref=e131]: DO Name
+                        - button "search" [ref=e132] [cursor=pointer]:
+                          - img "search" [ref=e133]:
+                            - img [ref=e134]
+                    - columnheader "Policy No. search" [ref=e136]:
+                      - generic [ref=e137]:
+                        - generic [ref=e138]: Policy No.
+                        - button "search" [ref=e139] [cursor=pointer]:
+                          - img "search" [ref=e140]:
+                            - img [ref=e141]
+                    - columnheader "Ben. Type search" [ref=e143]:
+                      - generic [ref=e144]:
+                        - generic [ref=e145]: Ben. Type
+                        - button "search" [ref=e146] [cursor=pointer]:
+                          - img "search" [ref=e147]:
+                            - img [ref=e148]
+                    - columnheader "Ben. Name search" [ref=e150]:
+                      - generic [ref=e151]:
+                        - generic [ref=e152]: Ben. Name
+                        - button "search" [ref=e153] [cursor=pointer]:
+                          - img "search" [ref=e154]:
+                            - img [ref=e155]
+                    - columnheader "Nationality search" [ref=e157]:
+                      - generic [ref=e158]:
+                        - generic [ref=e159]: Nationality
+                        - button "search" [ref=e160] [cursor=pointer]:
+                          - img "search" [ref=e161]:
+                            - img [ref=e162]
+                    - columnheader "Payment Mode search" [ref=e164]:
+                      - generic [ref=e165]:
+                        - generic [ref=e166]: Payment Mode
+                        - button "search" [ref=e167] [cursor=pointer]:
+                          - img "search" [ref=e168]:
+                            - img [ref=e169]
+                    - columnheader "Remarks" [ref=e171]
+                    - columnheader "Payment Type" [ref=e172]
+                    - columnheader "View" [ref=e173]
+                    - columnheader [ref=e174]
+              - table [ref=e176]:
+                - rowgroup [ref=e190]:
+                  - row "No data No data" [ref=e191]:
+                    - cell "No data No data" [ref=e192]:
+                      - generic [ref=e193]:
+                        - img "No data" [ref=e195]
+                        - generic [ref=e201]: No data
+  - generic [ref=e204]:
+    - generic [ref=e206]:
+      - generic [ref=e207]:
+        - button "Last year (Control + left)" [ref=e208] [cursor=pointer]
+        - button "Previous month (PageUp)" [ref=e210] [cursor=pointer]
+        - generic [ref=e212]:
+          - button "Choose a month" [ref=e213] [cursor=pointer]: May
+          - button "Choose a year" [ref=e214] [cursor=pointer]: "2026"
+        - button "Next month (PageDown)" [ref=e215] [cursor=pointer]
+        - button "Next year (Control + right)" [ref=e217] [cursor=pointer]
+      - table [ref=e220]:
+        - rowgroup [ref=e221]:
+          - row "Su Mo Tu We Th Fr Sa" [ref=e222]:
+            - columnheader "Su" [ref=e223]
+            - columnheader "Mo" [ref=e224]
+            - columnheader "Tu" [ref=e225]
+            - columnheader "We" [ref=e226]
+            - columnheader "Th" [ref=e227]
+            - columnheader "Fr" [ref=e228]
+            - columnheader "Sa" [ref=e229]
+        - rowgroup [ref=e230]:
+          - row "26 27 28 29 30 1 2" [ref=e231]:
+            - cell "26" [ref=e232] [cursor=pointer]:
+              - generic [ref=e233]: "26"
+            - cell "27" [ref=e234] [cursor=pointer]:
+              - generic [ref=e235]: "27"
+            - cell "28" [ref=e236] [cursor=pointer]:
+              - generic [ref=e237]: "28"
+            - cell "29" [ref=e238] [cursor=pointer]:
+              - generic [ref=e239]: "29"
+            - cell "30" [ref=e240] [cursor=pointer]:
+              - generic [ref=e241]: "30"
+            - cell "1" [ref=e242] [cursor=pointer]:
+              - generic [ref=e243]: "1"
+            - cell "2" [ref=e244] [cursor=pointer]:
+              - generic [ref=e245]: "2"
+          - row "3 4 5 6 7 8 9" [ref=e246]:
+            - cell "3" [ref=e247] [cursor=pointer]:
+              - generic [ref=e248]: "3"
+            - cell "4" [ref=e249] [cursor=pointer]:
+              - generic [ref=e250]: "4"
+            - cell "5" [ref=e251] [cursor=pointer]:
+              - generic [ref=e252]: "5"
+            - cell "6" [ref=e253] [cursor=pointer]:
+              - generic [ref=e254]: "6"
+            - cell "7" [ref=e255] [cursor=pointer]:
+              - generic [ref=e256]: "7"
+            - cell "8" [ref=e257] [cursor=pointer]:
+              - generic [ref=e258]: "8"
+            - cell "9" [ref=e259] [cursor=pointer]:
+              - generic [ref=e260]: "9"
+          - row "10 11 12 13 14 15 16" [ref=e261]:
+            - cell "10" [ref=e262] [cursor=pointer]:
+              - generic [ref=e263]: "10"
+            - cell "11" [ref=e264] [cursor=pointer]:
+              - generic [ref=e265]: "11"
+            - cell "12" [ref=e266] [cursor=pointer]:
+              - generic [ref=e267]: "12"
+            - cell "13" [ref=e268] [cursor=pointer]:
+              - generic [ref=e269]: "13"
+            - cell "14" [ref=e270] [cursor=pointer]:
+              - generic [ref=e271]: "14"
+            - cell "15" [ref=e272] [cursor=pointer]:
+              - generic [ref=e273]: "15"
+            - cell "16" [ref=e274] [cursor=pointer]:
+              - generic [ref=e275]: "16"
+          - row "17 18 19 20 21 22 23" [ref=e276]:
+            - cell "17" [ref=e277] [cursor=pointer]:
+              - generic [ref=e278]: "17"
+            - cell "18" [ref=e279] [cursor=pointer]:
+              - generic [ref=e280]: "18"
+            - cell "19" [ref=e281] [cursor=pointer]:
+              - generic [ref=e282]: "19"
+            - cell "20" [ref=e283] [cursor=pointer]:
+              - generic [ref=e284]: "20"
+            - cell "21" [ref=e285] [cursor=pointer]:
+              - generic [ref=e286]: "21"
+            - cell "22" [ref=e287] [cursor=pointer]:
+              - generic [ref=e288]: "22"
+            - cell "23" [ref=e289] [cursor=pointer]:
+              - generic [ref=e290]: "23"
+          - row "24 25 26 27 28 29 30" [ref=e291]:
+            - cell "24" [ref=e292] [cursor=pointer]:
+              - generic [ref=e293]: "24"
+            - cell "25" [ref=e294] [cursor=pointer]:
+              - generic [ref=e295]: "25"
+            - cell "26" [ref=e296] [cursor=pointer]:
+              - generic [ref=e297]: "26"
+            - cell "27" [ref=e298] [cursor=pointer]:
+              - generic [ref=e299]: "27"
+            - cell "28" [ref=e300] [cursor=pointer]:
+              - generic [ref=e301]: "28"
+            - cell "29" [ref=e302] [cursor=pointer]:
+              - generic [ref=e303]: "29"
+            - cell "30" [ref=e304] [cursor=pointer]:
+              - generic [ref=e305]: "30"
+          - row "31 1 2 3 4 5 6" [ref=e306]:
+            - cell "31" [ref=e307] [cursor=pointer]:
+              - generic [ref=e308]: "31"
+            - cell "1" [ref=e309] [cursor=pointer]:
+              - generic [ref=e310]: "1"
+            - cell "2" [ref=e311] [cursor=pointer]:
+              - generic [ref=e312]: "2"
+            - cell "3" [ref=e313] [cursor=pointer]:
+              - generic [ref=e314]: "3"
+            - cell "4" [ref=e315] [cursor=pointer]:
+              - generic [ref=e316]: "4"
+            - cell "5" [ref=e317] [cursor=pointer]:
+              - generic [ref=e318]: "5"
+            - cell "6" [ref=e319] [cursor=pointer]:
+              - generic [ref=e320]: "6"
+    - list [ref=e322]:
+      - listitem [ref=e323]: Today
+```

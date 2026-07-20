@@ -1,0 +1,114 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - heading "Typescript Online Compiler" [level=1] [ref=e7]:
+        - link "Typescript Online Compiler" [ref=e8] [cursor=pointer]:
+          - /url: https://www.programiz.com/
+          - img [ref=e9]
+          - generic [ref=e11]: Typescript Online Compiler
+      - iframe [ref=e16]:
+        - generic [ref=f149e1]:
+          - generic [ref=f149e2]:
+            - generic:
+              - img [ref=f149e6] [cursor=pointer]
+              - button [ref=f149e8] [cursor=pointer]:
+                - img [ref=f149e9]
+          - insertion [ref=f149e16]
+      - link "Programiz PRO ❯" [ref=e18] [cursor=pointer]:
+        - /url: https://programiz.pro?utm_source=programiz_compiler&utm_medium=referral&utm_audience=ORGANIC-FREEMIUM&utm_campaign=offer-pro&utm_content=interests_pro&utm_term=nav_floating_button
+    - generic [ref=e19]:
+      - link "Online Python Compiler" [ref=e20] [cursor=pointer]:
+        - /url: https://www.programiz.com/python-programming/online-compiler/
+        - img [ref=e21]
+      - link "Online R Compiler" [ref=e23] [cursor=pointer]:
+        - /url: https://www.programiz.com/r/online-compiler/
+        - img [ref=e24]
+      - link "Online SQL Editor" [ref=e28] [cursor=pointer]:
+        - /url: https://www.programiz.com/sql/online-compiler/
+        - img [ref=e29]
+      - link "Online HTML/CSS Editor" [ref=e35] [cursor=pointer]:
+        - /url: https://www.programiz.com/html/online-compiler/
+        - img [ref=e36]
+      - link "Online Java Compiler" [ref=e38] [cursor=pointer]:
+        - /url: https://www.programiz.com/java-programming/online-compiler/
+        - img [ref=e39]
+      - link "Online Kotlin Compiler (Editor)" [ref=e42] [cursor=pointer]:
+        - /url: https://www.programiz.com/kotlin-programming/online-compiler/
+        - img [ref=e43]
+      - link "Online C Compiler" [ref=e45] [cursor=pointer]:
+        - /url: https://www.programiz.com/c-programming/online-compiler/
+        - img [ref=e46]
+      - link "Online C++ Compiler" [ref=e48] [cursor=pointer]:
+        - /url: https://www.programiz.com/cpp-programming/online-compiler/
+        - img [ref=e49]
+      - link "Online C# Compiler" [ref=e51] [cursor=pointer]:
+        - /url: https://www.programiz.com/csharp-programming/online-compiler/
+        - img [ref=e52]
+      - link "Online JavaScript Compiler (Editor)" [ref=e54] [cursor=pointer]:
+        - /url: https://www.programiz.com/javascript/online-compiler/
+        - img [ref=e55]
+      - link "Online Typescript Compiler (Editor)" [ref=e58] [cursor=pointer]:
+        - /url: https://www.programiz.com/typescript/online-compiler/
+        - img [ref=e59]
+      - link "Online Golang Compiler" [ref=e61] [cursor=pointer]:
+        - /url: https://www.programiz.com/golang/online-compiler/
+        - img [ref=e62]
+      - link "Online Rust Compiler" [ref=e66] [cursor=pointer]:
+        - /url: https://www.programiz.com/rust/online-compiler/
+        - img [ref=e67]
+      - link "Online Scala Compiler (Editor)" [ref=e70] [cursor=pointer]:
+        - /url: https://www.programiz.com/scala/online-compiler/
+        - img [ref=e71]
+      - link "Online Dart Compiler (Editor)" [ref=e73] [cursor=pointer]:
+        - /url: https://www.programiz.com/dart/online-compiler/
+        - img [ref=e74]
+      - link "Online Ruby Compiler (Editor)" [ref=e76] [cursor=pointer]:
+        - /url: https://www.programiz.com/ruby/online-compiler/
+        - img [ref=e77]
+      - link "Online PHP Compiler" [ref=e79] [cursor=pointer]:
+        - /url: https://www.programiz.com/php/online-compiler/
+        - img [ref=e80]
+      - link "Online Swift Compiler" [ref=e84] [cursor=pointer]:
+        - /url: https://www.programiz.com/swift/online-compiler/
+        - img [ref=e85]
+    - generic [ref=e87]:
+      - generic [ref=e88]:
+        - generic "main.ts" [ref=e89]
+        - generic [ref=e90]:
+          - button "Enter Fullscreen" [ref=e91] [cursor=pointer]:
+            - img [ref=e92]
+          - button "Toggle dark mode" [ref=e94] [cursor=pointer]:
+            - img [ref=e95]
+          - button "Share" [ref=e97] [cursor=pointer]:
+            - img [ref=e98]
+            - text: Share
+          - button "Run" [ref=e104] [cursor=pointer]:
+            - generic [ref=e105]: Run
+      - generic [ref=e106]:
+        - textbox "Cursor at row 1" [ref=e107]
+        - generic [ref=e109]:
+          - generic [ref=e110]: "1"
+          - generic [ref=e111]: "2"
+          - generic [ref=e112]: "3"
+          - generic [ref=e113]: "4"
+        - generic [ref=e115]:
+          - generic:
+            - generic:
+              - generic: // Online Typescript Editor for free
+            - generic:
+              - generic: // Write, Edit and Run your Typescript code using TS Online Compiler
+            - generic:
+              - generic: console.log("Start small. Ship something.");
+    - generic [ref=e116]:
+      - generic [ref=e117]:
+        - generic [ref=e118]: Output
+        - button "Clear" [ref=e120] [cursor=pointer]
+      - textbox "Cursor at row 1" [ref=e122]
+  - generic:
+    - generic:
+      - generic:
+        - iframe
+```

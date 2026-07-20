@@ -3,7 +3,13 @@ import fs from 'fs';
 
 export class ExcelWriter {
 
-  static writeProposalNo(filePath: string,sheetName: string,selectedPlanName: string,proposalNo: any) {
+  
+  static SurrnederWrite(filePath: string,sheetName: string,PolicyNo?: any,PlanName?: any,
+    Status?:any,DOC?:any,FUP?:any,SA?:any,PT?:any,PPT?:any,
+    Frequency?:any,Installment?:any,BasicPremium?:any,AnnualPremium?:any,RiderPremium?:any,
+    DO?:any,GrossAmt?:any,NetAmt?:any,DynamicTable?:Record<string, any>,DynamicTable1?:Record<string, any>)
+  
+     {
     let workbook: XLSX.WorkBook;
     let worksheet: XLSX.WorkSheet;
     let data: any[] = [];
@@ -19,13 +25,36 @@ export class ExcelWriter {
     } else {
       workbook = XLSX.utils.book_new();
     }
-
+    const serialNo = data.length+1; // append new Serial no
     // Append new row
-    data.push({
-      ProposalNumber: proposalNo,
-      PlanName: selectedPlanName.trim(),
-      CapturedOn: new Date().toLocaleString()
-    });
+    const row: any = {
+  Sno: serialNo,
+  CapturedOn: new Date().toLocaleString()
+};
+    if(PolicyNo!==undefined) row.PolicyNo=PolicyNo;
+    if(PlanName!==undefined) row.PlanName=PlanName;
+    if(Status!==undefined) row.Status=Status;
+    if(DOC!==undefined) row.DOC=DOC;
+    if(FUP!==undefined) row.FUP = FUP;
+    if(SA!==undefined) row.SA=SA;
+    if(PT!==undefined) row.PT=PT;
+    if(PPT!==undefined) row.PPT=PPT;
+    if(Frequency!==undefined) row.Frequency=Frequency;
+    if(Installment!==undefined) row.Installment=Installment;
+    if(BasicPremium!==undefined) row.BasicPremium=BasicPremium;
+    if(AnnualPremium!==undefined) row.AnnualPremium=AnnualPremium;
+    if(RiderPremium!==undefined) row.RiderPremium=RiderPremium;
+    if(DO!==undefined) row.DO=DO;
+    if(GrossAmt!==undefined) row.GrossAmt=GrossAmt;
+    if(NetAmt!==undefined) row.NetAmt=NetAmt;
+    if(DynamicTable){Object.assign(row, DynamicTable);
+    if(DynamicTable1){Object.assign(row,DynamicTable1);
+
+    }
+}
+
+  data.push(row);
+  //console.log(row);
     // Convert back to sheet
     const newSheet = XLSX.utils.json_to_sheet(data);
 

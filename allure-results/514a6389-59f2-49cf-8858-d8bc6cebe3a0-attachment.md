@@ -1,0 +1,204 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e7]:
+  - banner [ref=e9]:
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - button "menu" [ref=e13] [cursor=pointer]:
+          - img "menu" [ref=e15]:
+            - img [ref=e16]
+        - img "img" [ref=e19]
+      - generic [ref=e20]:
+        - paragraph [ref=e21]:
+          - img "Location" [ref=e22]
+          - generic [ref=e23]: Secunderabad-DO
+        - link "HomeIcon" [ref=e24] [cursor=pointer]:
+          - /url: /ServiceExcellence/home
+          - img "HomeIcon" [ref=e25]
+        - link "NotificationIcon" [ref=e26] [cursor=pointer]:
+          - /url: "#"
+          - img "NotificationIcon" [ref=e27]
+        - link "UserIcon Hi BUSABOINA MANASA down" [ref=e32] [cursor=pointer]:
+          - /url: "#"
+          - img "UserIcon" [ref=e33]
+          - paragraph [ref=e35]: Hi BUSABOINA MANASA
+          - img "down" [ref=e36]:
+            - img [ref=e37]
+  - main [ref=e39]:
+    - generic [ref=e41]:
+      - generic [ref=e44]: Surrender Tracker
+      - generic [ref=e46]:
+        - generic [ref=e47]:
+          - generic [ref=e49]:
+            - generic [ref=e51] [cursor=pointer]:
+              - generic [ref=e53]:
+                - combobox [ref=e55]
+                - generic "Month and Year" [ref=e56]
+              - generic:
+                - img:
+                  - img
+            - generic: Search By
+          - generic [ref=e58]:
+            - generic [ref=e61]:
+              - textbox [ref=e62]: May-2026
+              - generic:
+                - img "calendar":
+                  - img
+              - button "close-circle" [ref=e63] [cursor=pointer]:
+                - img "close-circle" [ref=e64]:
+                  - img [ref=e65]
+            - generic: Select Month & year
+          - button "search Search" [ref=e69] [cursor=pointer]:
+            - img "search" [ref=e71]:
+              - img [ref=e72]
+            - generic [ref=e74]: Search
+          - button "download Download" [ref=e77] [cursor=pointer]:
+            - img "download" [ref=e79]:
+              - img [ref=e80]
+            - generic [ref=e82]: Download
+          - button "snippets Create New Request" [ref=e85] [cursor=pointer]:
+            - img "snippets" [ref=e87]:
+              - img [ref=e88]
+            - generic [ref=e90]: Create New Request
+        - generic [ref=e95]:
+          - generic [ref=e97]:
+            - table [ref=e99]:
+              - rowgroup [ref=e104]:
+                - row "Details" [ref=e105]:
+                  - columnheader "Details" [ref=e106]
+                  - columnheader
+            - table [ref=e108]:
+              - rowgroup [ref=e111]:
+                - 'row "Request ID : 769078 Request Date : 16/05/2026 Division : SECUNDERABAD DO Policy Number : NN011809118665 Life Assured : RAMAN KUMAR Surrender status : Pending DO Maker : SecDOAdmin Aversion Status : QC Status : Indemnity status : FR Status : Service Ready : 0 Payout Ready : 0 View : eye" [ref=e112]':
+                  - 'cell "Request ID : 769078 Request Date : 16/05/2026 Division : SECUNDERABAD DO Policy Number : NN011809118665 Life Assured : RAMAN KUMAR Surrender status : Pending DO Maker : SecDOAdmin" [ref=e113]':
+                    - generic [ref=e114]:
+                      - generic [ref=e116]:
+                        - generic [ref=e117]: Request ID
+                        - generic [ref=e118]: ":"
+                        - generic [ref=e119]: "769078"
+                      - generic [ref=e121]:
+                        - generic [ref=e122]: Request Date
+                        - generic [ref=e123]: ":"
+                        - generic [ref=e124]: 16/05/2026
+                      - generic [ref=e126]:
+                        - generic [ref=e127]: Division
+                        - generic [ref=e128]: ":"
+                        - generic [ref=e129]: SECUNDERABAD DO
+                      - generic [ref=e131]:
+                        - generic [ref=e132]: Policy Number
+                        - generic [ref=e133]: ":"
+                        - generic [ref=e134]: NN011809118665
+                      - generic [ref=e136]:
+                        - generic [ref=e137]: Life Assured
+                        - generic [ref=e138]: ":"
+                        - generic [ref=e139]: RAMAN KUMAR
+                      - generic [ref=e141]:
+                        - generic [ref=e142]: Surrender status
+                        - generic [ref=e143]: ":"
+                        - generic [ref=e144]: Pending
+                      - generic [ref=e146]:
+                        - generic [ref=e147]: DO Maker
+                        - generic [ref=e148]: ":"
+                        - generic [ref=e149]: SecDOAdmin
+                  - 'cell "Aversion Status : QC Status : Indemnity status : FR Status : Service Ready : 0 Payout Ready : 0 View : eye" [ref=e150]':
+                    - generic [ref=e151]:
+                      - generic [ref=e153]:
+                        - generic [ref=e154]: Aversion Status
+                        - generic [ref=e155]: ":"
+                      - generic [ref=e158]:
+                        - generic [ref=e159]: QC Status
+                        - generic [ref=e160]: ":"
+                      - generic [ref=e163]:
+                        - generic [ref=e164]: Indemnity status
+                        - generic [ref=e165]: ":"
+                      - generic [ref=e168]:
+                        - generic [ref=e169]: FR Status
+                        - generic [ref=e170]: ":"
+                      - generic [ref=e173]:
+                        - generic [ref=e174]: Service Ready
+                        - generic [ref=e175]: ":"
+                        - progressbar [ref=e178] [cursor=pointer]:
+                          - generic "0%" [ref=e183]
+                      - generic [ref=e185]:
+                        - generic [ref=e186]: Payout Ready
+                        - generic [ref=e187]: ":"
+                        - progressbar [ref=e190] [cursor=pointer]:
+                          - generic "0%" [ref=e195]
+                      - generic [ref=e197]:
+                        - generic [ref=e198]: View
+                        - generic [ref=e199]: ":"
+                        - img "eye" [ref=e202] [cursor=pointer]:
+                          - img [ref=e203]
+                - 'row "Request ID : 769074 Request Date : 13/05/2026 Division : SECUNDERABAD DO Policy Number : NP011707106802 Life Assured : CHITURI NAGAMANI Surrender status : Pending DO Maker : SecDOAdmin Aversion Status : QC Status : Indemnity status : FR Status : Service Ready : 0 Payout Ready : 0 View : eye" [ref=e205]':
+                  - 'cell "Request ID : 769074 Request Date : 13/05/2026 Division : SECUNDERABAD DO Policy Number : NP011707106802 Life Assured : CHITURI NAGAMANI Surrender status : Pending DO Maker : SecDOAdmin" [ref=e206]':
+                    - generic [ref=e207]:
+                      - generic [ref=e209]:
+                        - generic [ref=e210]: Request ID
+                        - generic [ref=e211]: ":"
+                        - generic [ref=e212]: "769074"
+                      - generic [ref=e214]:
+                        - generic [ref=e215]: Request Date
+                        - generic [ref=e216]: ":"
+                        - generic [ref=e217]: 13/05/2026
+                      - generic [ref=e219]:
+                        - generic [ref=e220]: Division
+                        - generic [ref=e221]: ":"
+                        - generic [ref=e222]: SECUNDERABAD DO
+                      - generic [ref=e224]:
+                        - generic [ref=e225]: Policy Number
+                        - generic [ref=e226]: ":"
+                        - generic [ref=e227]: NP011707106802
+                      - generic [ref=e229]:
+                        - generic [ref=e230]: Life Assured
+                        - generic [ref=e231]: ":"
+                        - generic [ref=e232]: CHITURI NAGAMANI
+                      - generic [ref=e234]:
+                        - generic [ref=e235]: Surrender status
+                        - generic [ref=e236]: ":"
+                        - generic [ref=e237]: Pending
+                      - generic [ref=e239]:
+                        - generic [ref=e240]: DO Maker
+                        - generic [ref=e241]: ":"
+                        - generic [ref=e242]: SecDOAdmin
+                  - 'cell "Aversion Status : QC Status : Indemnity status : FR Status : Service Ready : 0 Payout Ready : 0 View : eye" [ref=e243]':
+                    - generic [ref=e244]:
+                      - generic [ref=e246]:
+                        - generic [ref=e247]: Aversion Status
+                        - generic [ref=e248]: ":"
+                      - generic [ref=e251]:
+                        - generic [ref=e252]: QC Status
+                        - generic [ref=e253]: ":"
+                      - generic [ref=e256]:
+                        - generic [ref=e257]: Indemnity status
+                        - generic [ref=e258]: ":"
+                      - generic [ref=e261]:
+                        - generic [ref=e262]: FR Status
+                        - generic [ref=e263]: ":"
+                      - generic [ref=e266]:
+                        - generic [ref=e267]: Service Ready
+                        - generic [ref=e268]: ":"
+                        - progressbar [ref=e271] [cursor=pointer]:
+                          - generic "0%" [ref=e276]
+                      - generic [ref=e278]:
+                        - generic [ref=e279]: Payout Ready
+                        - generic [ref=e280]: ":"
+                        - progressbar [ref=e283] [cursor=pointer]:
+                          - generic "0%" [ref=e288]
+                      - generic [ref=e290]:
+                        - generic [ref=e291]: View
+                        - generic [ref=e292]: ":"
+                        - img "eye" [ref=e295] [cursor=pointer]:
+                          - img [ref=e296]
+          - list [ref=e298]:
+            - listitem "Previous Page" [ref=e299]:
+              - button "left" [disabled] [ref=e300]:
+                - img "left" [ref=e301]:
+                  - img [ref=e302]
+            - listitem "1" [ref=e304] [cursor=pointer]:
+              - generic [ref=e305]: "1"
+            - listitem "Next Page" [ref=e306]:
+              - button "right" [disabled] [ref=e307]:
+                - img "right" [ref=e308]:
+                  - img [ref=e309]
+```

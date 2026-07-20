@@ -1,0 +1,160 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e5]:
+  - banner [ref=e7]:
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - img "Menu" [ref=e11] [cursor=pointer]
+        - img "img" [ref=e13]
+      - generic [ref=e14]:
+        - link "HomeIcon" [ref=e16] [cursor=pointer]:
+          - /url: /STATIMLIASTRA/mainDashboard
+          - img "HomeIcon" [ref=e18]
+        - generic [ref=e23] [cursor=pointer]: A
+        - paragraph [ref=e24] [cursor=pointer]:
+          - generic [ref=e25]: Hi ARTI AKASH THITE
+          - img [ref=e26]
+  - main [ref=e28]:
+    - generic [ref=e34]:
+      - generic [ref=e35]:
+        - img "arrow symbol" [ref=e36] [cursor=pointer]
+        - text: Non POS Proposal
+      - generic [ref=e38]:
+        - text: Nominee Details
+        - img "info-circle" [ref=e39]:
+          - img [ref=e40]
+      - generic [ref=e43]:
+        - generic [ref=e45]:
+          - generic [ref=e48]:
+            - generic [ref=e50] [cursor=pointer]:
+              - generic: Mr.
+              - generic [ref=e51]:
+                - combobox [active] [ref=e53]
+                - generic "Mr." [ref=e54]
+              - generic:
+                - img:
+                  - img
+            - generic: Salutation *
+          - generic [ref=e57]:
+            - textbox "First Name" [ref=e58]
+            - generic: First Name *
+          - generic [ref=e61]:
+            - textbox "Middle Name" [ref=e62]
+            - generic: Middle Name
+          - generic [ref=e65]:
+            - textbox "Last Name" [ref=e66]
+            - generic: Last Name *
+          - generic [ref=e68]:
+            - generic [ref=e71]:
+              - textbox [ref=e72]
+              - generic:
+                - img "Calendar Icon"
+            - generic: Date of Birth (DD-MM-YYYY)
+          - generic [ref=e75]:
+            - textbox "Age" [ref=e76]
+            - generic: Age *
+          - generic [ref=e78]:
+            - generic [ref=e79]: Gender *
+            - generic [ref=e80]:
+              - button "Female" [ref=e81] [cursor=pointer]
+              - button "Trans Gender" [ref=e82] [cursor=pointer]
+              - button "Male" [ref=e83] [cursor=pointer]
+          - generic [ref=e86]:
+            - generic [ref=e88] [cursor=pointer]:
+              - combobox [ref=e91]
+              - generic:
+                - img:
+                  - img
+            - generic: Relationship with the Life Assured *
+          - generic [ref=e95]:
+            - textbox "Nominee Share %" [ref=e96]
+            - generic: Nominee Share % *
+          - generic [ref=e99]:
+            - textbox "Mobile Number" [ref=e100]
+            - generic: Mobile Number *
+          - generic [ref=e103]:
+            - textbox "Nominee Account Number" [ref=e104]
+            - generic: Nominee Account Number
+          - generic [ref=e107]:
+            - textbox "Nominee IFSC Code" [ref=e108]
+            - generic: Nominee IFSC Code
+          - generic [ref=e111]:
+            - textbox "Nominee Bank Name" [ref=e112]
+            - generic: Nominee Bank Name
+        - generic [ref=e113]:
+          - generic [ref=e114]:
+            - heading "Address for communication" [level=6] [ref=e115]
+            - generic [ref=e116]:
+              - heading "Same as Proposer Address" [level=6] [ref=e117]
+              - switch [ref=e118] [cursor=pointer]
+          - generic [ref=e122]:
+            - generic [ref=e125]:
+              - textbox "Door Number" [ref=e126]
+              - generic: Door Number
+            - generic [ref=e129]:
+              - textbox "Street" [ref=e130]
+              - generic: Street
+            - generic [ref=e133]:
+              - textbox "PinCode" [ref=e134]
+              - generic: PinCode
+            - generic [ref=e137]:
+              - generic [ref=e139] [cursor=pointer]:
+                - combobox [ref=e142]
+                - generic:
+                  - img:
+                    - img
+              - generic: Area
+            - generic [ref=e146]:
+              - generic [ref=e148] [cursor=pointer]:
+                - combobox [ref=e151]
+                - generic:
+                  - img:
+                    - img
+              - generic: City
+            - generic [ref=e155]:
+              - generic [ref=e157] [cursor=pointer]:
+                - combobox [ref=e160]
+                - generic:
+                  - img:
+                    - img
+              - generic: State
+      - generic [ref=e162]:
+        - generic [ref=e163]:
+          - text: Appointee Details
+          - img "info-circle" [ref=e164]:
+            - img [ref=e165]
+        - generic [ref=e169]:
+          - generic [ref=e172]:
+            - textbox "Appointee First Name" [ref=e173]
+            - generic: Appointee First Name *
+          - generic [ref=e176]:
+            - textbox "Appointee Middle Name" [ref=e177]
+            - generic: Appointee Middle Name
+          - generic [ref=e180]:
+            - textbox "Appointee Last Name" [ref=e181]
+            - generic: Appointee Last Name *
+          - generic [ref=e184]:
+            - generic [ref=e186] [cursor=pointer]:
+              - combobox [ref=e189]
+              - generic:
+                - img:
+                  - img
+            - generic: Appointee relationship with nominee *
+          - generic [ref=e193]:
+            - textbox "Appointee Address" [ref=e194]
+            - generic: Appointee Address *
+          - generic [ref=e196]:
+            - generic [ref=e199]:
+              - textbox [ref=e200]
+              - generic:
+                - img "Calendar Icon"
+            - generic: Date of Birth (DD-MM-YYYY)
+          - generic [ref=e203]:
+            - textbox "Appointee Mobile Number" [ref=e204]
+            - generic: Appointee Mobile Number *
+      - button "+ Add Nominee" [ref=e206] [cursor=pointer]
+      - generic [ref=e207]:
+        - button "Back" [ref=e208] [cursor=pointer]
+        - button "Next" [ref=e209] [cursor=pointer]
+```

@@ -1,0 +1,5 @@
+Logged in to DO user
+false
+Request data captued to Excel
+Beneficiary data captued to Excel
+Cheque Payment mode selected

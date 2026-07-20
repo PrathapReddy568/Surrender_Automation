@@ -1,0 +1,4 @@
+Final Status-BatchID Generation: Failed
+Final Status-EFT File Generation: Failed
+Reverse Feed File Uploaded
+Final Status-HDFC reverse feed upload: Failed

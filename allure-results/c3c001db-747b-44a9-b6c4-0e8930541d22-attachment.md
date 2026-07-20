@@ -1,0 +1,63 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - img "Shriram Life Insurance" [ref=e5]
+      - generic [ref=e7]: Service Helpdesk - 1800-103-6116
+    - generic [ref=e11]:
+      - img "Shriram Life Insurance" [ref=e13]
+      - generic [ref=e17]:
+        - paragraph [ref=e20]: Claim Details
+        - generic [ref=e21]:
+          - generic [ref=e23]:
+            - combobox [disabled] [ref=e24]:
+              - option "Select"
+              - option "Disability Claim"
+              - option "Critical Illness"
+              - option "Death Claim" [selected]
+              - option "Health-Cancer Care"
+            - generic: Request type
+          - generic [ref=e26]:
+            - textbox [disabled] [ref=e27]:
+              - /placeholder: " "
+              - text: NN012604000778
+            - generic: Enter policy number
+        - generic [ref=e28]:
+          - paragraph [ref=e30]: As per the policy document, below are the claimant details
+          - table [ref=e32]:
+            - rowgroup [ref=e33]:
+              - row "Claimant 1" [ref=e34]:
+                - cell "Claimant 1" [ref=e35]:
+                  - checkbox "Claimant 1" [ref=e36]
+                - cell "Claimant 1" [ref=e37]:
+                  - generic [ref=e38]: Claimant 1
+              - row "Claimant name HYTRGYU HGFD" [ref=e39]:
+                - cell "Claimant name" [ref=e40]:
+                  - paragraph [ref=e41]: Claimant name
+                - cell "HYTRGYU HGFD" [ref=e42]:
+                  - paragraph [ref=e43]: HYTRGYU HGFD
+              - row "Claimant relationship Brother" [ref=e44]:
+                - cell "Claimant relationship" [ref=e45]:
+                  - paragraph [ref=e46]: Claimant relationship
+                - cell "Brother" [ref=e47]:
+                  - paragraph [ref=e48]: Brother
+                - cell [ref=e49]
+          - generic [ref=e52]:
+            - textbox [ref=e53]:
+              - /placeholder: " "
+            - generic: Others
+        - generic [ref=e54]:
+          - button "Back" [ref=e56] [cursor=pointer]
+          - button "Proceed" [ref=e58] [cursor=pointer]
+    - text:    
+  - generic [ref=e60]:
+    - heading [level=2]
+    - paragraph [ref=e64]: Please choose or type the nominee
+    - group
+    - generic:
+      - generic [ref=e66]: "!"
+      - paragraph [ref=e67]: Not valid!
+    - button "OK" [active] [ref=e70] [cursor=pointer]
+```

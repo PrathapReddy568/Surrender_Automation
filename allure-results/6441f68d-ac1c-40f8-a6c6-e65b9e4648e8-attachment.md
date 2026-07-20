@@ -1,0 +1,55 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e5]:
+        - img "Shriram Life Insurance" [ref=e7]
+        - generic [ref=e9]: Service Helpdesk - 1800-103-6116
+    - generic [ref=e14]:
+      - img [ref=e17]
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - paragraph [ref=e22] [cursor=pointer]: Policy Details
+            - generic [ref=e25]:
+              - generic [ref=e27]:
+                - textbox [disabled] [ref=e28]:
+                  - /placeholder: " "
+                  - text: NN012604000751
+                - generic: Policy number
+              - generic [ref=e30]:
+                - textbox [disabled] [ref=e31]:
+                  - /placeholder: " "
+                  - text: XXXXXXX
+                - generic: Sum assured
+              - generic [ref=e33]:
+                - textbox [disabled] [ref=e34]:
+                  - /placeholder: " "
+                  - text: FGHY JHGR JHGFD
+                - generic: Deceased Name
+              - generic [ref=e36]:
+                - textbox "DD-MM-YYYY" [disabled] [ref=e37]: 08-05-2026
+                - generic: Date of Demise
+              - generic [ref=e39]:
+                - textbox [disabled] [ref=e40]: Male
+                - generic: Gender
+              - generic [ref=e42]:
+                - textbox [disabled] [ref=e43]:
+                  - /placeholder: " "
+                  - text: XXXXXXX060
+                - generic: Mobile number
+              - generic [ref=e45]:
+                - textbox [disabled] [ref=e46]:
+                  - /placeholder: " "
+                  - text: "26"
+                - generic: Age at Date of Demise
+          - paragraph [ref=e49] [cursor=pointer]: Personal Details
+          - paragraph [ref=e52] [cursor=pointer]: Other Details
+        - generic [ref=e54]:
+          - button "Back" [ref=e56] [cursor=pointer]
+          - button "Proceed" [ref=e58] [cursor=pointer]
+      - text:  
+  - generic [ref=e59]: Branch/Area/Location
+```

@@ -1,0 +1,58 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e5]:
+  - banner [ref=e7]:
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - img "Menu" [ref=e11] [cursor=pointer]
+        - img "img" [ref=e13]
+      - generic [ref=e14]:
+        - link "HomeIcon" [ref=e16] [cursor=pointer]:
+          - /url: /STATIMLIASTRA/mainDashboard
+          - img "HomeIcon" [ref=e18]
+        - generic [ref=e23] [cursor=pointer]: A
+        - paragraph [ref=e24] [cursor=pointer]:
+          - generic [ref=e25]: Hi ARTI AKASH THITE
+          - img [ref=e26]
+  - main [ref=e28]:
+    - generic [ref=e32]:
+      - link:
+        - /url: /STATIMLIASTRA/MyProposal
+      - generic [ref=e35]:
+        - img "arrow symbol" [ref=e36] [cursor=pointer]
+        - text: My Proposal
+      - generic [ref=e38]:
+        - generic [ref=e41]:
+          - generic [ref=e42]: In progress
+          - generic [ref=e43]:
+            - img "user" [ref=e47]:
+              - img [ref=e48]
+            - generic [ref=e51]:
+              - paragraph [ref=e52]: "-"
+              - paragraph [ref=e53]: "Mobile: -"
+            - button "Delete" [ref=e56] [cursor=pointer]:
+              - img "Delete" [ref=e58]
+            - progressbar [ref=e61]:
+              - generic "0%" [ref=e66]
+          - generic [ref=e67]:
+            - generic [ref=e69]:
+              - paragraph [ref=e70]: Proposal type
+              - paragraph [ref=e71]: "-"
+            - generic [ref=e73]:
+              - paragraph [ref=e74]: Application number
+              - paragraph [ref=e75]: "-"
+            - generic [ref=e79]:
+              - paragraph [ref=e80]: Plan name
+              - paragraph [ref=e81]: "-"
+            - generic [ref=e85]:
+              - paragraph [ref=e86]: Payment status
+              - paragraph [ref=e87]: "-"
+            - generic [ref=e88]:
+              - generic:
+                - paragraph
+                - paragraph
+            - button "Continue proposal" [ref=e93] [cursor=pointer]:
+              - generic [ref=e94]: Continue proposal
+        - paragraph [ref=e100]: Progress tracker
+```

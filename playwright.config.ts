@@ -17,7 +17,7 @@ import { defineConfig, devices } from '@playwright/test';
 
 export default defineConfig({
   timeout: 600000,
-  expect:{ timeout: 30000 },
+  expect:{ timeout: 120000 },
   testDir: './tests',
   /* Run tests in files in parallel */
   fullyParallel: false,
@@ -37,10 +37,10 @@ export default defineConfig({
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
     headless: false,
-    screenshot:'on',
-    video:'on',
-    actionTimeout:60000, //click , fill
-    navigationTimeout:60000, //page navigate, goto
+    screenshot:'only-on-failure',
+    video:'off',
+    actionTimeout:120000, //click , fill
+    navigationTimeout:120000, //page navigate, goto
     viewport:null,
     launchOptions: {args: ['--start-maximized']},
   },

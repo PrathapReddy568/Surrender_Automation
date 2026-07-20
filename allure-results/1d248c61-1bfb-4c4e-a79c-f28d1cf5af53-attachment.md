@@ -1,0 +1,255 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e7]:
+    - banner [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - button "menu" [ref=e13] [cursor=pointer]:
+            - img "menu" [ref=e15]:
+              - img [ref=e16]
+          - img "img" [ref=e19]
+        - generic [ref=e20]:
+          - paragraph [ref=e21]:
+            - img "Location" [ref=e22]
+            - generic [ref=e23]: Secunderabad-DO
+          - link "HomeIcon" [ref=e24] [cursor=pointer]:
+            - /url: /ServiceExcellence/home
+            - img "HomeIcon" [ref=e25]
+          - link "NotificationIcon" [ref=e26] [cursor=pointer]:
+            - /url: "#"
+            - img "NotificationIcon" [ref=e27]
+          - link "UserIcon Hi BUSABOINA MANASA down" [ref=e32] [cursor=pointer]:
+            - /url: "#"
+            - img "UserIcon" [ref=e33]
+            - paragraph [ref=e35]: Hi BUSABOINA MANASA
+            - img "down" [ref=e36]:
+              - img [ref=e37]
+    - main [ref=e39]:
+      - generic [ref=e41]:
+        - generic [ref=e44]: Surrender Tracker
+        - generic [ref=e46]:
+          - generic [ref=e47]:
+            - generic [ref=e49]:
+              - generic [ref=e51] [cursor=pointer]:
+                - generic [ref=e53]:
+                  - combobox [ref=e55]
+                  - generic "Month and Year" [ref=e56]
+                - generic:
+                  - img:
+                    - img
+              - generic: Search By
+            - generic [ref=e58]:
+              - generic [ref=e61]:
+                - textbox [ref=e62]: May-2026
+                - generic:
+                  - img "calendar":
+                    - img
+                - button "close-circle" [ref=e63] [cursor=pointer]:
+                  - img "close-circle" [ref=e64]:
+                    - img [ref=e65]
+              - generic: Select Month & year
+            - button "search Search" [ref=e69] [cursor=pointer]:
+              - img "search" [ref=e71]:
+                - img [ref=e72]
+              - generic [ref=e74]: Search
+            - button "download Download" [ref=e77] [cursor=pointer]:
+              - img "download" [ref=e79]:
+                - img [ref=e80]
+              - generic [ref=e82]: Download
+            - button "snippets Create New Request" [ref=e85] [cursor=pointer]:
+              - img "snippets" [ref=e87]:
+                - img [ref=e88]
+              - generic [ref=e90]: Create New Request
+          - generic [ref=e95]:
+            - generic [ref=e97]:
+              - table [ref=e99]:
+                - rowgroup [ref=e116]:
+                  - row "more Request ID search Request Date search Division search Policy Number search Life Assured search Aversion Status filter QC Status filter Indemnity status filter Surrender status search DO Maker search FR Status Service Ready Payout Ready View" [ref=e117]:
+                    - columnheader "more Request ID search" [ref=e118]:
+                      - generic [ref=e119]:
+                        - generic [ref=e121]:
+                          - img "more" [ref=e122] [cursor=pointer]:
+                            - img [ref=e123]
+                          - text: Request ID
+                        - button "search" [ref=e125] [cursor=pointer]:
+                          - img "search" [ref=e126]:
+                            - img [ref=e127]
+                    - columnheader "Request Date search" [ref=e129]:
+                      - generic [ref=e130]:
+                        - generic [ref=e131]: Request Date
+                        - button "search" [ref=e132] [cursor=pointer]:
+                          - img "search" [ref=e133]:
+                            - img [ref=e134]
+                    - columnheader "Division search" [ref=e136]:
+                      - generic [ref=e137]:
+                        - generic [ref=e138]: Division
+                        - button "search" [ref=e139] [cursor=pointer]:
+                          - img "search" [ref=e140]:
+                            - img [ref=e141]
+                    - columnheader "Policy Number search" [ref=e143]:
+                      - generic [ref=e144]:
+                        - generic [ref=e145]: Policy Number
+                        - button "search" [ref=e146] [cursor=pointer]:
+                          - img "search" [ref=e147]:
+                            - img [ref=e148]
+                    - columnheader "Life Assured search" [ref=e150]:
+                      - generic [ref=e151]:
+                        - generic [ref=e152]: Life Assured
+                        - button "search" [ref=e153] [cursor=pointer]:
+                          - img "search" [ref=e154]:
+                            - img [ref=e155]
+                    - columnheader "Aversion Status filter" [ref=e157]:
+                      - generic [ref=e158]:
+                        - generic [ref=e159]: Aversion Status
+                        - button "filter" [ref=e160] [cursor=pointer]:
+                          - img "filter" [ref=e161]:
+                            - img [ref=e162]
+                    - columnheader "QC Status filter" [ref=e164]:
+                      - generic [ref=e165]:
+                        - generic [ref=e166]: QC Status
+                        - button "filter" [ref=e167] [cursor=pointer]:
+                          - img "filter" [ref=e168]:
+                            - img [ref=e169]
+                    - columnheader "Indemnity status filter" [ref=e171]:
+                      - generic [ref=e172]:
+                        - generic [ref=e173]: Indemnity status
+                        - button "filter" [ref=e174] [cursor=pointer]:
+                          - img "filter" [ref=e175]:
+                            - img [ref=e176]
+                    - columnheader "Surrender status search" [ref=e178]:
+                      - generic [ref=e179]:
+                        - generic [ref=e180]: Surrender status
+                        - button "search" [ref=e181] [cursor=pointer]:
+                          - img "search" [ref=e182]:
+                            - img [ref=e183]
+                    - columnheader "DO Maker search" [ref=e185]:
+                      - generic [ref=e186]:
+                        - generic [ref=e187]: DO Maker
+                        - button "search" [ref=e188] [cursor=pointer]:
+                          - img "search" [ref=e189]:
+                            - img [ref=e190]
+                    - columnheader "FR Status" [ref=e192]
+                    - columnheader "Service Ready" [ref=e193]
+                    - columnheader "Payout Ready" [ref=e194]
+                    - columnheader "View" [ref=e195]
+                    - columnheader [ref=e196]
+              - table [ref=e198]:
+                - rowgroup [ref=e214]:
+                  - row "769079 18/05/2026 SECUNDERABAD DO NP071703099719 GOLLAKUNTA VENKATAIAH Pending Pending Not Applicable Pending SecDOAdmin No FR 0 0 eye" [ref=e215]:
+                    - cell "769079" [ref=e216]:
+                      - generic [ref=e217]: "769079"
+                    - cell "18/05/2026" [ref=e218]:
+                      - generic [ref=e219]: 18/05/2026
+                    - cell "SECUNDERABAD DO" [ref=e220]:
+                      - generic [ref=e221]: SECUNDERABAD DO
+                    - cell "NP071703099719" [ref=e222]:
+                      - generic [ref=e223]: NP071703099719
+                    - cell "GOLLAKUNTA VENKATAIAH" [ref=e224]:
+                      - generic [ref=e225]: GOLLAKUNTA VENKATAIAH
+                    - cell "Pending" [ref=e226]:
+                      - generic [ref=e227]: Pending
+                    - cell "Pending" [ref=e228]:
+                      - generic [ref=e229]: Pending
+                    - cell "Not Applicable" [ref=e230]:
+                      - generic [ref=e231]: Not Applicable
+                    - cell "Pending" [ref=e232]:
+                      - generic [ref=e233]: Pending
+                    - cell "SecDOAdmin" [ref=e234]:
+                      - generic [ref=e235]: SecDOAdmin
+                    - cell "No FR" [ref=e236]
+                    - cell "0" [ref=e237]:
+                      - progressbar [ref=e239] [cursor=pointer]:
+                        - generic "0%" [ref=e244]
+                    - cell "0" [ref=e245]:
+                      - progressbar [ref=e247] [cursor=pointer]:
+                        - generic "0%" [ref=e252]
+                    - cell "eye" [ref=e253]:
+                      - img "eye" [ref=e255] [cursor=pointer]:
+                        - img [ref=e256]
+                  - row "769078 16/05/2026 SECUNDERABAD DO NN011809118665 RAMAN KUMAR Pending Pending Not Applicable Pending SecDOAdmin No FR 0 0 eye" [ref=e258]:
+                    - cell "769078" [ref=e259]:
+                      - generic [ref=e260]: "769078"
+                    - cell "16/05/2026" [ref=e261]:
+                      - generic [ref=e262]: 16/05/2026
+                    - cell "SECUNDERABAD DO" [ref=e263]:
+                      - generic [ref=e264]: SECUNDERABAD DO
+                    - cell "NN011809118665" [ref=e265]:
+                      - generic [ref=e266]: NN011809118665
+                    - cell "RAMAN KUMAR" [ref=e267]:
+                      - generic [ref=e268]: RAMAN KUMAR
+                    - cell "Pending" [ref=e269]:
+                      - generic [ref=e270]: Pending
+                    - cell "Pending" [ref=e271]:
+                      - generic [ref=e272]: Pending
+                    - cell "Not Applicable" [ref=e273]:
+                      - generic [ref=e274]: Not Applicable
+                    - cell "Pending" [ref=e275]:
+                      - generic [ref=e276]: Pending
+                    - cell "SecDOAdmin" [ref=e277]:
+                      - generic [ref=e278]: SecDOAdmin
+                    - cell "No FR" [ref=e279]
+                    - cell "0" [ref=e280]:
+                      - progressbar [ref=e282] [cursor=pointer]:
+                        - generic "0%" [ref=e287]
+                    - cell "0" [ref=e288]:
+                      - progressbar [ref=e290] [cursor=pointer]:
+                        - generic "0%" [ref=e295]
+                    - cell "eye" [ref=e296]:
+                      - img "eye" [ref=e298] [cursor=pointer]:
+                        - img [ref=e299]
+                  - row "769074 13/05/2026 SECUNDERABAD DO NP011707106802 CHITURI NAGAMANI Pending Pending Not Applicable Pending SecDOAdmin No FR 0 0 eye" [ref=e301]:
+                    - cell "769074" [ref=e302]:
+                      - generic [ref=e303]: "769074"
+                    - cell "13/05/2026" [ref=e304]:
+                      - generic [ref=e305]: 13/05/2026
+                    - cell "SECUNDERABAD DO" [ref=e306]:
+                      - generic [ref=e307]: SECUNDERABAD DO
+                    - cell "NP011707106802" [ref=e308]:
+                      - generic [ref=e309]: NP011707106802
+                    - cell "CHITURI NAGAMANI" [ref=e310]:
+                      - generic [ref=e311]: CHITURI NAGAMANI
+                    - cell "Pending" [ref=e312]:
+                      - generic [ref=e313]: Pending
+                    - cell "Pending" [ref=e314]:
+                      - generic [ref=e315]: Pending
+                    - cell "Not Applicable" [ref=e316]:
+                      - generic [ref=e317]: Not Applicable
+                    - cell "Pending" [ref=e318]:
+                      - generic [ref=e319]: Pending
+                    - cell "SecDOAdmin" [ref=e320]:
+                      - generic [ref=e321]: SecDOAdmin
+                    - cell "No FR" [ref=e322]
+                    - cell "0" [ref=e323]:
+                      - progressbar [ref=e325] [cursor=pointer]:
+                        - generic "0%" [ref=e330]
+                    - cell "0" [ref=e331]:
+                      - progressbar [ref=e333] [cursor=pointer]:
+                        - generic "0%" [ref=e338]
+                    - cell "eye" [ref=e339]:
+                      - img "eye" [ref=e341] [cursor=pointer]:
+                        - img [ref=e342]
+            - list [ref=e344]:
+              - listitem "Previous Page" [ref=e345]:
+                - button "left" [disabled] [ref=e346]:
+                  - img "left" [ref=e347]:
+                    - img [ref=e348]
+              - listitem "1" [ref=e350] [cursor=pointer]:
+                - generic [ref=e351]: "1"
+              - listitem "Next Page" [ref=e352]:
+                - button "right" [disabled] [ref=e353]:
+                  - img "right" [ref=e354]:
+                    - img [ref=e355]
+  - generic [ref=e359]:
+    - generic [ref=e361]:
+      - textbox [active] [ref=e363]
+      - generic: Search Policy Number
+    - generic [ref=e364]:
+      - button "search Search" [ref=e366] [cursor=pointer]:
+        - img "search" [ref=e368]:
+          - img [ref=e369]
+        - generic [ref=e371]: Search
+      - button "Reset" [ref=e373] [cursor=pointer]:
+        - generic [ref=e374]: Reset
+```

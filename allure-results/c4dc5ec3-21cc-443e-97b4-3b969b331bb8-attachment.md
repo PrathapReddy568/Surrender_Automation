@@ -1,0 +1,90 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e5]: "\"New Screen ALERT! – SO Mobile Tracker, will help you view and approve all NEW SO applications from ASTRA Mobile app”. Cash collection cannot exceed Rs.1,99,999/ per policy in a Fin.Year or from one customer in a day for multiple policies including renewals. Attracts 100% penalty if exceeds Rs.1,99,999/-."
+  - table [ref=e6]:
+    - rowgroup [ref=e7]:
+      - 'row "Last Login: 04/05/2026 03:36 PM Version : 4.0.0 Premium Calculator Hello, PRADEEPTA KUMAR PANDA Hyderabad Main, Branch" [ref=e8]':
+        - 'cell "Last Login: 04/05/2026 03:36 PM Version : 4.0.0 Premium Calculator" [ref=e9]':
+          - table [ref=e10]:
+            - rowgroup [ref=e11]:
+              - 'row "Last Login: 04/05/2026 03:36 PM Version : 4.0.0 Premium Calculator" [ref=e12]':
+                - cell [ref=e13]
+                - 'cell "Last Login: 04/05/2026 03:36 PM Version : 4.0.0 Premium Calculator" [ref=e14]':
+                  - table [ref=e15]:
+                    - rowgroup [ref=e16]:
+                      - row [ref=e17]:
+                        - cell [ref=e18]
+                      - 'row "Last Login: 04/05/2026 03:36 PM Version : 4.0.0 Premium Calculator" [ref=e19]':
+                        - 'cell "Last Login: 04/05/2026 03:36 PM" [ref=e20]':
+                          - img [ref=e21]
+                          - text: "Last Login: 04/05/2026 03:36 PM"
+                        - 'cell "Version : 4.0.0" [ref=e22]':
+                          - img [ref=e23]
+                          - text: "Version : 4.0.0"
+                        - cell [ref=e24]
+                        - cell "Premium Calculator" [ref=e25]:
+                          - link "Premium Calculator" [ref=e26] [cursor=pointer]:
+                            - /url: javascript:__doPostBack('lnkCalculator','')
+        - cell "Hello, PRADEEPTA KUMAR PANDA Hyderabad Main, Branch" [ref=e27]:
+          - table:
+            - rowgroup:
+              - row "Hello, PRADEEPTA KUMAR PANDA":
+                - cell "Hello, PRADEEPTA KUMAR PANDA" [ref=e28]:
+                  - text: Hello, PRADEEPTA KUMAR PANDA
+                  - img [ref=e29]
+              - row "Hyderabad Main, Branch":
+                - cell "Hyderabad Main, Branch" [ref=e30]
+              - row:
+                - cell [ref=e31]
+  - table [ref=e34]:
+    - rowgroup [ref=e35]:
+      - row "Report Tray" [ref=e36]:
+        - cell "Report Tray" [ref=e37]:
+          - link "Report Tray" [ref=e38] [cursor=pointer]:
+            - /url: javascript:__doPostBack('LbtnRepTray','')
+  - table [ref=e40]:
+    - rowgroup [ref=e41]:
+      - row "Masters Receipts Proposal Reports Services Administration Exit" [ref=e42]:
+        - cell "Masters Receipts Proposal Reports Services Administration Exit" [ref=e43]:
+          - table [ref=e46]:
+            - rowgroup [ref=e47]:
+              - row "Masters Receipts Proposal Reports Services Administration Exit" [ref=e48]:
+                - cell "Masters" [ref=e49]:
+                  - table [ref=e50] [cursor=pointer]:
+                    - rowgroup [ref=e51]:
+                      - row "Masters" [ref=e52]:
+                        - cell "Masters" [ref=e53]
+                - cell "Receipts" [ref=e54]:
+                  - table [ref=e55] [cursor=pointer]:
+                    - rowgroup [ref=e56]:
+                      - row "Receipts" [ref=e57]:
+                        - cell "Receipts" [ref=e58]
+                - cell "Proposal" [ref=e59]:
+                  - table [ref=e60] [cursor=pointer]:
+                    - rowgroup [ref=e61]:
+                      - row "Proposal" [ref=e62]:
+                        - cell "Proposal" [ref=e63]
+                - cell "Reports" [ref=e64]:
+                  - table [ref=e65] [cursor=pointer]:
+                    - rowgroup [ref=e66]:
+                      - row "Reports" [ref=e67]:
+                        - cell "Reports" [ref=e68]
+                - cell "Services" [ref=e69]:
+                  - table [ref=e70] [cursor=pointer]:
+                    - rowgroup [ref=e71]:
+                      - row "Services" [ref=e72]:
+                        - cell "Services" [ref=e73]
+                - cell "Administration" [ref=e74]:
+                  - table [ref=e75] [cursor=pointer]:
+                    - rowgroup [ref=e76]:
+                      - row "Administration" [ref=e77]:
+                        - cell "Administration" [ref=e78]
+                - cell "Exit" [ref=e79]:
+                  - table [ref=e80] [cursor=pointer]:
+                    - rowgroup [ref=e81]:
+                      - row "Exit" [ref=e82]:
+                        - cell "Exit" [ref=e83]
+  - generic [ref=e84]: The Site is optimized and best viewed in IE 9.0+ with 1024x768 resolution.
+```

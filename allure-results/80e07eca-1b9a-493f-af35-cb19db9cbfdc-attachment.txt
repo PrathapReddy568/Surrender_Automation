@@ -1,0 +1,8 @@
+Logged in to DO user
+false
+Entered ULIP loop in surrender tracker
+Captured the Request Details card
+Captured the Beneficiary Details card
+Cheque Payment mode selected
+Surrender Value card opened
+Surrender policy data captured

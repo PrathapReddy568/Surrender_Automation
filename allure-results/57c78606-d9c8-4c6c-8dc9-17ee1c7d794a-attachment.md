@@ -1,0 +1,660 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e7]:
+    - banner [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - button "menu" [ref=e13] [cursor=pointer]:
+            - img "menu" [ref=e15]:
+              - img [ref=e16]
+          - img "img" [ref=e19]
+        - generic [ref=e20]:
+          - paragraph [ref=e21]:
+            - img "Location" [ref=e22]
+            - generic [ref=e23]: Secunderabad-DO
+          - link "HomeIcon" [ref=e24] [cursor=pointer]:
+            - /url: /ServiceExcellence/home
+            - img "HomeIcon" [ref=e25]
+          - link "NotificationIcon" [ref=e26] [cursor=pointer]:
+            - /url: "#"
+            - img "NotificationIcon" [ref=e27]
+          - link "UserIcon Hi SecDOAdmin down" [ref=e32] [cursor=pointer]:
+            - /url: "#"
+            - img "UserIcon" [ref=e33]
+            - paragraph [ref=e35]: Hi SecDOAdmin
+            - img "down" [ref=e36]:
+              - img [ref=e37]
+    - main [ref=e39]:
+      - generic [ref=e41]:
+        - generic [ref=e43]:
+          - generic [ref=e44]: Surrender Tracker
+          - img [ref=e47] [cursor=pointer]
+        - generic [ref=e49]:
+          - generic [ref=e50]:
+            - generic [ref=e51]:
+              - generic [ref=e54]:
+                - textbox [ref=e56]: NN011809118515
+                - generic: Search By
+              - generic [ref=e60]:
+                - generic [ref=e61]:
+                  - radio "Query" [disabled] [ref=e63]
+                  - generic [ref=e65]: Query
+                - generic [ref=e66]:
+                  - radio "Request" [checked] [disabled] [ref=e68]
+                  - generic [ref=e70]: Request
+              - button "search" [ref=e76] [cursor=pointer]:
+                - img "search" [ref=e78]:
+                  - img [ref=e79]
+            - button "file-text Omini Documents" [ref=e84] [cursor=pointer]:
+              - img "file-text" [ref=e86]:
+                - img [ref=e87]
+              - generic [ref=e89]: Omini Documents
+          - generic [ref=e90]:
+            - generic [ref=e92]:
+              - generic [ref=e93]:
+                - generic [ref=e94]:
+                  - paragraph [ref=e95]:
+                    - generic [ref=e96]: Customer Id
+                    - generic [ref=e97]: ":"
+                    - generic [ref=e98]: R001100094
+                  - paragraph [ref=e99]:
+                    - generic [ref=e100]: Customer Name
+                    - generic [ref=e101]: ":"
+                    - generic [ref=e102]: RASMITA SAHU
+                - generic [ref=e103]:
+                  - paragraph [ref=e104]:
+                    - generic [ref=e105]: Policy No
+                    - generic [ref=e106]: ":"
+                    - generic [ref=e107]: NN011809118515
+                  - paragraph [ref=e108]:
+                    - generic [ref=e109]: Plan Name
+                    - generic [ref=e110]: ":"
+                    - generic [ref=e111]: SHRIRAM LIFE ASSURED INCOME PLAN
+              - generic [ref=e112]:
+                - paragraph [ref=e113]:
+                  - generic [ref=e114]: Proposer Name
+                  - generic [ref=e115]: ":"
+                  - generic [ref=e116]: "-"
+                - paragraph [ref=e117]:
+                  - generic [ref=e118]: Assignee Name
+                  - generic [ref=e119]: ":"
+                  - generic [ref=e120]: "-"
+                - paragraph [ref=e121]:
+                  - generic [ref=e122]: Mobile No.
+                  - generic [ref=e123]: ":"
+                  - generic [ref=e124]: +91 9642914060
+                - paragraph [ref=e125]:
+                  - generic [ref=e126]: Life Type
+                  - generic [ref=e127]: ":"
+                  - generic [ref=e128]: Own Life
+                - paragraph [ref=e129]:
+                  - generic [ref=e130]: Divisional Office
+                  - generic [ref=e131]: ":"
+                  - generic [ref=e132]: CHENNAI DO
+                - paragraph [ref=e133]:
+                  - generic [ref=e134]: Mobile No. Verified
+                  - generic [ref=e135]: ":"
+                  - generic [ref=e136]: "--"
+                - paragraph [ref=e137]:
+                  - generic [ref=e138]: D.O.C
+                  - generic [ref=e139]: ":"
+                  - generic [ref=e140]: 20-09-2018
+                - paragraph [ref=e141]:
+                  - generic [ref=e142]: F.U.P
+                  - generic [ref=e143]: ":"
+                  - generic [ref=e144]: 20-09-2026
+                - paragraph [ref=e145]:
+                  - generic [ref=e146]: Email ID
+                  - generic [ref=e147]: ":"
+                  - generic [ref=e148]: "-"
+                - paragraph [ref=e149]:
+                  - generic [ref=e150]: Sum Assured
+                  - generic [ref=e151]: ":"
+                  - generic [ref=e152]: "200000"
+                - paragraph [ref=e153]:
+                  - generic [ref=e154]: Policy Term
+                  - generic [ref=e155]: ":"
+                  - generic [ref=e156]: "10"
+                - paragraph [ref=e157]:
+                  - generic [ref=e158]: Email ID Verified
+                  - generic [ref=e159]: ":"
+                  - generic [ref=e160]: "-"
+                - paragraph [ref=e161]:
+                  - generic [ref=e162]: Premium / Payment Term
+                  - generic [ref=e163]: ":"
+                  - generic [ref=e164]: "10"
+                - paragraph [ref=e165]:
+                  - generic [ref=e166]: Premium Mode
+                  - generic [ref=e167]: ":"
+                  - generic [ref=e168]: Yearly
+                - paragraph [ref=e169]:
+                  - generic [ref=e170]: Installment Premium
+                  - generic [ref=e171]: ":"
+                  - generic [ref=e172]: "20550"
+                - paragraph [ref=e173]:
+                  - generic [ref=e174]: Basic Premium
+                  - generic [ref=e175]: ":"
+                  - generic [ref=e176]: "20000"
+                - paragraph [ref=e177]:
+                  - generic [ref=e178]: Annual Premium
+                  - generic [ref=e179]: ":"
+                  - generic [ref=e180]: "20000"
+                - paragraph [ref=e181]:
+                  - generic [ref=e182]: Rider Premium
+                  - generic [ref=e183]: ":"
+                  - generic [ref=e184]: "-"
+                - paragraph [ref=e185]:
+                  - generic [ref=e186]: Policy Status
+                  - generic [ref=e187]: ":"
+                  - generic [ref=e188]: InForce
+                - paragraph [ref=e189]:
+                  - generic [ref=e190]: Policy Sub Status
+                  - generic [ref=e191]: ":"
+                  - generic [ref=e192]: Inforce
+                - paragraph [ref=e193]:
+                  - generic [ref=e194]: Customer Nationality
+                  - generic [ref=e195]: ":"
+                  - generic [ref=e196]: Indian
+                - paragraph [ref=e197]:
+                  - generic [ref=e198]: Plan Option
+                  - generic [ref=e199]: ":"
+                  - generic [ref=e200]: Traditional
+                - paragraph [ref=e201]:
+                  - generic [ref=e202]: Risk Category
+                  - generic [ref=e203]: ":"
+                  - generic [ref=e204]: "-"
+                - paragraph [ref=e205]:
+                  - generic [ref=e206]: KYC Valid Till
+                  - generic [ref=e207]: ":"
+                  - generic [ref=e208]: "-"
+            - generic [ref=e209]:
+              - generic [ref=e212]:
+                - button "down Request Details" [expanded] [ref=e213] [cursor=pointer]:
+                  - img "down" [ref=e215]:
+                    - img [ref=e216]
+                  - generic [ref=e218]: Request Details
+                - generic [ref=e222]:
+                  - generic [ref=e223]:
+                    - generic [ref=e226]:
+                      - generic [ref=e228] [cursor=pointer]:
+                        - generic [ref=e230]:
+                          - combobox [ref=e232]
+                          - generic "Policyholder" [ref=e233]
+                        - generic:
+                          - img:
+                            - img
+                      - generic: Request Received From
+                    - generic [ref=e236]:
+                      - generic [ref=e238] [cursor=pointer]:
+                        - generic [ref=e240]:
+                          - combobox [ref=e242]
+                          - generic "By Hand" [ref=e243]
+                        - generic:
+                          - img:
+                            - img
+                      - generic: Received Through
+                    - generic [ref=e247]:
+                      - textbox [ref=e249]: PrathpReddy
+                      - generic: By Hand
+                    - generic [ref=e252]:
+                      - generic [ref=e255]:
+                        - textbox [ref=e256]: 16-05-2026 07:02 AM
+                        - generic:
+                          - img "calendar":
+                            - img
+                        - button "close-circle" [ref=e257] [cursor=pointer]:
+                          - img "close-circle" [ref=e258]:
+                            - img [ref=e259]
+                      - generic: Received Date and Time
+                  - generic [ref=e261]:
+                    - generic [ref=e263]:
+                      - generic [ref=e264]: Signature Matched
+                      - switch "Yes No" [checked] [ref=e266] [cursor=pointer]:
+                        - generic [ref=e268]:
+                          - generic: "Yes"
+                          - generic: "No"
+                    - generic [ref=e270]:
+                      - generic [ref=e271]: Policy Bond Available
+                      - switch "Yes No" [checked] [ref=e273] [cursor=pointer]:
+                        - generic [ref=e275]:
+                          - generic: "Yes"
+                          - generic: "No"
+                    - generic [ref=e277]:
+                      - generic [ref=e278]: Emergency Aversion
+                      - switch "Yes No" [checked] [ref=e280] [cursor=pointer]:
+                        - generic [ref=e282]:
+                          - generic: "Yes"
+                          - generic: "No"
+              - generic [ref=e285]:
+                - button "down Beneficiary Details" [expanded] [ref=e286] [cursor=pointer]:
+                  - img "down" [ref=e288]:
+                    - img [ref=e289]
+                  - generic [ref=e291]: Beneficiary Details
+                - generic [ref=e296]:
+                  - generic [ref=e299]:
+                    - generic [ref=e301] [cursor=pointer]:
+                      - generic [ref=e303]:
+                        - combobox [ref=e305]
+                        - generic "Life Assured" [ref=e306]
+                      - generic:
+                        - img:
+                          - img
+                    - generic: Beneficiary Type
+                  - generic [ref=e310]:
+                    - textbox [disabled] [ref=e312]: RASMITA SAHU
+                    - generic: Beneficiary Name
+                  - generic [ref=e315]:
+                    - generic [ref=e317] [cursor=pointer]:
+                      - generic [ref=e319]:
+                        - combobox [ref=e321]
+                        - generic "Indian" [ref=e322]
+                      - generic:
+                        - img:
+                          - img
+                    - generic: Residential Status
+                  - generic [ref=e325]:
+                    - generic [ref=e327] [cursor=pointer]:
+                      - generic [ref=e329]:
+                        - combobox [ref=e331]
+                        - generic "Cheque" [ref=e332]
+                      - generic:
+                        - img:
+                          - img
+                    - generic: Payment Mode
+                  - generic [ref=e335]:
+                    - textbox [ref=e337]
+                    - generic: Confirmation Mobile No.
+                  - generic [ref=e339]:
+                    - generic [ref=e341] [cursor=pointer]:
+                      - generic [ref=e343]:
+                        - combobox [disabled] [ref=e345]
+                        - generic "No" [ref=e346]
+                      - generic:
+                        - img:
+                          - img
+                    - generic: 80C
+              - button "up Surrender Value" [ref=e350] [cursor=pointer]:
+                - img "up" [ref=e352]:
+                  - img [ref=e353]
+                - generic [ref=e355]: Surrender Value
+              - button "up Downloads" [ref=e359] [cursor=pointer]:
+                - img "up" [ref=e361]:
+                  - img [ref=e362]
+                - generic [ref=e364]: Downloads
+              - generic [ref=e367]:
+                - button "down Requirement" [expanded] [ref=e368] [cursor=pointer]:
+                  - img "down" [ref=e370]:
+                    - img [ref=e371]
+                  - generic [ref=e373]: Requirement
+                - generic [ref=e377]:
+                  - paragraph [ref=e378]
+                  - paragraph [ref=e379]:
+                    - generic [ref=e380]:
+                      - text: "Note: Supported formats are .tif, .tiff, .jpg, .jpeg, .pdf, .png, .bmp. Convert the file to a supported format before uploading."
+                      - text: The maximum file size should be 5MB.
+                    - generic [ref=e381]:
+                      - generic [ref=e382]: (*) - Mandatory Documents
+                      - generic [ref=e383]: (**) - Conditional Mandatory Documents
+                  - generic [ref=e389]:
+                    - table [ref=e393]:
+                      - rowgroup:
+                        - row
+                      - rowgroup [ref=e395]:
+                        - 'row "Document Name : ** Collection Status : Received Status Received Date and Time : calendar Received Date and Time Remarks : Upload : inbox Upload Action : export history file-sync" [ref=e396]':
+                          - 'cell "Document Name : ** Collection Status : Received Status Received Date and Time : calendar Received Date and Time Remarks : Upload : inbox Upload Action : export history file-sync" [ref=e397]':
+                            - generic [ref=e398]:
+                              - generic [ref=e400]:
+                                - generic [ref=e401]: Document Name
+                                - generic [ref=e402]: ":"
+                                - generic [ref=e404]: "**"
+                              - generic [ref=e406]:
+                                - generic [ref=e407]: Collection Status
+                                - generic [ref=e408]: ":"
+                                - generic [ref=e411]:
+                                  - generic [ref=e413] [cursor=pointer]:
+                                    - generic [ref=e415]:
+                                      - combobox [ref=e417]
+                                      - generic "Received" [ref=e418]
+                                    - generic:
+                                      - img:
+                                        - img
+                                  - generic: Status
+                              - generic [ref=e420]:
+                                - generic [ref=e421]: Received Date and Time
+                                - generic [ref=e422]: ":"
+                                - generic [ref=e425]:
+                                  - generic [ref=e428]:
+                                    - textbox [active] [ref=e429]
+                                    - generic:
+                                      - img "calendar":
+                                        - img
+                                  - generic: Received Date and Time
+                              - generic [ref=e431]:
+                                - generic [ref=e432]: Remarks
+                                - generic [ref=e433]: ":"
+                                - textbox [ref=e439]
+                              - generic [ref=e441]:
+                                - generic [ref=e442]: Upload
+                                - generic [ref=e443]: ":"
+                                - button "inbox Upload" [ref=e452] [cursor=pointer]:
+                                  - img "inbox" [ref=e454]:
+                                    - img [ref=e455]
+                                  - generic [ref=e457]: Upload
+                              - generic [ref=e459]:
+                                - generic [ref=e460]: Action
+                                - generic [ref=e461]: ":"
+                                - generic [ref=e464]:
+                                  - button [disabled] [ref=e468]:
+                                    - generic:
+                                      - img
+                                  - button "export" [disabled] [ref=e472]:
+                                    - generic:
+                                      - img "export":
+                                        - img
+                                  - button "history" [disabled] [ref=e476]:
+                                    - generic:
+                                      - img "history":
+                                        - img
+                                  - button "file-sync" [ref=e480] [cursor=pointer]:
+                                    - img "file-sync" [ref=e482]:
+                                      - img [ref=e483]
+                    - list [ref=e485]:
+                      - listitem "Previous Page" [ref=e486]:
+                        - button "left" [disabled] [ref=e487]:
+                          - img "left" [ref=e488]:
+                            - img [ref=e489]
+                      - listitem "1" [ref=e491] [cursor=pointer]:
+                        - generic [ref=e492]: "1"
+                      - listitem "Next Page" [ref=e493]:
+                        - button "right" [disabled] [ref=e494]:
+                          - img "right" [ref=e495]:
+                            - img [ref=e496]
+              - button "up Policy Remarks" [ref=e501] [cursor=pointer]:
+                - img "up" [ref=e503]:
+                  - img [ref=e504]
+                - generic [ref=e506]: Policy Remarks
+              - button "up DO Remarks" [ref=e510] [cursor=pointer]:
+                - img "up" [ref=e512]:
+                  - img [ref=e513]
+                - generic [ref=e515]: DO Remarks
+            - generic [ref=e516]:
+              - button "save Save" [ref=e519] [cursor=pointer]:
+                - img "save" [ref=e521]:
+                  - img [ref=e522]
+                - generic [ref=e524]: Save
+              - button "close-circle Close" [ref=e527] [cursor=pointer]:
+                - img "close-circle" [ref=e529]:
+                  - img [ref=e530]
+                - generic [ref=e532]: Close
+  - generic [ref=e535]:
+    - generic [ref=e537]:
+      - generic [ref=e538]:
+        - generic [ref=e539]:
+          - button "Last year (Control + left)" [ref=e540] [cursor=pointer]
+          - button "Previous month (PageUp)" [ref=e542] [cursor=pointer]
+          - generic [ref=e544]:
+            - button "Choose a month" [ref=e545] [cursor=pointer]: May
+            - button "Choose a year" [ref=e546] [cursor=pointer]: "2026"
+          - button "Next month (PageDown)" [ref=e547] [cursor=pointer]
+          - button "Next year (Control + right)" [ref=e549] [cursor=pointer]
+        - table [ref=e552]:
+          - rowgroup [ref=e553]:
+            - row "Su Mo Tu We Th Fr Sa" [ref=e554]:
+              - columnheader "Su" [ref=e555]
+              - columnheader "Mo" [ref=e556]
+              - columnheader "Tu" [ref=e557]
+              - columnheader "We" [ref=e558]
+              - columnheader "Th" [ref=e559]
+              - columnheader "Fr" [ref=e560]
+              - columnheader "Sa" [ref=e561]
+          - rowgroup [ref=e562]:
+            - row "26 27 28 29 30 1 2" [ref=e563]:
+              - cell "26" [ref=e564]:
+                - generic [ref=e565]: "26"
+              - cell "27" [ref=e566]:
+                - generic [ref=e567]: "27"
+              - cell "28" [ref=e568]:
+                - generic [ref=e569]: "28"
+              - cell "29" [ref=e570]:
+                - generic [ref=e571]: "29"
+              - cell "30" [ref=e572]:
+                - generic [ref=e573]: "30"
+              - cell "1" [ref=e574]:
+                - generic [ref=e575]: "1"
+              - cell "2" [ref=e576]:
+                - generic [ref=e577]: "2"
+            - row "3 4 5 6 7 8 9" [ref=e578]:
+              - cell "3" [ref=e579]:
+                - generic [ref=e580]: "3"
+              - cell "4" [ref=e581]:
+                - generic [ref=e582]: "4"
+              - cell "5" [ref=e583]:
+                - generic [ref=e584]: "5"
+              - cell "6" [ref=e585]:
+                - generic [ref=e586]: "6"
+              - cell "7" [ref=e587]:
+                - generic [ref=e588]: "7"
+              - cell "8" [ref=e589]:
+                - generic [ref=e590]: "8"
+              - cell "9" [ref=e591]:
+                - generic [ref=e592]: "9"
+            - row "10 11 12 13 14 15 16" [ref=e593]:
+              - cell "10" [ref=e594]:
+                - generic [ref=e595]: "10"
+              - cell "11" [ref=e596]:
+                - generic [ref=e597]: "11"
+              - cell "12" [ref=e598]:
+                - generic [ref=e599]: "12"
+              - cell "13" [ref=e600]:
+                - generic [ref=e601]: "13"
+              - cell "14" [ref=e602]:
+                - generic [ref=e603]: "14"
+              - cell "15" [ref=e604]:
+                - generic [ref=e605]: "15"
+              - cell "16" [ref=e606] [cursor=pointer]:
+                - generic [ref=e607]: "16"
+            - row "17 18 19 20 21 22 23" [ref=e608]:
+              - cell "17" [ref=e609]:
+                - generic [ref=e610]: "17"
+              - cell "18" [ref=e611]:
+                - generic [ref=e612]: "18"
+              - cell "19" [ref=e613]:
+                - generic [ref=e614]: "19"
+              - cell "20" [ref=e615]:
+                - generic [ref=e616]: "20"
+              - cell "21" [ref=e617]:
+                - generic [ref=e618]: "21"
+              - cell "22" [ref=e619]:
+                - generic [ref=e620]: "22"
+              - cell "23" [ref=e621]:
+                - generic [ref=e622]: "23"
+            - row "24 25 26 27 28 29 30" [ref=e623]:
+              - cell "24" [ref=e624]:
+                - generic [ref=e625]: "24"
+              - cell "25" [ref=e626]:
+                - generic [ref=e627]: "25"
+              - cell "26" [ref=e628]:
+                - generic [ref=e629]: "26"
+              - cell "27" [ref=e630]:
+                - generic [ref=e631]: "27"
+              - cell "28" [ref=e632]:
+                - generic [ref=e633]: "28"
+              - cell "29" [ref=e634]:
+                - generic [ref=e635]: "29"
+              - cell "30" [ref=e636]:
+                - generic [ref=e637]: "30"
+            - row "31 1 2 3 4 5 6" [ref=e638]:
+              - cell "31" [ref=e639]:
+                - generic [ref=e640]: "31"
+              - cell "1" [ref=e641]:
+                - generic [ref=e642]: "1"
+              - cell "2" [ref=e643]:
+                - generic [ref=e644]: "2"
+              - cell "3" [ref=e645]:
+                - generic [ref=e646]: "3"
+              - cell "4" [ref=e647]:
+                - generic [ref=e648]: "4"
+              - cell "5" [ref=e649]:
+                - generic [ref=e650]: "5"
+              - cell "6" [ref=e651]:
+                - generic [ref=e652]: "6"
+      - generic [ref=e656]:
+        - list [ref=e657]:
+          - listitem [ref=e658]:
+            - generic [ref=e659] [cursor=pointer]: "12"
+          - listitem [ref=e660]:
+            - generic [ref=e661] [cursor=pointer]: "01"
+          - listitem [ref=e662]:
+            - generic [ref=e663] [cursor=pointer]: "02"
+          - listitem [ref=e664]:
+            - generic [ref=e665] [cursor=pointer]: "03"
+          - listitem [ref=e666]:
+            - generic [ref=e667] [cursor=pointer]: "04"
+          - listitem [ref=e668]:
+            - generic [ref=e669] [cursor=pointer]: "05"
+          - listitem [ref=e670]:
+            - generic [ref=e671] [cursor=pointer]: "06"
+          - listitem [ref=e672]:
+            - generic [ref=e673] [cursor=pointer]: "07"
+          - listitem [ref=e674]:
+            - generic [ref=e675] [cursor=pointer]: "08"
+          - listitem [ref=e676]:
+            - generic [ref=e677] [cursor=pointer]: "09"
+          - listitem [ref=e678]:
+            - generic [ref=e679] [cursor=pointer]: "10"
+          - listitem [ref=e680]:
+            - generic [ref=e681] [cursor=pointer]: "11"
+        - list [ref=e682]:
+          - listitem [ref=e683]:
+            - generic [ref=e684] [cursor=pointer]: "00"
+          - listitem [ref=e685]:
+            - generic [ref=e686] [cursor=pointer]: "01"
+          - listitem [ref=e687]:
+            - generic [ref=e688] [cursor=pointer]: "02"
+          - listitem [ref=e689]:
+            - generic [ref=e690] [cursor=pointer]: "03"
+          - listitem [ref=e691]:
+            - generic [ref=e692] [cursor=pointer]: "04"
+          - listitem [ref=e693]:
+            - generic [ref=e694] [cursor=pointer]: "05"
+          - listitem [ref=e695]:
+            - generic [ref=e696] [cursor=pointer]: "06"
+          - listitem [ref=e697]:
+            - generic [ref=e698] [cursor=pointer]: "07"
+          - listitem [ref=e699]:
+            - generic [ref=e700] [cursor=pointer]: "08"
+          - listitem [ref=e701]:
+            - generic [ref=e702] [cursor=pointer]: "09"
+          - listitem [ref=e703]:
+            - generic [ref=e704] [cursor=pointer]: "10"
+          - listitem [ref=e705]:
+            - generic [ref=e706] [cursor=pointer]: "11"
+          - listitem [ref=e707]:
+            - generic [ref=e708] [cursor=pointer]: "12"
+          - listitem [ref=e709]:
+            - generic [ref=e710] [cursor=pointer]: "13"
+          - listitem [ref=e711]:
+            - generic [ref=e712] [cursor=pointer]: "14"
+          - listitem [ref=e713]:
+            - generic [ref=e714] [cursor=pointer]: "15"
+          - listitem [ref=e715]:
+            - generic [ref=e716] [cursor=pointer]: "16"
+          - listitem [ref=e717]:
+            - generic [ref=e718] [cursor=pointer]: "17"
+          - listitem [ref=e719]:
+            - generic [ref=e720] [cursor=pointer]: "18"
+          - listitem [ref=e721]:
+            - generic [ref=e722] [cursor=pointer]: "19"
+          - listitem [ref=e723]:
+            - generic [ref=e724] [cursor=pointer]: "20"
+          - listitem [ref=e725]:
+            - generic [ref=e726] [cursor=pointer]: "21"
+          - listitem [ref=e727]:
+            - generic [ref=e728] [cursor=pointer]: "22"
+          - listitem [ref=e729]:
+            - generic [ref=e730] [cursor=pointer]: "23"
+          - listitem [ref=e731]:
+            - generic [ref=e732] [cursor=pointer]: "24"
+          - listitem [ref=e733]:
+            - generic [ref=e734] [cursor=pointer]: "25"
+          - listitem [ref=e735]:
+            - generic [ref=e736] [cursor=pointer]: "26"
+          - listitem [ref=e737]:
+            - generic [ref=e738] [cursor=pointer]: "27"
+          - listitem [ref=e739]:
+            - generic [ref=e740] [cursor=pointer]: "28"
+          - listitem [ref=e741]:
+            - generic [ref=e742] [cursor=pointer]: "29"
+          - listitem [ref=e743]:
+            - generic [ref=e744] [cursor=pointer]: "30"
+          - listitem [ref=e745]:
+            - generic [ref=e746] [cursor=pointer]: "31"
+          - listitem [ref=e747]:
+            - generic [ref=e748] [cursor=pointer]: "32"
+          - listitem [ref=e749]:
+            - generic [ref=e750] [cursor=pointer]: "33"
+          - listitem [ref=e751]:
+            - generic [ref=e752] [cursor=pointer]: "34"
+          - listitem [ref=e753]:
+            - generic [ref=e754] [cursor=pointer]: "35"
+          - listitem [ref=e755]:
+            - generic [ref=e756] [cursor=pointer]: "36"
+          - listitem [ref=e757]:
+            - generic [ref=e758] [cursor=pointer]: "37"
+          - listitem [ref=e759]:
+            - generic [ref=e760] [cursor=pointer]: "38"
+          - listitem [ref=e761]:
+            - generic [ref=e762] [cursor=pointer]: "39"
+          - listitem [ref=e763]:
+            - generic [ref=e764] [cursor=pointer]: "40"
+          - listitem [ref=e765]:
+            - generic [ref=e766] [cursor=pointer]: "41"
+          - listitem [ref=e767]:
+            - generic [ref=e768] [cursor=pointer]: "42"
+          - listitem [ref=e769]:
+            - generic [ref=e770] [cursor=pointer]: "43"
+          - listitem [ref=e771]:
+            - generic [ref=e772] [cursor=pointer]: "44"
+          - listitem [ref=e773]:
+            - generic [ref=e774] [cursor=pointer]: "45"
+          - listitem [ref=e775]:
+            - generic [ref=e776] [cursor=pointer]: "46"
+          - listitem [ref=e777]:
+            - generic [ref=e778] [cursor=pointer]: "47"
+          - listitem [ref=e779]:
+            - generic [ref=e780] [cursor=pointer]: "48"
+          - listitem [ref=e781]:
+            - generic [ref=e782] [cursor=pointer]: "49"
+          - listitem [ref=e783]:
+            - generic [ref=e784] [cursor=pointer]: "50"
+          - listitem [ref=e785]:
+            - generic [ref=e786] [cursor=pointer]: "51"
+          - listitem [ref=e787]:
+            - generic [ref=e788] [cursor=pointer]: "52"
+          - listitem [ref=e789]:
+            - generic [ref=e790] [cursor=pointer]: "53"
+          - listitem [ref=e791]:
+            - generic [ref=e792] [cursor=pointer]: "54"
+          - listitem [ref=e793]:
+            - generic [ref=e794] [cursor=pointer]: "55"
+          - listitem [ref=e795]:
+            - generic [ref=e796] [cursor=pointer]: "56"
+          - listitem [ref=e797]:
+            - generic [ref=e798] [cursor=pointer]: "57"
+          - listitem [ref=e799]:
+            - generic [ref=e800] [cursor=pointer]: "58"
+          - listitem [ref=e801]:
+            - generic [ref=e802] [cursor=pointer]: "59"
+        - list [ref=e803]:
+          - listitem [ref=e804]:
+            - generic [ref=e805] [cursor=pointer]: AM
+          - listitem [ref=e806]:
+            - generic [ref=e807] [cursor=pointer]: PM
+    - list [ref=e809]:
+      - listitem [ref=e810]: Now
+      - listitem [ref=e811]:
+        - button "OK" [disabled] [ref=e812]:
+          - generic: OK
+```

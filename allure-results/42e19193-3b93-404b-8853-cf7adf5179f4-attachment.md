@@ -1,0 +1,494 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e7]:
+  - banner [ref=e9]:
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - button "menu" [ref=e13] [cursor=pointer]:
+          - img "menu" [ref=e15]:
+            - img [ref=e16]
+        - img "img" [ref=e19]
+      - generic [ref=e20]:
+        - paragraph [ref=e21]:
+          - img "Location" [ref=e22]
+          - generic [ref=e23]: Head Office
+        - link "HomeIcon" [ref=e24] [cursor=pointer]:
+          - /url: /ServiceExcellence/home
+          - img "HomeIcon" [ref=e25]
+        - link "NotificationIcon" [ref=e26] [cursor=pointer]:
+          - /url: "#"
+          - img "NotificationIcon" [ref=e27]
+        - link "UserIcon Hi Aversion down" [ref=e32] [cursor=pointer]:
+          - /url: "#"
+          - img "UserIcon" [ref=e33]
+          - paragraph [ref=e35]: Hi Aversion
+          - img "down" [ref=e36]:
+            - img [ref=e37]
+  - main [ref=e39]:
+    - generic [ref=e40]:
+      - generic [ref=e43]: Aversion Tracker
+      - generic [ref=e44]:
+        - generic [ref=e46]:
+          - tablist [ref=e47]:
+            - generic [ref=e49]:
+              - tab "Request" [selected] [ref=e51] [cursor=pointer]
+              - tab "Query" [ref=e53] [cursor=pointer]
+          - generic:
+            - generic:
+              - tabpanel "Request"
+        - generic [ref=e54]:
+          - button "download Download" [ref=e59] [cursor=pointer]:
+            - img "download" [ref=e61]:
+              - img [ref=e62]
+            - generic [ref=e64]: Download
+          - generic [ref=e65]:
+            - paragraph [ref=e66]: "Note: Supported formats are .tif, .tiff, .jpg, .jpeg, .pdf, .png, .bmp. Convert the file to a supported format before uploading."
+            - paragraph [ref=e67]: The maximum file size should be 2MB.
+            - generic [ref=e72]:
+              - table [ref=e76]:
+                - rowgroup [ref=e91]:
+                  - row "more Policy No search Request Id search Life Assured search Beneficiary & Type Registered Mobile No. search FUP search Raised Date search Policy Status search FR Status Quotation Status Emergency Request filter Action" [ref=e92]:
+                    - columnheader "more Policy No search" [ref=e93]:
+                      - generic [ref=e94]:
+                        - generic [ref=e96]:
+                          - img "more" [ref=e97] [cursor=pointer]:
+                            - img [ref=e98]
+                          - text: Policy No
+                        - button "search" [ref=e100] [cursor=pointer]:
+                          - img "search" [ref=e101]:
+                            - img [ref=e102]
+                    - columnheader "Request Id search" [ref=e104]:
+                      - generic [ref=e105]:
+                        - generic [ref=e106]: Request Id
+                        - button "search" [ref=e107] [cursor=pointer]:
+                          - img "search" [ref=e108]:
+                            - img [ref=e109]
+                    - columnheader "Life Assured search" [ref=e111]:
+                      - generic [ref=e112]:
+                        - generic [ref=e113]: Life Assured
+                        - button "search" [ref=e114] [cursor=pointer]:
+                          - img "search" [ref=e115]:
+                            - img [ref=e116]
+                    - columnheader "Beneficiary & Type" [ref=e118]
+                    - columnheader "Registered Mobile No. search" [ref=e119]:
+                      - generic [ref=e120]:
+                        - generic [ref=e121]: Registered Mobile No.
+                        - button "search" [ref=e122] [cursor=pointer]:
+                          - img "search" [ref=e123]:
+                            - img [ref=e124]
+                    - columnheader "FUP search" [ref=e126]:
+                      - generic [ref=e127]:
+                        - generic [ref=e128]: FUP
+                        - button "search" [ref=e129] [cursor=pointer]:
+                          - img "search" [ref=e130]:
+                            - img [ref=e131]
+                    - columnheader "Raised Date search" [ref=e133]:
+                      - generic [ref=e134]:
+                        - generic [ref=e135]: Raised Date
+                        - button "search" [ref=e136] [cursor=pointer]:
+                          - img "search" [ref=e137]:
+                            - img [ref=e138]
+                    - columnheader "Policy Status search" [ref=e140]:
+                      - generic [ref=e141]:
+                        - generic [ref=e142]: Policy Status
+                        - button "search" [ref=e143] [cursor=pointer]:
+                          - img "search" [ref=e144]:
+                            - img [ref=e145]
+                    - columnheader "FR Status" [ref=e147]
+                    - columnheader "Quotation" [ref=e148]
+                    - columnheader "Status" [ref=e149]
+                    - columnheader "Emergency Request filter" [ref=e150]:
+                      - generic [ref=e151]:
+                        - generic [ref=e152]: Emergency Request
+                        - button "filter" [ref=e153] [cursor=pointer]:
+                          - img "filter" [ref=e154]:
+                            - img [ref=e155]
+                    - columnheader "Action" [ref=e157]
+                - rowgroup [ref=e158]:
+                  - row "LN012304065283 769699 VANDANA PANWAR VANDANA PANWAR - Life Assured 1111111111 03/06/2026 No FR download Pending check-circle Yes edit" [ref=e159]:
+                    - cell "LN012304065283" [ref=e160]:
+                      - generic [ref=e161]: LN012304065283
+                    - cell "769699" [ref=e162]:
+                      - generic [ref=e163]: "769699"
+                    - cell "VANDANA PANWAR" [ref=e164]:
+                      - generic [ref=e165]: VANDANA PANWAR
+                    - cell "VANDANA PANWAR - Life Assured" [ref=e166]:
+                      - generic [ref=e167]:
+                        - paragraph [ref=e168]: VANDANA PANWAR
+                        - text: "-"
+                        - paragraph [ref=e169]: Life Assured
+                    - cell "1111111111" [ref=e170]:
+                      - generic [ref=e171]: "1111111111"
+                    - cell [ref=e172]
+                    - cell "03/06/2026" [ref=e174]:
+                      - generic [ref=e175]: 03/06/2026
+                    - cell [ref=e176]
+                    - cell "No FR" [ref=e178]
+                    - cell "download" [ref=e179]:
+                      - button "download" [ref=e183] [cursor=pointer]:
+                        - img "download" [ref=e185]:
+                          - img [ref=e186]
+                    - cell "Pending" [ref=e188]:
+                      - generic [ref=e189]: Pending
+                    - cell "check-circle Yes" [ref=e190]:
+                      - generic [ref=e191]:
+                        - img "check-circle" [ref=e192]:
+                          - img [ref=e193]
+                        - text: "Yes"
+                    - cell "edit" [ref=e196]:
+                      - button "edit" [ref=e199] [cursor=pointer]:
+                        - img "edit" [ref=e201]:
+                          - img [ref=e202]
+                  - row "NN011809118665 769078 RAMAN KUMAR RAMAN KUMAR - Life Assured +91 1111111111 16/05/2026 No FR download Pending check-circle Yes edit" [ref=e204]:
+                    - cell "NN011809118665" [ref=e205]:
+                      - generic [ref=e206]: NN011809118665
+                    - cell "769078" [ref=e207]:
+                      - generic [ref=e208]: "769078"
+                    - cell "RAMAN KUMAR" [ref=e209]:
+                      - generic [ref=e210]: RAMAN KUMAR
+                    - cell "RAMAN KUMAR - Life Assured" [ref=e211]:
+                      - generic [ref=e212]:
+                        - paragraph [ref=e213]: RAMAN KUMAR
+                        - text: "-"
+                        - paragraph [ref=e214]: Life Assured
+                    - cell "+91 1111111111" [ref=e215]:
+                      - generic [ref=e216]: +91 1111111111
+                    - cell [ref=e217]
+                    - cell "16/05/2026" [ref=e219]:
+                      - generic [ref=e220]: 16/05/2026
+                    - cell [ref=e221]
+                    - cell "No FR" [ref=e223]
+                    - cell "download" [ref=e224]:
+                      - button "download" [ref=e228] [cursor=pointer]:
+                        - img "download" [ref=e230]:
+                          - img [ref=e231]
+                    - cell "Pending" [ref=e233]:
+                      - generic [ref=e234]: Pending
+                    - cell "check-circle Yes" [ref=e235]:
+                      - generic [ref=e236]:
+                        - img "check-circle" [ref=e237]:
+                          - img [ref=e238]
+                        - text: "Yes"
+                    - cell "edit" [ref=e241]:
+                      - button "edit" [ref=e244] [cursor=pointer]:
+                        - img "edit" [ref=e246]:
+                          - img [ref=e247]
+                  - row "NN011809058826 769076 VARIKUNTLA VENKATESWARLU VARIKUNTLA VENKATESWARLU - Life Assured 1111111111 14/09/2026 14/05/2026 InForce No FR download Pending exclamation-circle No edit" [ref=e249]:
+                    - cell "NN011809058826" [ref=e250]:
+                      - generic [ref=e251]: NN011809058826
+                    - cell "769076" [ref=e252]:
+                      - generic [ref=e253]: "769076"
+                    - cell "VARIKUNTLA VENKATESWARLU" [ref=e254]:
+                      - generic [ref=e255]: VARIKUNTLA VENKATESWARLU
+                    - cell "VARIKUNTLA VENKATESWARLU - Life Assured" [ref=e256]:
+                      - generic [ref=e257]:
+                        - paragraph [ref=e258]: VARIKUNTLA VENKATESWARLU
+                        - text: "-"
+                        - paragraph [ref=e259]: Life Assured
+                    - cell "1111111111" [ref=e260]:
+                      - generic [ref=e261]: "1111111111"
+                    - cell "14/09/2026" [ref=e262]:
+                      - generic [ref=e263]: 14/09/2026
+                    - cell "14/05/2026" [ref=e264]:
+                      - generic [ref=e265]: 14/05/2026
+                    - cell "InForce" [ref=e266]:
+                      - generic [ref=e267]: InForce
+                    - cell "No FR" [ref=e268]
+                    - cell "download" [ref=e269]:
+                      - button "download" [ref=e273] [cursor=pointer]:
+                        - img "download" [ref=e275]:
+                          - img [ref=e276]
+                    - cell "Pending" [ref=e278]:
+                      - generic [ref=e279]: Pending
+                    - cell "exclamation-circle No" [ref=e280]:
+                      - generic [ref=e281]:
+                        - img "exclamation-circle" [ref=e282]:
+                          - img [ref=e283]
+                        - text: "No"
+                    - cell "edit" [ref=e286]:
+                      - button "edit" [ref=e289] [cursor=pointer]:
+                        - img "edit" [ref=e291]:
+                          - img [ref=e292]
+                  - row "NP011707106802 769074 CHITURI NAGAMANI CHITURI NAGAMANI - Life Assured +91 1111111111 27/07/2026 13/05/2026 InForce No FR download Pending check-circle Yes edit" [ref=e294]:
+                    - cell "NP011707106802" [ref=e295]:
+                      - generic [ref=e296]: NP011707106802
+                    - cell "769074" [ref=e297]:
+                      - generic [ref=e298]: "769074"
+                    - cell "CHITURI NAGAMANI" [ref=e299]:
+                      - generic [ref=e300]: CHITURI NAGAMANI
+                    - cell "CHITURI NAGAMANI - Life Assured" [ref=e301]:
+                      - generic [ref=e302]:
+                        - paragraph [ref=e303]: CHITURI NAGAMANI
+                        - text: "-"
+                        - paragraph [ref=e304]: Life Assured
+                    - cell "+91 1111111111" [ref=e305]:
+                      - generic [ref=e306]: +91 1111111111
+                    - cell "27/07/2026" [ref=e307]:
+                      - generic [ref=e308]: 27/07/2026
+                    - cell "13/05/2026" [ref=e309]:
+                      - generic [ref=e310]: 13/05/2026
+                    - cell "InForce" [ref=e311]:
+                      - generic [ref=e312]: InForce
+                    - cell "No FR" [ref=e313]
+                    - cell "download" [ref=e314]:
+                      - button "download" [ref=e318] [cursor=pointer]:
+                        - img "download" [ref=e320]:
+                          - img [ref=e321]
+                    - cell "Pending" [ref=e323]:
+                      - generic [ref=e324]: Pending
+                    - cell "check-circle Yes" [ref=e325]:
+                      - generic [ref=e326]:
+                        - img "check-circle" [ref=e327]:
+                          - img [ref=e328]
+                        - text: "Yes"
+                    - cell "edit" [ref=e331]:
+                      - button "edit" [ref=e334] [cursor=pointer]:
+                        - img "edit" [ref=e336]:
+                          - img [ref=e337]
+                  - row "NN011809118248 769072 ADARSH B ADARSH B - Life Assured +91 1111111111 20/09/2026 12/05/2026 InForce No FR download Pending check-circle Yes edit" [ref=e339]:
+                    - cell "NN011809118248" [ref=e340]:
+                      - generic [ref=e341]: NN011809118248
+                    - cell "769072" [ref=e342]:
+                      - generic [ref=e343]: "769072"
+                    - cell "ADARSH B" [ref=e344]:
+                      - generic [ref=e345]: ADARSH B
+                    - cell "ADARSH B - Life Assured" [ref=e346]:
+                      - generic [ref=e347]:
+                        - paragraph [ref=e348]: ADARSH B
+                        - text: "-"
+                        - paragraph [ref=e349]: Life Assured
+                    - cell "+91 1111111111" [ref=e350]:
+                      - generic [ref=e351]: +91 1111111111
+                    - cell "20/09/2026" [ref=e352]:
+                      - generic [ref=e353]: 20/09/2026
+                    - cell "12/05/2026" [ref=e354]:
+                      - generic [ref=e355]: 12/05/2026
+                    - cell "InForce" [ref=e356]:
+                      - generic [ref=e357]: InForce
+                    - cell "No FR" [ref=e358]
+                    - cell "download" [ref=e359]:
+                      - button "download" [ref=e363] [cursor=pointer]:
+                        - img "download" [ref=e365]:
+                          - img [ref=e366]
+                    - cell "Pending" [ref=e368]:
+                      - generic [ref=e369]: Pending
+                    - cell "check-circle Yes" [ref=e370]:
+                      - generic [ref=e371]:
+                        - img "check-circle" [ref=e372]:
+                          - img [ref=e373]
+                        - text: "Yes"
+                    - cell "edit" [ref=e376]:
+                      - button "edit" [ref=e379] [cursor=pointer]:
+                        - img "edit" [ref=e381]:
+                          - img [ref=e382]
+                  - row "NN011711192571 769070 HARIHARAN R Shriram Chits (India) Private Limited - Assignee 28/11/2022 28/04/2026 InForce No FR download Pending exclamation-circle No edit" [ref=e384]:
+                    - cell "NN011711192571" [ref=e385]:
+                      - generic [ref=e386]: NN011711192571
+                    - cell "769070" [ref=e387]:
+                      - generic [ref=e388]: "769070"
+                    - cell "HARIHARAN R" [ref=e389]:
+                      - generic [ref=e390]: HARIHARAN R
+                    - cell "Shriram Chits (India) Private Limited - Assignee" [ref=e391]:
+                      - generic [ref=e392]:
+                        - paragraph [ref=e393]: Shriram Chits (India) Private Limited
+                        - text: "-"
+                        - paragraph [ref=e394]: Assignee
+                    - cell [ref=e395]
+                    - cell "28/11/2022" [ref=e397]:
+                      - generic [ref=e398]: 28/11/2022
+                    - cell "28/04/2026" [ref=e399]:
+                      - generic [ref=e400]: 28/04/2026
+                    - cell "InForce" [ref=e401]:
+                      - generic [ref=e402]: InForce
+                    - cell "No FR" [ref=e403]
+                    - cell "download" [ref=e404]:
+                      - button "download" [ref=e408] [cursor=pointer]:
+                        - img "download" [ref=e410]:
+                          - img [ref=e411]
+                    - cell "Pending" [ref=e413]:
+                      - generic [ref=e414]: Pending
+                    - cell "exclamation-circle No" [ref=e415]:
+                      - generic [ref=e416]:
+                        - img "exclamation-circle" [ref=e417]:
+                          - img [ref=e418]
+                        - text: "No"
+                    - cell "edit" [ref=e421]:
+                      - button "edit" [ref=e424] [cursor=pointer]:
+                        - img "edit" [ref=e426]:
+                          - img [ref=e427]
+                  - row "NN011802123346 769066 KUBERNATH GIRI KUBERNATH GIRI - Life Assured 1111111111 20/02/2027 27/04/2026 InForce No FR download Pending exclamation-circle No edit" [ref=e429]:
+                    - cell "NN011802123346" [ref=e430]:
+                      - generic [ref=e431]: NN011802123346
+                    - cell "769066" [ref=e432]:
+                      - generic [ref=e433]: "769066"
+                    - cell "KUBERNATH GIRI" [ref=e434]:
+                      - generic [ref=e435]: KUBERNATH GIRI
+                    - cell "KUBERNATH GIRI - Life Assured" [ref=e436]:
+                      - generic [ref=e437]:
+                        - paragraph [ref=e438]: KUBERNATH GIRI
+                        - text: "-"
+                        - paragraph [ref=e439]: Life Assured
+                    - cell "1111111111" [ref=e440]:
+                      - generic [ref=e441]: "1111111111"
+                    - cell "20/02/2027" [ref=e442]:
+                      - generic [ref=e443]: 20/02/2027
+                    - cell "27/04/2026" [ref=e444]:
+                      - generic [ref=e445]: 27/04/2026
+                    - cell "InForce" [ref=e446]:
+                      - generic [ref=e447]: InForce
+                    - cell "No FR" [ref=e448]
+                    - cell "download" [ref=e449]:
+                      - button "download" [ref=e453] [cursor=pointer]:
+                        - img "download" [ref=e455]:
+                          - img [ref=e456]
+                    - cell "Pending" [ref=e458]:
+                      - generic [ref=e459]: Pending
+                    - cell "exclamation-circle No" [ref=e460]:
+                      - generic [ref=e461]:
+                        - img "exclamation-circle" [ref=e462]:
+                          - img [ref=e463]
+                        - text: "No"
+                    - cell "edit" [ref=e466]:
+                      - button "edit" [ref=e469] [cursor=pointer]:
+                        - img "edit" [ref=e471]:
+                          - img [ref=e472]
+                  - row "NP131606008921 769060 SRIVIDYA MANI SRIVIDYA MANI - Life Assured 1111111111 17/06/2026 13/04/2026 InForce No FR download Pending exclamation-circle No edit" [ref=e474]:
+                    - cell "NP131606008921" [ref=e475]:
+                      - generic [ref=e476]: NP131606008921
+                    - cell "769060" [ref=e477]:
+                      - generic [ref=e478]: "769060"
+                    - cell "SRIVIDYA MANI" [ref=e479]:
+                      - generic [ref=e480]: SRIVIDYA MANI
+                    - cell "SRIVIDYA MANI - Life Assured" [ref=e481]:
+                      - generic [ref=e482]:
+                        - paragraph [ref=e483]: SRIVIDYA MANI
+                        - text: "-"
+                        - paragraph [ref=e484]: Life Assured
+                    - cell "1111111111" [ref=e485]:
+                      - generic [ref=e486]: "1111111111"
+                    - cell "17/06/2026" [ref=e487]:
+                      - generic [ref=e488]: 17/06/2026
+                    - cell "13/04/2026" [ref=e489]:
+                      - generic [ref=e490]: 13/04/2026
+                    - cell "InForce" [ref=e491]:
+                      - generic [ref=e492]: InForce
+                    - cell "No FR" [ref=e493]
+                    - cell "download" [ref=e494]:
+                      - button "download" [ref=e498] [cursor=pointer]:
+                        - img "download" [ref=e500]:
+                          - img [ref=e501]
+                    - cell "Pending" [ref=e503]:
+                      - generic [ref=e504]: Pending
+                    - cell "exclamation-circle No" [ref=e505]:
+                      - generic [ref=e506]:
+                        - img "exclamation-circle" [ref=e507]:
+                          - img [ref=e508]
+                        - text: "No"
+                    - cell "edit" [ref=e511]:
+                      - button "edit" [ref=e514] [cursor=pointer]:
+                        - img "edit" [ref=e516]:
+                          - img [ref=e517]
+                  - row "NP012006012023 768920 LOKESH KUMAR RANA LOKESH KUMAR RANA - Life Assured 6374691317 19/03/2026 No FR download Pending exclamation-circle No edit" [ref=e519]:
+                    - cell "NP012006012023" [ref=e520]:
+                      - generic [ref=e521]: NP012006012023
+                    - cell "768920" [ref=e522]:
+                      - generic [ref=e523]: "768920"
+                    - cell "LOKESH KUMAR RANA" [ref=e524]:
+                      - generic [ref=e525]: LOKESH KUMAR RANA
+                    - cell "LOKESH KUMAR RANA - Life Assured" [ref=e526]:
+                      - generic [ref=e527]:
+                        - paragraph [ref=e528]: LOKESH KUMAR RANA
+                        - text: "-"
+                        - paragraph [ref=e529]: Life Assured
+                    - cell "6374691317" [ref=e530]:
+                      - generic [ref=e531]: "6374691317"
+                    - cell [ref=e532]
+                    - cell "19/03/2026" [ref=e534]:
+                      - generic [ref=e535]: 19/03/2026
+                    - cell [ref=e536]
+                    - cell "No FR" [ref=e538]
+                    - cell "download" [ref=e539]:
+                      - button "download" [ref=e543] [cursor=pointer]:
+                        - img "download" [ref=e545]:
+                          - img [ref=e546]
+                    - cell "Pending" [ref=e548]:
+                      - generic [ref=e549]: Pending
+                    - cell "exclamation-circle No" [ref=e550]:
+                      - generic [ref=e551]:
+                        - img "exclamation-circle" [ref=e552]:
+                          - img [ref=e553]
+                        - text: "No"
+                    - cell "edit" [ref=e556]:
+                      - button "edit" [ref=e559] [cursor=pointer]:
+                        - img "edit" [ref=e561]:
+                          - img [ref=e562]
+                  - row "NP131100043845 768906 ALPNA CHANDA ALPNA CHANDA - Life Assured 9818362505 19/03/2026 No FR download Pending exclamation-circle No edit" [ref=e564]:
+                    - cell "NP131100043845" [ref=e565]:
+                      - generic [ref=e566]: NP131100043845
+                    - cell "768906" [ref=e567]:
+                      - generic [ref=e568]: "768906"
+                    - cell "ALPNA CHANDA" [ref=e569]:
+                      - generic [ref=e570]: ALPNA CHANDA
+                    - cell "ALPNA CHANDA - Life Assured" [ref=e571]:
+                      - generic [ref=e572]:
+                        - paragraph [ref=e573]: ALPNA CHANDA
+                        - text: "-"
+                        - paragraph [ref=e574]: Life Assured
+                    - cell "9818362505" [ref=e575]:
+                      - generic [ref=e576]: "9818362505"
+                    - cell [ref=e577]
+                    - cell "19/03/2026" [ref=e579]:
+                      - generic [ref=e580]: 19/03/2026
+                    - cell [ref=e581]
+                    - cell "No FR" [ref=e583]
+                    - cell "download" [ref=e584]:
+                      - button "download" [ref=e588] [cursor=pointer]:
+                        - img "download" [ref=e590]:
+                          - img [ref=e591]
+                    - cell "Pending" [ref=e593]:
+                      - generic [ref=e594]: Pending
+                    - cell "exclamation-circle No" [ref=e595]:
+                      - generic [ref=e596]:
+                        - img "exclamation-circle" [ref=e597]:
+                          - img [ref=e598]
+                        - text: "No"
+                    - cell "edit" [ref=e601]:
+                      - button "edit" [ref=e604] [cursor=pointer]:
+                        - img "edit" [ref=e606]:
+                          - img [ref=e607]
+              - list [ref=e609]:
+                - listitem "Previous Page" [ref=e610]:
+                  - button "left" [disabled] [ref=e611]:
+                    - img "left" [ref=e612]:
+                      - img [ref=e613]
+                - listitem "1" [ref=e615] [cursor=pointer]:
+                  - generic [ref=e616]: "1"
+                - listitem "2" [ref=e617] [cursor=pointer]:
+                  - generic [ref=e618]: "2"
+                - listitem "3" [ref=e619] [cursor=pointer]:
+                  - generic [ref=e620]: "3"
+                - listitem "4" [ref=e621] [cursor=pointer]:
+                  - generic [ref=e622]: "4"
+                - listitem "5" [ref=e623] [cursor=pointer]:
+                  - generic [ref=e624]: "5"
+                - listitem "Next 5 Pages" [ref=e625] [cursor=pointer]:
+                  - generic [ref=e627]:
+                    - img "double-right" [ref=e628]:
+                      - img [ref=e629]
+                    - generic [ref=e631]: •••
+                - listitem "66" [ref=e632] [cursor=pointer]:
+                  - generic [ref=e633]: "66"
+                - listitem "Next Page" [ref=e634] [cursor=pointer]:
+                  - button "right" [ref=e635]:
+                    - img "right" [ref=e636]:
+                      - img [ref=e637]
+                - listitem [ref=e639]:
+                  - generic "Page Size" [ref=e640] [cursor=pointer]:
+                    - generic [ref=e642]:
+                      - combobox "Page Size" [ref=e644]
+                      - generic "10 / page" [ref=e645]
+                    - generic:
+                      - img:
+                        - img
+```

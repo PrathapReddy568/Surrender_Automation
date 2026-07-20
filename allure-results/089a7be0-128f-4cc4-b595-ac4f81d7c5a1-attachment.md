@@ -1,0 +1,113 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e7]:
+  - banner [ref=e9]:
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - button "menu" [ref=e13] [cursor=pointer]:
+          - img "menu" [ref=e15]:
+            - img [ref=e16]
+        - img "img" [ref=e19]
+      - generic [ref=e20]:
+        - paragraph [ref=e21]:
+          - img "Location" [ref=e22]
+          - generic [ref=e23]: Head Office
+        - link "HomeIcon" [ref=e24] [cursor=pointer]:
+          - /url: /ServiceExcellence/home
+          - img "HomeIcon" [ref=e25]
+        - link "NotificationIcon" [ref=e26] [cursor=pointer]:
+          - /url: "#"
+          - img "NotificationIcon" [ref=e27]
+        - link "UserIcon Hi Aversion down" [ref=e32] [cursor=pointer]:
+          - /url: "#"
+          - img "UserIcon" [ref=e33]
+          - paragraph [ref=e35]: Hi Aversion
+          - img "down" [ref=e36]:
+            - img [ref=e37]
+  - main [ref=e39]:
+    - generic [ref=e40]:
+      - generic [ref=e43]: Aversion Tracker
+      - generic [ref=e44]:
+        - generic [ref=e46]:
+          - tablist [ref=e47]:
+            - generic [ref=e49]:
+              - tab "Request" [selected] [ref=e51] [cursor=pointer]
+              - tab "Query" [ref=e53] [cursor=pointer]
+          - generic:
+            - generic:
+              - tabpanel "Request"
+        - generic [ref=e54]:
+          - button "download Download" [ref=e59] [cursor=pointer]:
+            - img "download" [ref=e61]:
+              - img [ref=e62]
+            - generic [ref=e64]: Download
+          - generic [ref=e65]:
+            - paragraph [ref=e66]: "Note: Supported formats are .tif, .tiff, .jpg, .jpeg, .pdf, .png, .bmp. Convert the file to a supported format before uploading."
+            - paragraph [ref=e67]: The maximum file size should be 2MB.
+            - table [ref=e76]:
+              - rowgroup [ref=e91]:
+                - row "more Policy No search Request Id search Life Assured search Beneficiary & Type Registered Mobile No. search FUP search Raised Date search Policy Status search FR Status Quotation Status Emergency Request filter Action" [ref=e92]:
+                  - columnheader "more Policy No search" [ref=e93]:
+                    - generic [ref=e94]:
+                      - generic [ref=e96]:
+                        - img "more" [ref=e97] [cursor=pointer]:
+                          - img [ref=e98]
+                        - text: Policy No
+                      - button "search" [ref=e100] [cursor=pointer]:
+                        - img "search" [ref=e101]:
+                          - img [ref=e102]
+                  - columnheader "Request Id search" [ref=e104]:
+                    - generic [ref=e105]:
+                      - generic [ref=e106]: Request Id
+                      - button "search" [ref=e107] [cursor=pointer]:
+                        - img "search" [ref=e108]:
+                          - img [ref=e109]
+                  - columnheader "Life Assured search" [ref=e111]:
+                    - generic [ref=e112]:
+                      - generic [ref=e113]: Life Assured
+                      - button "search" [ref=e114] [cursor=pointer]:
+                        - img "search" [ref=e115]:
+                          - img [ref=e116]
+                  - columnheader "Beneficiary & Type" [ref=e118]
+                  - columnheader "Registered Mobile No. search" [ref=e119]:
+                    - generic [ref=e120]:
+                      - generic [ref=e121]: Registered Mobile No.
+                      - button "search" [ref=e122] [cursor=pointer]:
+                        - img "search" [ref=e123]:
+                          - img [ref=e124]
+                  - columnheader "FUP search" [ref=e126]:
+                    - generic [ref=e127]:
+                      - generic [ref=e128]: FUP
+                      - button "search" [ref=e129] [cursor=pointer]:
+                        - img "search" [ref=e130]:
+                          - img [ref=e131]
+                  - columnheader "Raised Date search" [ref=e133]:
+                    - generic [ref=e134]:
+                      - generic [ref=e135]: Raised Date
+                      - button "search" [ref=e136] [cursor=pointer]:
+                        - img "search" [ref=e137]:
+                          - img [ref=e138]
+                  - columnheader "Policy Status search" [ref=e140]:
+                    - generic [ref=e141]:
+                      - generic [ref=e142]: Policy Status
+                      - button "search" [ref=e143] [cursor=pointer]:
+                        - img "search" [ref=e144]:
+                          - img [ref=e145]
+                  - columnheader "FR Status" [ref=e147]
+                  - columnheader "Quotation" [ref=e148]
+                  - columnheader "Status" [ref=e149]
+                  - columnheader "Emergency Request filter" [ref=e150]:
+                    - generic [ref=e151]:
+                      - generic [ref=e152]: Emergency Request
+                      - button "filter" [ref=e153] [cursor=pointer]:
+                        - img "filter" [ref=e154]:
+                          - img [ref=e155]
+                  - columnheader "Action" [ref=e157]
+              - rowgroup [ref=e158]:
+                - row "No data No data" [ref=e159]:
+                  - cell "No data No data" [ref=e160]:
+                    - generic [ref=e162]:
+                      - img "No data" [ref=e164]
+                      - generic [ref=e170]: No data
+```

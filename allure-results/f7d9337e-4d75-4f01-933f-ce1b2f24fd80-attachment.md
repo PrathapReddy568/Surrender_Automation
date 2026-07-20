@@ -1,0 +1,66 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e7]:
+    - banner [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - button "menu" [ref=e13] [cursor=pointer]:
+            - img "menu" [ref=e15]:
+              - img [ref=e16]
+          - img "img" [ref=e19]
+        - generic [ref=e20]:
+          - paragraph [ref=e21]:
+            - img "Location" [ref=e22]
+            - generic [ref=e23]: Secunderabad-DO
+          - link "HomeIcon" [ref=e24] [cursor=pointer]:
+            - /url: /ServiceExcellence/home
+            - img "HomeIcon" [ref=e25]
+          - link "NotificationIcon" [ref=e26] [cursor=pointer]:
+            - /url: "#"
+            - img "NotificationIcon"
+          - link "UserIcon Hi SecDOAdmin down" [ref=e31] [cursor=pointer]:
+            - /url: "#"
+            - img "UserIcon" [ref=e32]
+            - paragraph [ref=e34]: Hi SecDOAdmin
+            - img "down" [ref=e35]:
+              - img [ref=e36]
+    - main [ref=e38]
+  - dialog [ref=e40]:
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - generic [ref=e44]: POLICY SERVICES
+        - img "close" [ref=e45] [cursor=pointer]:
+          - img [ref=e46]
+      - generic [ref=e49]:
+        - generic [ref=e51] [cursor=pointer]:
+          - generic [ref=e53]:
+            - combobox [ref=e55]
+            - generic: Search menu
+          - generic:
+            - img:
+              - img
+        - generic [ref=e56]:
+          - img "Arrow" [ref=e57]
+          - generic [ref=e58]: Back to TRANSACTIONS
+        - generic [ref=e59]:
+          - link "PAYOUTS icon PAYOUTS Submenu arrow" [ref=e60] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e61]:
+              - img "PAYOUTS icon"
+              - generic [ref=e62]: PAYOUTS
+            - img "Submenu arrow" [ref=e63]
+          - link "NON PAYOUTS icon NON PAYOUTS Submenu arrow" [ref=e64] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e65]:
+              - img "NON PAYOUTS icon"
+              - generic [ref=e66]: NON PAYOUTS
+            - img "Submenu arrow" [ref=e67]
+          - link "Payout Readiness icon PAYOUT READINESS Submenu arrow" [ref=e68] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e69]:
+              - img "Payout Readiness icon"
+              - generic [ref=e70]: PAYOUT READINESS
+            - img "Submenu arrow" [ref=e71]
+```

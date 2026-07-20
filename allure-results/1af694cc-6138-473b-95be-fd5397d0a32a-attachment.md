@@ -1,0 +1,393 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e7]:
+  - banner [ref=e9]:
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - button "menu" [ref=e13] [cursor=pointer]:
+          - img "menu" [ref=e15]:
+            - img [ref=e16]
+        - img "img" [ref=e19]
+      - generic [ref=e20]:
+        - paragraph [ref=e21]:
+          - img "Location" [ref=e22]
+          - generic [ref=e23]: Secunderabad-DO
+        - link "HomeIcon" [ref=e24] [cursor=pointer]:
+          - /url: /ServiceExcellence/home
+          - img "HomeIcon" [ref=e25]
+        - link "NotificationIcon" [ref=e26] [cursor=pointer]:
+          - /url: "#"
+          - img "NotificationIcon" [ref=e27]
+        - link "UserIcon Hi SecDOAdmin down" [ref=e32] [cursor=pointer]:
+          - /url: "#"
+          - img "UserIcon" [ref=e33]
+          - paragraph [ref=e35]: Hi SecDOAdmin
+          - img "down" [ref=e36]:
+            - img [ref=e37]
+  - main [ref=e39]:
+    - generic [ref=e41]:
+      - generic [ref=e43]:
+        - generic [ref=e44]: Surrender Tracker
+        - img [ref=e47] [cursor=pointer]
+      - generic [ref=e49]:
+        - generic [ref=e50]:
+          - generic [ref=e51]:
+            - generic [ref=e54]:
+              - textbox [ref=e56]: LN012304068174
+              - generic: Search By
+            - generic [ref=e60]:
+              - generic [ref=e61]:
+                - radio "Query" [disabled] [ref=e63]
+                - generic [ref=e65]: Query
+              - generic [ref=e66]:
+                - radio "Request" [checked] [disabled] [ref=e68]
+                - generic [ref=e70]: Request
+            - button "search" [ref=e76] [cursor=pointer]:
+              - img "search" [ref=e78]:
+                - img [ref=e79]
+          - button "file-text Omini Documents" [ref=e84] [cursor=pointer]:
+            - img "file-text" [ref=e86]:
+              - img [ref=e87]
+            - generic [ref=e89]: Omini Documents
+        - generic [ref=e90]:
+          - generic [ref=e92]:
+            - generic [ref=e93]:
+              - generic [ref=e94]:
+                - paragraph [ref=e95]:
+                  - generic [ref=e96]: Customer Id
+                  - generic [ref=e97]: ":"
+                  - generic [ref=e98]: Y001018815
+                - paragraph [ref=e99]:
+                  - generic [ref=e100]: Customer Name
+                  - generic [ref=e101]: ":"
+                  - generic [ref=e102]: YOGESH SHARMA
+              - generic [ref=e103]:
+                - paragraph [ref=e104]:
+                  - generic [ref=e105]: Policy No
+                  - generic [ref=e106]: ":"
+                  - generic [ref=e107]: LN012304068174
+                - paragraph [ref=e108]:
+                  - generic [ref=e109]: Plan Name
+                  - generic [ref=e110]: ":"
+                  - generic [ref=e111]: SHRIRAM LIFE WEALTH PLUS V03
+            - generic [ref=e112]:
+              - paragraph [ref=e113]:
+                - generic [ref=e114]: Proposer Name
+                - generic [ref=e115]: ":"
+                - generic [ref=e116]: "-"
+              - paragraph [ref=e117]:
+                - generic [ref=e118]: Assignee Name
+                - generic [ref=e119]: ":"
+                - generic [ref=e120]: "-"
+              - paragraph [ref=e121]:
+                - generic [ref=e122]: Mobile No.
+                - generic [ref=e123]: ":"
+                - generic [ref=e124]: +91 1111111111
+              - paragraph [ref=e125]:
+                - generic [ref=e126]: Life Type
+                - generic [ref=e127]: ":"
+                - generic [ref=e128]: Own Life
+              - paragraph [ref=e129]:
+                - generic [ref=e130]: Divisional Office
+                - generic [ref=e131]: ":"
+                - generic [ref=e132]: MUMBAI DO
+              - paragraph [ref=e133]:
+                - generic [ref=e134]: Mobile No. Verified
+                - generic [ref=e135]: ":"
+                - generic [ref=e136]: "--"
+              - paragraph [ref=e137]:
+                - generic [ref=e138]: D.O.C
+                - generic [ref=e139]: ":"
+                - generic [ref=e140]: 26-04-2023
+              - paragraph [ref=e141]:
+                - generic [ref=e142]: F.U.P
+                - generic [ref=e143]: ":"
+                - generic [ref=e144]: 26-04-2026
+              - paragraph [ref=e145]:
+                - generic [ref=e146]: Email ID
+                - generic [ref=e147]: ":"
+                - generic [ref=e148]: "-"
+              - paragraph [ref=e149]:
+                - generic [ref=e150]: Sum Assured
+                - generic [ref=e151]: ":"
+                - generic [ref=e152]: "300000"
+              - paragraph [ref=e153]:
+                - generic [ref=e154]: Policy Term
+                - generic [ref=e155]: ":"
+                - generic [ref=e156]: "20"
+              - paragraph [ref=e157]:
+                - generic [ref=e158]: Email ID Verified
+                - generic [ref=e159]: ":"
+                - generic [ref=e160]: "-"
+              - paragraph [ref=e161]:
+                - generic [ref=e162]: Premium / Payment Term
+                - generic [ref=e163]: ":"
+                - generic [ref=e164]: "5"
+              - paragraph [ref=e165]:
+                - generic [ref=e166]: Premium Mode
+                - generic [ref=e167]: ":"
+                - generic [ref=e168]: Yearly
+              - paragraph [ref=e169]:
+                - generic [ref=e170]: Installment Premium
+                - generic [ref=e171]: ":"
+                - generic [ref=e172]: "30000"
+              - paragraph [ref=e173]:
+                - generic [ref=e174]: Basic Premium
+                - generic [ref=e175]: ":"
+                - generic [ref=e176]: "30000"
+              - paragraph [ref=e177]:
+                - generic [ref=e178]: Annual Premium
+                - generic [ref=e179]: ":"
+                - generic [ref=e180]: "-"
+              - paragraph [ref=e181]:
+                - generic [ref=e182]: Rider Premium
+                - generic [ref=e183]: ":"
+                - generic [ref=e184]: "-"
+              - paragraph [ref=e185]:
+                - generic [ref=e186]: Policy Status
+                - generic [ref=e187]: ":"
+                - generic [ref=e188]: InForce
+              - paragraph [ref=e189]:
+                - generic [ref=e190]: Policy Sub Status
+                - generic [ref=e191]: ":"
+                - generic [ref=e192]: Inforce
+              - paragraph [ref=e193]:
+                - generic [ref=e194]: Customer Nationality
+                - generic [ref=e195]: ":"
+                - generic [ref=e196]: Indian
+              - paragraph [ref=e197]:
+                - generic [ref=e198]: Plan Option
+                - generic [ref=e199]: ":"
+                - generic [ref=e200]: Ulip
+              - paragraph [ref=e201]:
+                - generic [ref=e202]: Risk Category
+                - generic [ref=e203]: ":"
+                - generic [ref=e204]: "-"
+              - paragraph [ref=e205]:
+                - generic [ref=e206]: KYC Valid Till
+                - generic [ref=e207]: ":"
+                - generic [ref=e208]: "-"
+              - paragraph [ref=e209]:
+                - generic [ref=e210]: Policy Classification
+                - generic [ref=e211]: ":"
+                - generic [ref=e212]: Individual
+          - generic [ref=e213]:
+            - generic [ref=e216]:
+              - button "up Request Details" [expanded] [ref=e217] [cursor=pointer]:
+                - img "up" [ref=e219]:
+                  - img [ref=e220]
+                - generic [ref=e222]: Request Details
+              - generic [ref=e226]:
+                - generic [ref=e227]:
+                  - generic [ref=e230]:
+                    - generic [ref=e232] [cursor=pointer]:
+                      - generic [ref=e234]:
+                        - combobox [ref=e236]
+                        - generic "Policyholder" [ref=e237]
+                      - generic:
+                        - img:
+                          - img
+                    - generic: Request Received From
+                  - generic [ref=e240]:
+                    - generic [ref=e242] [cursor=pointer]:
+                      - generic [ref=e244]:
+                        - combobox [ref=e246]
+                        - generic "By Hand" [ref=e247]
+                      - generic:
+                        - img:
+                          - img
+                    - generic: Received Through
+                  - generic [ref=e251]:
+                    - textbox [ref=e253]: Prathap
+                    - generic: By Hand
+                  - generic [ref=e256]:
+                    - generic [ref=e259]:
+                      - textbox [ref=e260]: 15-07-2026 07:51 AM
+                      - generic:
+                        - img "calendar":
+                          - img
+                      - button "close-circle" [ref=e261] [cursor=pointer]:
+                        - img "close-circle" [ref=e262]:
+                          - img [ref=e263]
+                    - generic: Received Date and Time
+                - generic [ref=e265]:
+                  - generic [ref=e267]:
+                    - generic [ref=e268]: Signature Matched
+                    - switch "Yes No" [checked] [ref=e270] [cursor=pointer]:
+                      - generic [ref=e272]:
+                        - generic: "Yes"
+                        - generic: "No"
+                  - generic [ref=e274]:
+                    - generic [ref=e275]: Policy Bond Available
+                    - switch "Yes No" [checked] [ref=e277] [cursor=pointer]:
+                      - generic [ref=e279]:
+                        - generic: "Yes"
+                        - generic: "No"
+                  - generic [ref=e281]:
+                    - generic [ref=e282]: Emergency Aversion
+                    - switch "Yes No" [checked] [ref=e284] [cursor=pointer]:
+                      - generic [ref=e286]:
+                        - generic: "Yes"
+                        - generic: "No"
+            - generic [ref=e289]:
+              - button "up Beneficiary Details" [expanded] [ref=e290] [cursor=pointer]:
+                - img "up" [ref=e292]:
+                  - img [ref=e293]
+                - generic [ref=e295]: Beneficiary Details
+              - generic [ref=e300]:
+                - generic [ref=e303]:
+                  - generic [ref=e305] [cursor=pointer]:
+                    - generic [ref=e307]:
+                      - combobox [ref=e309]
+                      - generic "Life Assured" [ref=e310]
+                    - generic:
+                      - img:
+                        - img
+                  - generic: Beneficiary Type
+                - generic [ref=e314]:
+                  - textbox [disabled] [ref=e316]: YOGESH SHARMA
+                  - generic: Beneficiary Name
+                - generic [ref=e319]:
+                  - generic [ref=e321] [cursor=pointer]:
+                    - generic [ref=e323]:
+                      - combobox [ref=e325]
+                      - generic "Indian" [ref=e326]
+                    - generic:
+                      - img:
+                        - img
+                  - generic: Residential Status
+                - generic [ref=e329]:
+                  - generic [ref=e331] [cursor=pointer]:
+                    - generic [ref=e333]:
+                      - combobox [ref=e335]
+                      - generic "Cheque" [ref=e336]
+                    - generic:
+                      - img:
+                        - img
+                  - generic: Payment Mode
+                - generic [ref=e339]:
+                  - textbox [ref=e341]: "9642914060"
+                  - generic: Confirmation Mobile No.
+            - generic [ref=e344]:
+              - button "up Surrender Value" [expanded] [active] [ref=e345] [cursor=pointer]:
+                - img "up" [ref=e347]:
+                  - img [ref=e348]
+                - generic [ref=e350]: Surrender Value
+              - generic [ref=e354]:
+                - generic [ref=e355]:
+                  - table [ref=e365]:
+                    - rowgroup [ref=e367]:
+                      - row "more Benefit Name Benefit Type search Benefit Amount search" [ref=e368]:
+                        - columnheader "more Benefit Name" [ref=e369]:
+                          - generic [ref=e370]:
+                            - img "more" [ref=e371] [cursor=pointer]:
+                              - img [ref=e372]
+                            - text: Benefit Name
+                        - columnheader "Benefit Type search" [ref=e374]:
+                          - generic [ref=e375]:
+                            - generic [ref=e376]: Benefit Type
+                            - button "search" [ref=e377] [cursor=pointer]:
+                              - img "search" [ref=e378]:
+                                - img [ref=e379]
+                        - columnheader "Benefit Amount search" [ref=e381]:
+                          - generic [ref=e382]:
+                            - generic [ref=e383]: Benefit Amount
+                            - button "search" [ref=e384] [cursor=pointer]:
+                              - img "search" [ref=e385]:
+                                - img [ref=e386]
+                    - rowgroup [ref=e388]:
+                      - row "Eligible Surrender Value Basic Benefit 90650.19" [ref=e389]:
+                        - cell "Eligible Surrender Value" [ref=e390]
+                        - cell "Basic Benefit" [ref=e391]:
+                          - generic [ref=e392]: Basic Benefit
+                        - cell "90650.19" [ref=e393]:
+                          - generic [ref=e394]: "90650.19"
+                      - row "Surrender Charges Deduction 1000" [ref=e395]:
+                        - cell "Surrender Charges" [ref=e396]
+                        - cell "Deduction" [ref=e397]:
+                          - generic [ref=e398]: Deduction
+                        - cell "1000" [ref=e399]:
+                          - generic [ref=e400]: "1000"
+                      - row "GST On Surrender Charges Deduction 180" [ref=e401]:
+                        - cell "GST On Surrender Charges" [ref=e402]
+                        - cell "Deduction" [ref=e403]:
+                          - generic [ref=e404]: Deduction
+                        - cell "180" [ref=e405]:
+                          - generic [ref=e406]: "180"
+                      - row "Securities Transaction Tax Deduction 0.9065019" [ref=e407]:
+                        - cell "Securities Transaction Tax" [ref=e408]
+                        - cell "Deduction" [ref=e409]:
+                          - generic [ref=e410]: Deduction
+                        - cell "0.9065019" [ref=e411]:
+                          - generic [ref=e412]: "0.9065019"
+                  - generic [ref=e413]:
+                    - generic [ref=e414]:
+                      - generic [ref=e415]: Bonus Matched Status
+                      - switch "Yes No" [disabled] [ref=e418]:
+                        - generic [ref=e420]:
+                          - generic: "Yes"
+                          - generic: "No"
+                    - table [ref=e430]:
+                      - rowgroup [ref=e432]:
+                        - row "more Description search System Bonus search Actuarial Bonus search" [ref=e433]:
+                          - columnheader "more Description search" [ref=e434]:
+                            - generic [ref=e435]:
+                              - generic [ref=e437]:
+                                - img "more" [ref=e438] [cursor=pointer]:
+                                  - img [ref=e439]
+                                - text: Description
+                              - button "search" [ref=e441] [cursor=pointer]:
+                                - img "search" [ref=e442]:
+                                  - img [ref=e443]
+                          - columnheader "System Bonus search" [ref=e445]:
+                            - generic [ref=e446]:
+                              - generic [ref=e447]: System Bonus
+                              - button "search" [ref=e448] [cursor=pointer]:
+                                - img "search" [ref=e449]:
+                                  - img [ref=e450]
+                          - columnheader "Actuarial Bonus search" [ref=e452]:
+                            - generic [ref=e453]:
+                              - generic [ref=e454]: Actuarial Bonus
+                              - button "search" [ref=e455] [cursor=pointer]:
+                                - img "search" [ref=e456]:
+                                  - img [ref=e457]
+                      - rowgroup [ref=e459]:
+                        - row "No data No data" [ref=e460]:
+                          - cell "No data No data" [ref=e461]:
+                            - generic [ref=e462]:
+                              - img "No data" [ref=e464]
+                              - generic [ref=e470]: No data
+                - generic [ref=e471]:
+                  - generic [ref=e472]:
+                    - text: "Gross Amount Payable :"
+                    - generic [ref=e473]: "90650.19"
+                  - generic [ref=e474]:
+                    - text: "Net Amount Payable :"
+                    - generic [ref=e475]: "89469.2834981"
+            - button "down Downloads" [ref=e479] [cursor=pointer]:
+              - img "down" [ref=e481]:
+                - img [ref=e482]
+              - generic [ref=e484]: Downloads
+            - button "down Requirement" [ref=e488] [cursor=pointer]:
+              - img "down" [ref=e490]:
+                - img [ref=e491]
+              - generic [ref=e493]: Requirement
+            - button "down Policy Remarks" [ref=e497] [cursor=pointer]:
+              - img "down" [ref=e499]:
+                - img [ref=e500]
+              - generic [ref=e502]: Policy Remarks
+            - button "down DO Remarks" [ref=e506] [cursor=pointer]:
+              - img "down" [ref=e508]:
+                - img [ref=e509]
+              - generic [ref=e511]: DO Remarks
+          - generic [ref=e512]:
+            - button "save Save" [ref=e515] [cursor=pointer]:
+              - img "save" [ref=e517]:
+                - img [ref=e518]
+              - generic [ref=e520]: Save
+            - button "close-circle Close" [ref=e523] [cursor=pointer]:
+              - img "close-circle" [ref=e525]:
+                - img [ref=e526]
+              - generic [ref=e528]: Close
+```

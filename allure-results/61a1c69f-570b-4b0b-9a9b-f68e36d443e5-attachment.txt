@@ -1,0 +1,13 @@
+Logged in to DO user
+false
+Request data captued to Excel
+Beneficiary data captued to Excel
+Cheque Payment mode selected
+Surrender policy data captured
+GSV values captured to excel file
+SSV values captured to excel file
+all the values captured to //SurrenderEnd2End1/TestData/SurrenderProcessed.xlsx
+Document uploaded
+Loop Entered
+Surrender Details Saved Successfully
+Surrender request saved in DO Login

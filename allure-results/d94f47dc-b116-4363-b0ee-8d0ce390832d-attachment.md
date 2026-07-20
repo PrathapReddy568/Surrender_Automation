@@ -1,0 +1,91 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e5]:
+        - img "Shriram Life Insurance" [ref=e7]
+        - generic [ref=e9]: Service Helpdesk - 1800-103-6116
+    - generic [ref=e14]:
+      - img [ref=e17]
+      - text:    
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - paragraph [ref=e22]: Payment options
+            - generic [ref=e28]: Lumpsum
+          - generic [ref=e29]:
+            - paragraph [ref=e31]: Existing policy details
+            - generic [ref=e36]:
+              - textbox [disabled] [ref=e37]:
+                - /placeholder: " "
+                - text: "0"
+              - generic: Multiple policy
+          - generic [ref=e38]:
+            - generic [ref=e39]:
+              - paragraph [ref=e40]: Upload documents
+              - paragraph [ref=e41]: Supported formats - jpg, jpeg, pdf, png (less than 1mb)
+            - generic [ref=e44]:
+              - generic [ref=e45]:
+                - paragraph [ref=e47]: Death Certificate*
+                - generic [ref=e48]:
+                  - generic [ref=e49]: Upload
+                  - generic [ref=e50] [cursor=pointer]:  Upload
+              - generic [ref=e51]:
+                - paragraph [ref=e53]: Claim form A (new)
+                - generic [ref=e54]:
+                  - generic [ref=e55]: Upload
+                  - generic [ref=e56] [cursor=pointer]:  Upload
+              - generic [ref=e57]:
+                - paragraph [ref=e59]: Nominee Aadhaar_ID Proof*
+                - generic [ref=e60]:
+                  - generic [ref=e61]: Upload
+                  - generic [ref=e62] [cursor=pointer]:  Upload
+              - generic [ref=e63]:
+                - paragraph [ref=e65]: Nominee bank passbook*
+                - generic [ref=e66]:
+                  - generic [ref=e67]: Upload
+                  - generic [ref=e68] [cursor=pointer]:  Upload
+              - generic [ref=e69]:
+                - paragraph [ref=e71]: Policy Document/Policy Schedule*
+                - generic [ref=e72]:
+                  - generic [ref=e73]: Upload
+                  - generic [ref=e74] [cursor=pointer]:  Upload
+              - generic [ref=e75]:
+                - paragraph [ref=e77]: FIR copy*
+                - generic [ref=e78]:
+                  - generic [ref=e79]: Upload
+                  - generic [ref=e80] [cursor=pointer]:  Upload
+              - generic [ref=e81]:
+                - paragraph [ref=e83]: Postmortem report*
+                - generic [ref=e84]:
+                  - generic [ref=e85]: Upload
+                  - generic [ref=e86] [cursor=pointer]:  Upload
+              - generic [ref=e87]:
+                - paragraph [ref=e89]: Summary/Hospital records*
+                - generic [ref=e90]:
+                  - generic [ref=e91]: Upload
+                  - generic [ref=e92] [cursor=pointer]:  Upload
+              - generic [ref=e93]:
+                - paragraph [ref=e95]:
+                  - text: Upload Signature*
+                  - img [ref=e96] [cursor=pointer]
+                - generic [ref=e97]:
+                  - generic [ref=e98]: Upload
+                  - generic [ref=e99] [cursor=pointer]:  Upload
+              - generic [ref=e100]:
+                - paragraph [ref=e102]: Claim form B
+                - generic [ref=e103]:
+                  - generic [ref=e104]: Upload
+                  - generic [ref=e105] [cursor=pointer]:  Upload
+              - generic [ref=e106]:
+                - paragraph [ref=e108]: Nominee Non-Aadhaar_ID Proof*
+                - generic [ref=e109]:
+                  - generic [ref=e110]: Upload
+                  - generic [ref=e111] [cursor=pointer]:  Upload
+        - generic [ref=e113]:
+          - button "Back" [ref=e115] [cursor=pointer]
+          - button "Proceed" [ref=e117] [cursor=pointer]
+  - generic [ref=e118]: Branch/Area/Location
+```

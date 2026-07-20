@@ -1,0 +1,143 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e7]:
+  - banner [ref=e9]:
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - button "menu" [ref=e13] [cursor=pointer]:
+          - img "menu" [ref=e15]:
+            - img [ref=e16]
+        - img "img" [ref=e19]
+      - generic [ref=e20]:
+        - paragraph [ref=e21]:
+          - img "Location" [ref=e22]
+          - generic [ref=e23]: Secunderabad-DO
+        - link "HomeIcon" [ref=e24] [cursor=pointer]:
+          - /url: /ServiceExcellence/home
+          - img "HomeIcon" [ref=e25]
+        - link "NotificationIcon" [ref=e26] [cursor=pointer]:
+          - /url: "#"
+          - img "NotificationIcon" [ref=e27]
+        - link "UserIcon Hi BUSABOINA MANASA down" [ref=e32] [cursor=pointer]:
+          - /url: "#"
+          - img "UserIcon" [ref=e33]
+          - paragraph [ref=e35]: Hi BUSABOINA MANASA
+          - img "down" [ref=e36]:
+            - img [ref=e37]
+  - main [ref=e39]:
+    - generic [ref=e41]:
+      - generic [ref=e44]: Surrender Tracker
+      - generic [ref=e46]:
+        - generic [ref=e47]:
+          - generic [ref=e49]:
+            - generic [ref=e51] [cursor=pointer]:
+              - generic [ref=e53]:
+                - combobox [ref=e55]
+                - generic "Month and Year" [ref=e56]
+              - generic:
+                - img:
+                  - img
+            - generic: Search By
+          - generic [ref=e58]:
+            - generic [ref=e61]:
+              - textbox [ref=e62]: May-2026
+              - generic:
+                - img "calendar":
+                  - img
+              - button "close-circle" [ref=e63] [cursor=pointer]:
+                - img "close-circle" [ref=e64]:
+                  - img [ref=e65]
+            - generic: Select Month & year
+          - button "search Search" [ref=e69] [cursor=pointer]:
+            - img "search" [ref=e71]:
+              - img [ref=e72]
+            - generic [ref=e74]: Search
+          - button "download Download" [ref=e77] [cursor=pointer]:
+            - img "download" [ref=e79]:
+              - img [ref=e80]
+            - generic [ref=e82]: Download
+          - button "snippets Create New Request" [ref=e85] [cursor=pointer]:
+            - img "snippets" [ref=e87]:
+              - img [ref=e88]
+            - generic [ref=e90]: Create New Request
+        - generic [ref=e97]:
+          - table [ref=e99]:
+            - rowgroup [ref=e116]:
+              - row "more Request ID search Request Date search Division search Policy Number search Life Assured search Aversion Status filter QC Status filter Indemnity status filter Surrender status search DO Maker search FR Status Service Ready Payout Ready View" [ref=e117]:
+                - columnheader "more Request ID search" [ref=e118]:
+                  - generic [ref=e119]:
+                    - generic [ref=e121]:
+                      - img "more" [ref=e122] [cursor=pointer]:
+                        - img [ref=e123]
+                      - text: Request ID
+                    - button "search" [ref=e125] [cursor=pointer]:
+                      - img "search" [ref=e126]:
+                        - img [ref=e127]
+                - columnheader "Request Date search" [ref=e129]:
+                  - generic [ref=e130]:
+                    - generic [ref=e131]: Request Date
+                    - button "search" [ref=e132] [cursor=pointer]:
+                      - img "search" [ref=e133]:
+                        - img [ref=e134]
+                - columnheader "Division search" [ref=e136]:
+                  - generic [ref=e137]:
+                    - generic [ref=e138]: Division
+                    - button "search" [ref=e139] [cursor=pointer]:
+                      - img "search" [ref=e140]:
+                        - img [ref=e141]
+                - columnheader "Policy Number search" [ref=e143]:
+                  - generic [ref=e144]:
+                    - generic [ref=e145]: Policy Number
+                    - button "search" [ref=e146] [cursor=pointer]:
+                      - img "search" [ref=e147]:
+                        - img [ref=e148]
+                - columnheader "Life Assured search" [ref=e150]:
+                  - generic [ref=e151]:
+                    - generic [ref=e152]: Life Assured
+                    - button "search" [ref=e153] [cursor=pointer]:
+                      - img "search" [ref=e154]:
+                        - img [ref=e155]
+                - columnheader "Aversion Status filter" [ref=e157]:
+                  - generic [ref=e158]:
+                    - generic [ref=e159]: Aversion Status
+                    - button "filter" [ref=e160] [cursor=pointer]:
+                      - img "filter" [ref=e161]:
+                        - img [ref=e162]
+                - columnheader "QC Status filter" [ref=e164]:
+                  - generic [ref=e165]:
+                    - generic [ref=e166]: QC Status
+                    - button "filter" [ref=e167] [cursor=pointer]:
+                      - img "filter" [ref=e168]:
+                        - img [ref=e169]
+                - columnheader "Indemnity status filter" [ref=e171]:
+                  - generic [ref=e172]:
+                    - generic [ref=e173]: Indemnity status
+                    - button "filter" [ref=e174] [cursor=pointer]:
+                      - img "filter" [ref=e175]:
+                        - img [ref=e176]
+                - columnheader "Surrender status search" [ref=e178]:
+                  - generic [ref=e179]:
+                    - generic [ref=e180]: Surrender status
+                    - button "search" [ref=e181] [cursor=pointer]:
+                      - img "search" [ref=e182]:
+                        - img [ref=e183]
+                - columnheader "DO Maker search" [ref=e185]:
+                  - generic [ref=e186]:
+                    - generic [ref=e187]: DO Maker
+                    - button "search" [ref=e188] [cursor=pointer]:
+                      - img "search" [ref=e189]:
+                        - img [ref=e190]
+                - columnheader "FR Status" [ref=e192]
+                - columnheader "Service Ready" [ref=e193]
+                - columnheader "Payout Ready" [ref=e194]
+                - columnheader "View" [ref=e195]
+                - columnheader [ref=e196]
+          - table [ref=e198]:
+            - rowgroup [ref=e214]:
+              - row "No data No data" [ref=e215]:
+                - cell "No data No data" [ref=e216]:
+                  - generic [ref=e218]:
+                    - img "No data" [ref=e220]
+                    - generic [ref=e226]: No data
+```

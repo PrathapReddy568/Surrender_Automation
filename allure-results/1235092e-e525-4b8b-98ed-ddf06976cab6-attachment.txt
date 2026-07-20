@@ -1,0 +1,7 @@
+true
+{
+  Sno: 9,
+  CapturedOn: '24/5/2026, 7:54:15 am',
+  PolicyNo: 'NN011809118731',
+  DO: 'No data'
+}

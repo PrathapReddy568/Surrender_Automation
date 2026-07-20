@@ -1,0 +1,3 @@
+Logged in to DO user
+false
+Entered ULIP loop in surrender tracker

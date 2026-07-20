@@ -1,0 +1,5 @@
+Final Status-BatchID Generation: Failed
+Final Status-EFT File Generation: Failed
+Loop Entered
+Final Status-HDFC reverse feed upload: Completed
+Final Status-Payment reversal entries for all payouts: Failed
