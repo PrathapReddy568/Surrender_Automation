@@ -1,0 +1,188 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e5]:
+  - generic [ref=e7]:
+    - banner [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - button "menu" [ref=e13] [cursor=pointer]:
+            - img "menu" [ref=e15]:
+              - img [ref=e16]
+          - img "img" [ref=e19]
+        - generic [ref=e20]:
+          - paragraph [ref=e21]:
+            - img "Location" [ref=e22]
+            - generic [ref=e23]: Head Office
+          - link "HomeIcon" [ref=e24] [cursor=pointer]:
+            - /url: /ServiceExcellence/home
+            - img "HomeIcon" [ref=e25]
+          - link "NotificationIcon" [ref=e26] [cursor=pointer]:
+            - /url: "#"
+            - img "NotificationIcon" [ref=e27]
+          - link "UserIcon Hi BOLISETTY SREENIVASULU down" [ref=e32] [cursor=pointer]:
+            - /url: "#"
+            - img "UserIcon" [ref=e33]
+            - paragraph [ref=e35]: Hi BOLISETTY SREENIVASULU
+            - img "down" [ref=e36]:
+              - img [ref=e37]
+    - main [ref=e39]:
+      - generic [ref=e42]:
+        - generic [ref=e45]: F&A Payment Approval
+        - generic [ref=e46]:
+          - generic [ref=e47]:
+            - generic [ref=e49]:
+              - generic [ref=e51] [cursor=pointer]:
+                - generic "Surrender" [ref=e52]:
+                  - text: Surrender
+                  - combobox [ref=e53]
+                - img "down" [ref=e55]:
+                  - img [ref=e56]
+              - generic: Payout Type*
+            - generic [ref=e59]:
+              - generic [ref=e62]:
+                - textbox [ref=e63]: 28-07-2026
+                - generic:
+                  - img:
+                    - img
+                - button "Clear":
+                  - img "close-circle":
+                    - img
+              - generic: From Date
+            - generic [ref=e65]:
+              - generic [ref=e68]:
+                - textbox [ref=e69]: 28-07-2026
+                - generic:
+                  - img:
+                    - img
+                - button "Clear":
+                  - img "close-circle":
+                    - img
+              - generic: To Date
+            - button "search Search" [active] [ref=e72] [cursor=pointer]:
+              - img "search" [ref=e74]:
+                - img [ref=e75]
+              - generic [ref=e77]: Search
+            - button "download Download" [disabled] [ref=e80]:
+              - generic:
+                - img "download":
+                  - img
+              - generic: Download
+          - generic [ref=e81]:
+            - switch "Expand Collapse" [checked] [ref=e84] [cursor=pointer]:
+              - generic [ref=e86]:
+                - generic: Expand
+                - generic: Collapse
+            - generic [ref=e93]:
+              - table [ref=e95]:
+                - rowgroup [ref=e109]:
+                  - row "Select all more Date search DO Name search Policy No. search Ben. Type search Ben. Name search Nationality search Payment Mode search Remarks Payment Type View" [ref=e110]:
+                    - columnheader [ref=e111]
+                    - columnheader "Select all" [ref=e112]:
+                      - generic [ref=e114]:
+                        - generic:
+                          - checkbox "Select all" [disabled]
+                    - columnheader "more Date search" [ref=e115]:
+                      - generic [ref=e116]:
+                        - generic [ref=e118]:
+                          - img "more" [ref=e119] [cursor=pointer]:
+                            - img [ref=e120]
+                          - text: Date
+                        - button "search" [ref=e122] [cursor=pointer]:
+                          - img "search" [ref=e123]:
+                            - img [ref=e124]
+                    - columnheader "DO Name search" [ref=e126]:
+                      - generic [ref=e127]:
+                        - generic [ref=e128]: DO Name
+                        - button "search" [ref=e129] [cursor=pointer]:
+                          - img "search" [ref=e130]:
+                            - img [ref=e131]
+                    - columnheader "Policy No. search" [ref=e133]:
+                      - generic [ref=e134]:
+                        - generic [ref=e135]: Policy No.
+                        - button "search" [ref=e136] [cursor=pointer]:
+                          - img "search" [ref=e137]:
+                            - img [ref=e138]
+                    - columnheader "Ben. Type search" [ref=e140]:
+                      - generic [ref=e141]:
+                        - generic [ref=e142]: Ben. Type
+                        - button "search" [ref=e143] [cursor=pointer]:
+                          - img "search" [ref=e144]:
+                            - img [ref=e145]
+                    - columnheader "Ben. Name search" [ref=e147]:
+                      - generic [ref=e148]:
+                        - generic [ref=e149]: Ben. Name
+                        - button "search" [ref=e150] [cursor=pointer]:
+                          - img "search" [ref=e151]:
+                            - img [ref=e152]
+                    - columnheader "Nationality search" [ref=e154]:
+                      - generic [ref=e155]:
+                        - generic [ref=e156]: Nationality
+                        - button "search" [ref=e157] [cursor=pointer]:
+                          - img "search" [ref=e158]:
+                            - img [ref=e159]
+                    - columnheader "Payment Mode search" [ref=e161]:
+                      - generic [ref=e162]:
+                        - generic [ref=e163]: Payment Mode
+                        - button "search" [ref=e164] [cursor=pointer]:
+                          - img "search" [ref=e165]:
+                            - img [ref=e166]
+                    - columnheader "Remarks" [ref=e168]
+                    - columnheader "Payment Type" [ref=e169]
+                    - columnheader "View" [ref=e170]
+                    - columnheader [ref=e171]
+              - table [ref=e173]:
+                - rowgroup [ref=e187]:
+                  - generic [ref=e189]:
+                    - generic:
+                      - checkbox [disabled]
+                  - generic [ref=e190]:
+                    - generic [ref=e192]:
+                      - img [ref=e193] [cursor=pointer]:
+                        - img [ref=e194]
+                      - text: Date
+                    - button [ref=e196] [cursor=pointer]:
+                      - img [ref=e197]:
+                        - img [ref=e198]
+                  - generic [ref=e200]:
+                    - generic [ref=e201]: DO Name
+                    - button [ref=e202] [cursor=pointer]:
+                      - img [ref=e203]:
+                        - img [ref=e204]
+                  - generic [ref=e206]:
+                    - generic [ref=e207]: Policy No.
+                    - button [ref=e208] [cursor=pointer]:
+                      - img [ref=e209]:
+                        - img [ref=e210]
+                  - generic [ref=e212]:
+                    - generic [ref=e213]: Ben. Type
+                    - button [ref=e214] [cursor=pointer]:
+                      - img [ref=e215]:
+                        - img [ref=e216]
+                  - generic [ref=e218]:
+                    - generic [ref=e219]: Ben. Name
+                    - button [ref=e220] [cursor=pointer]:
+                      - img [ref=e221]:
+                        - img [ref=e222]
+                  - generic [ref=e224]:
+                    - generic [ref=e225]: Nationality
+                    - button [ref=e226] [cursor=pointer]:
+                      - img [ref=e227]:
+                        - img [ref=e228]
+                  - generic [ref=e230]:
+                    - generic [ref=e231]: Payment Mode
+                    - button [ref=e232] [cursor=pointer]:
+                      - img [ref=e233]:
+                        - img [ref=e234]
+                  - row "No data No data" [ref=e236]:
+                    - cell "No data No data" [ref=e237]:
+                      - generic [ref=e238]:
+                        - img "No data" [ref=e240]
+                        - generic [ref=e246]: No data
+  - generic [ref=e248]:
+    - alert [ref=e249]:
+      - img [ref=e251]
+      - generic [ref=e253]: No Data Found
+    - button "close" [ref=e254] [cursor=pointer]:
+      - img [ref=e255]
+```

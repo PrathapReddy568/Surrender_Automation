@@ -1,0 +1,210 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e7]:
+  - banner [ref=e9]:
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - button "menu" [ref=e13] [cursor=pointer]:
+          - img "menu" [ref=e15]:
+            - img [ref=e16]
+        - img "img" [ref=e19]
+      - generic [ref=e20]:
+        - paragraph [ref=e21]:
+          - img "Location" [ref=e22]
+          - generic [ref=e23]: Head Office
+        - link "HomeIcon" [ref=e24] [cursor=pointer]:
+          - /url: /ServiceExcellence/home
+          - img "HomeIcon" [ref=e25]
+        - link "NotificationIcon" [ref=e26] [cursor=pointer]:
+          - /url: "#"
+          - img "NotificationIcon" [ref=e27]
+        - link "UserIcon Hi Aversion down" [ref=e32] [cursor=pointer]:
+          - /url: "#"
+          - img "UserIcon" [ref=e33]
+          - paragraph [ref=e35]: Hi Aversion
+          - img "down" [ref=e36]:
+            - img [ref=e37]
+  - main [ref=e39]:
+    - generic [ref=e40]:
+      - generic [ref=e43]: Aversion Tracker
+      - generic [ref=e44]:
+        - generic [ref=e46]:
+          - tablist [ref=e47]:
+            - generic [ref=e49]:
+              - tab "Request" [selected] [ref=e51] [cursor=pointer]
+              - tab "Query" [ref=e53] [cursor=pointer]
+          - generic:
+            - generic:
+              - tabpanel "Request"
+        - generic [ref=e54]:
+          - button "download Download" [ref=e59] [cursor=pointer]:
+            - img "download" [ref=e61]:
+              - img [ref=e62]
+            - generic [ref=e64]: Download
+          - generic [ref=e65]:
+            - paragraph [ref=e66]: "Note: Supported formats are .tif, .tiff, .jpg, .jpeg, .pdf, .png, .bmp. Convert the file to a supported format before uploading."
+            - paragraph [ref=e67]: The maximum file size should be 2MB.
+            - generic [ref=e72]:
+              - table [ref=e76]:
+                - rowgroup [ref=e91]:
+                  - row "more Policy No search Request Id search Life Assured search Beneficiary & Type Registered Mobile No. search FUP search Raised Date search Policy Status search FR Status Quotation Status Emergency Request filter Action" [ref=e92]:
+                    - columnheader "more Policy No search" [ref=e93]:
+                      - generic [ref=e94]:
+                        - generic [ref=e96]:
+                          - img "more" [ref=e97] [cursor=pointer]:
+                            - img [ref=e98]
+                          - text: Policy No
+                        - button "search" [ref=e100] [cursor=pointer]:
+                          - img "search" [ref=e101]:
+                            - img [ref=e102]
+                    - columnheader "Request Id search" [ref=e104]:
+                      - generic [ref=e105]:
+                        - generic [ref=e106]: Request Id
+                        - button "search" [ref=e107] [cursor=pointer]:
+                          - img "search" [ref=e108]:
+                            - img [ref=e109]
+                    - columnheader "Life Assured search" [ref=e111]:
+                      - generic [ref=e112]:
+                        - generic [ref=e113]: Life Assured
+                        - button "search" [ref=e114] [cursor=pointer]:
+                          - img "search" [ref=e115]:
+                            - img [ref=e116]
+                    - columnheader "Beneficiary & Type" [ref=e118]
+                    - columnheader "Registered Mobile No. search" [ref=e119]:
+                      - generic [ref=e120]:
+                        - generic [ref=e121]: Registered Mobile No.
+                        - button "search" [ref=e122] [cursor=pointer]:
+                          - img "search" [ref=e123]:
+                            - img [ref=e124]
+                    - columnheader "FUP search" [ref=e126]:
+                      - generic [ref=e127]:
+                        - generic [ref=e128]: FUP
+                        - button "search" [ref=e129] [cursor=pointer]:
+                          - img "search" [ref=e130]:
+                            - img [ref=e131]
+                    - columnheader "Raised Date search" [ref=e133]:
+                      - generic [ref=e134]:
+                        - generic [ref=e135]: Raised Date
+                        - button "search" [ref=e136] [cursor=pointer]:
+                          - img "search" [ref=e137]:
+                            - img [ref=e138]
+                    - columnheader "Policy Status search" [ref=e140]:
+                      - generic [ref=e141]:
+                        - generic [ref=e142]: Policy Status
+                        - button "search" [ref=e143] [cursor=pointer]:
+                          - img "search" [ref=e144]:
+                            - img [ref=e145]
+                    - columnheader "FR Status" [ref=e147]
+                    - columnheader "Quotation" [ref=e148]
+                    - columnheader "Status" [ref=e149]
+                    - columnheader "Emergency Request filter" [ref=e150]:
+                      - generic [ref=e151]:
+                        - generic [ref=e152]: Emergency Request
+                        - button "filter" [ref=e153] [cursor=pointer]:
+                          - img "filter" [ref=e154]:
+                            - img [ref=e155]
+                    - columnheader "Action" [ref=e157]
+                - rowgroup [ref=e158]:
+                  - generic [ref=e159]:
+                    - generic [ref=e161]:
+                      - img [ref=e162] [cursor=pointer]:
+                        - img [ref=e163]
+                      - text: Policy No
+                    - button [ref=e165] [cursor=pointer]:
+                      - img [ref=e166]:
+                        - img [ref=e167]
+                  - generic [ref=e169]:
+                    - generic [ref=e170]: Request Id
+                    - button [ref=e171] [cursor=pointer]:
+                      - img [ref=e172]:
+                        - img [ref=e173]
+                  - generic [ref=e175]:
+                    - generic [ref=e176]: Life Assured
+                    - button [ref=e177] [cursor=pointer]:
+                      - img [ref=e178]:
+                        - img [ref=e179]
+                  - generic [ref=e181]:
+                    - generic [ref=e182]: Registered Mobile No.
+                    - button [ref=e183] [cursor=pointer]:
+                      - img [ref=e184]:
+                        - img [ref=e185]
+                  - generic [ref=e187]:
+                    - generic [ref=e188]: FUP
+                    - button [ref=e189] [cursor=pointer]:
+                      - img [ref=e190]:
+                        - img [ref=e191]
+                  - generic [ref=e193]:
+                    - generic [ref=e194]: Raised Date
+                    - button [ref=e195] [cursor=pointer]:
+                      - img [ref=e196]:
+                        - img [ref=e197]
+                  - generic [ref=e199]:
+                    - generic [ref=e200]: Policy Status
+                    - button [ref=e201] [cursor=pointer]:
+                      - img [ref=e202]:
+                        - img [ref=e203]
+                  - generic [ref=e205]:
+                    - generic [ref=e206]: Emergency Request
+                    - button [ref=e207] [cursor=pointer]:
+                      - img [ref=e208]:
+                        - img [ref=e209]
+                  - row "NN012507233289 770634 ISTKAR . ISTKAR . - Life Assured 1111111111 28/07/2026 25/07/2026 InForce No FR download Pending down Status exclamation-circle No check-circle close-circle" [ref=e211]:
+                    - cell "NN012507233289" [ref=e212]:
+                      - mark [ref=e214]: NN012507233289
+                    - cell "770634" [ref=e215]:
+                      - generic [ref=e216]: "770634"
+                    - cell "ISTKAR ." [ref=e217]:
+                      - generic [ref=e218]: ISTKAR .
+                    - cell "ISTKAR . - Life Assured" [ref=e219]:
+                      - generic [ref=e220]:
+                        - paragraph [ref=e221]: ISTKAR .
+                        - text: "-"
+                        - paragraph [ref=e222]: Life Assured
+                    - cell "1111111111" [ref=e223]:
+                      - generic [ref=e224]: "1111111111"
+                    - cell "28/07/2026" [ref=e225]:
+                      - generic [ref=e226]: 28/07/2026
+                    - cell "25/07/2026" [ref=e227]:
+                      - generic [ref=e228]: 25/07/2026
+                    - cell "InForce" [ref=e229]:
+                      - generic [ref=e230]: InForce
+                    - cell "No FR" [ref=e231]
+                    - cell "download" [ref=e232]:
+                      - button "download" [ref=e236] [cursor=pointer]:
+                        - img "download" [ref=e238]:
+                          - img [ref=e239]
+                    - cell "Pending down Status" [ref=e241]:
+                      - generic [ref=e243]:
+                        - generic [ref=e245] [cursor=pointer]:
+                          - generic "Pending" [ref=e246]:
+                            - text: Pending
+                            - combobox [ref=e247]
+                          - img "down" [ref=e249]:
+                            - img [ref=e250]
+                        - generic: Status
+                    - cell "exclamation-circle No" [ref=e252]:
+                      - generic [ref=e253]:
+                        - img "exclamation-circle" [ref=e254]:
+                          - img [ref=e255]
+                        - text: "No"
+                    - cell "check-circle close-circle" [ref=e258]:
+                      - generic [ref=e259]:
+                        - button "check-circle" [disabled] [ref=e262]:
+                          - generic:
+                            - img "check-circle":
+                              - img
+                        - img "close-circle" [ref=e263] [cursor=pointer]:
+                          - img [ref=e264]
+              - list [ref=e266]:
+                - listitem "Previous Page" [ref=e267]:
+                  - button "left" [disabled] [ref=e268]:
+                    - img "left" [ref=e269]:
+                      - img [ref=e270]
+                - listitem "1" [ref=e272] [cursor=pointer]:
+                  - generic [ref=e273]: "1"
+                - listitem "Next Page" [ref=e274]:
+                  - button "right" [disabled] [ref=e275]:
+                    - img "right" [ref=e276]:
+                      - img [ref=e277]
+```

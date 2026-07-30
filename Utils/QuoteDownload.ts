@@ -4,9 +4,11 @@ import { Config } from "../Config/Config";
 
 export class Surrender_Download {
 
-    static async Quote_download(page: Page,Quote: string,QuoteDownload: Locator,PolicyNo: string,value: string) {
+    static async Quote_download(page: Page,Quote: string,QuoteDownload: Locator,PolicyNo: string,value: string): Promise<string> {
         
-if (Quote?.trim().toUpperCase() == "YES") {    
+if (Quote?.trim().toUpperCase() !== "YES") {    
+return "Quote Download selected as 'NO' ";
+}
         const responsePromise = page.waitForResponse(
             (response: Response) =>(
                 //checks for Surrender quote response url and status code
@@ -23,16 +25,18 @@ if (Quote?.trim().toUpperCase() == "YES") {
             const AltDismiss = page.locator("//button[@class='Toastify__close-button Toastify__close-button--light']")
             await ValidationMsg.waitFor({state: "visible",timeout: 60000});
             const msg = await ValidationMsg.textContent();
-            console.log(`UnableToDownload_${value}_${PolicyNo}_${msg}`);
+            console.log(`UnableToDownload_${value}_${PolicyNo}_Error Message: ${msg}`);
             await AltDismiss.click();
+            return `Download Failed - ${msg}`;
+            
         } catch {        
     
         const response = await responsePromise;
         const pdfBase64 = await response.text();
         fs.writeFileSync(`${Config.DOWNLOAD_PATH}/${PolicyNo}_${value}.pdf`,Buffer.from(pdfBase64, "base64"));
-        console.log(`${PolicyNo}_${value}.pdf saved successfully`);
+        console.log(`${value}-${PolicyNo} Saved to:`, Config.DOWNLOAD_PATH);
+        return 'Quote Downloaded'
 
         }
     }
-}
 }

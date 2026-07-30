@@ -1,0 +1,308 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e7]:
+  - banner [ref=e9]:
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - button "menu" [ref=e13] [cursor=pointer]:
+          - img "menu" [ref=e15]:
+            - img [ref=e16]
+        - img "img" [ref=e19]
+      - generic [ref=e20]:
+        - paragraph [ref=e21]:
+          - img "Location" [ref=e22]
+          - generic [ref=e23]: Secunderabad-DO
+        - link "HomeIcon" [ref=e24] [cursor=pointer]:
+          - /url: /ServiceExcellence/home
+          - img "HomeIcon" [ref=e25]
+        - link "NotificationIcon" [ref=e26] [cursor=pointer]:
+          - /url: "#"
+          - img "NotificationIcon" [ref=e27]
+        - link "UserIcon Hi SecDOAdmin down" [ref=e32] [cursor=pointer]:
+          - /url: "#"
+          - img "UserIcon" [ref=e33]
+          - paragraph [ref=e35]: Hi SecDOAdmin
+          - img "down" [ref=e36]:
+            - img [ref=e37]
+  - main [ref=e39]:
+    - generic [ref=e41]:
+      - generic [ref=e43]:
+        - generic [ref=e44]: Surrender Tracker
+        - img [ref=e47] [cursor=pointer]
+      - generic [ref=e49]:
+        - generic [ref=e50]:
+          - generic [ref=e51]:
+            - generic [ref=e54]:
+              - textbox [ref=e56]: NN012305153345
+              - generic: Search By
+            - radiogroup [ref=e60]:
+              - generic [ref=e61]:
+                - generic:
+                  - radio "Query" [disabled]
+                - generic [ref=e62]: Query
+              - generic [ref=e63]:
+                - generic:
+                  - radio "Request" [checked] [disabled]
+                - generic [ref=e64]: Request
+            - button "search" [ref=e70] [cursor=pointer]:
+              - img "search" [ref=e72]:
+                - img [ref=e73]
+          - button "file-text Omini Documents" [ref=e78] [cursor=pointer]:
+            - img "file-text" [ref=e80]:
+              - img [ref=e81]
+            - generic [ref=e83]: Omini Documents
+        - generic [ref=e84]:
+          - generic [ref=e86]:
+            - generic [ref=e87]:
+              - generic [ref=e88]:
+                - paragraph [ref=e89]:
+                  - generic [ref=e90]: Customer Id
+                  - generic [ref=e91]: ":"
+                  - generic [ref=e92]: S001417778
+                - paragraph [ref=e93]:
+                  - generic [ref=e94]: Customer Name
+                  - generic [ref=e95]: ":"
+                  - generic [ref=e96]: SATHEESKUMAR R
+              - generic [ref=e97]:
+                - paragraph [ref=e98]:
+                  - generic [ref=e99]: Policy No
+                  - generic [ref=e100]: ":"
+                  - generic [ref=e101]: NN012305153345
+                - paragraph [ref=e102]:
+                  - generic [ref=e103]: Plan Name
+                  - generic [ref=e104]: ":"
+                  - generic [ref=e105]: Shriram Life Premier Assured Benefit V03
+            - generic [ref=e106]:
+              - paragraph [ref=e107]:
+                - generic [ref=e108]: Proposer Name
+                - generic [ref=e109]: ":"
+                - generic [ref=e110]: "-"
+              - paragraph [ref=e111]:
+                - generic [ref=e112]: Assignee Name
+                - generic [ref=e113]: ":"
+                - generic [ref=e114]: "-"
+              - paragraph [ref=e115]:
+                - generic [ref=e116]: Mobile No.
+                - generic [ref=e117]: ":"
+                - generic [ref=e118]: +91 1111111111
+              - paragraph [ref=e119]:
+                - generic [ref=e120]: Life Type
+                - generic [ref=e121]: ":"
+                - generic [ref=e122]: Own Life
+              - paragraph [ref=e123]:
+                - generic [ref=e124]: Divisional Office
+                - generic [ref=e125]: ":"
+                - generic [ref=e126]: CHENNAI DO
+              - paragraph [ref=e127]:
+                - generic [ref=e128]: Mobile No. Verified
+                - generic [ref=e129]: ":"
+                - generic [ref=e130]: "--"
+              - paragraph [ref=e131]:
+                - generic [ref=e132]: D.O.C
+                - generic [ref=e133]: ":"
+                - generic [ref=e134]: 28-05-2023
+              - paragraph [ref=e135]:
+                - generic [ref=e136]: F.U.P
+                - generic [ref=e137]: ":"
+                - generic [ref=e138]: 28-05-2026
+              - paragraph [ref=e139]:
+                - generic [ref=e140]: Email ID
+                - generic [ref=e141]: ":"
+                - generic [ref=e142]: "-"
+              - paragraph [ref=e143]:
+                - generic [ref=e144]: Sum Assured
+                - generic [ref=e145]: ":"
+                - generic [ref=e146]: "1000000"
+              - paragraph [ref=e147]:
+                - generic [ref=e148]: Policy Term
+                - generic [ref=e149]: ":"
+                - generic [ref=e150]: "20"
+              - paragraph [ref=e151]:
+                - generic [ref=e152]: Email ID Verified
+                - generic [ref=e153]: ":"
+                - generic [ref=e154]: "-"
+              - paragraph [ref=e155]:
+                - generic [ref=e156]: Premium / Payment Term
+                - generic [ref=e157]: ":"
+                - generic [ref=e158]: "10"
+              - paragraph [ref=e159]:
+                - generic [ref=e160]: Premium Mode
+                - generic [ref=e161]: ":"
+                - generic [ref=e162]: Yearly
+              - paragraph [ref=e163]:
+                - generic [ref=e164]: Installment Premium
+                - generic [ref=e165]: ":"
+                - generic [ref=e166]: "105100"
+              - paragraph [ref=e167]:
+                - generic [ref=e168]: Basic Premium
+                - generic [ref=e169]: ":"
+                - generic [ref=e170]: "100000"
+              - paragraph [ref=e171]:
+                - generic [ref=e172]: Annual Premium
+                - generic [ref=e173]: ":"
+                - generic [ref=e174]: "100000"
+              - paragraph [ref=e175]:
+                - generic [ref=e176]: Rider Premium
+                - generic [ref=e177]: ":"
+                - generic [ref=e178]: "-"
+              - paragraph [ref=e179]:
+                - generic [ref=e180]: Policy Status
+                - generic [ref=e181]: ":"
+                - generic [ref=e182]: InForce
+              - paragraph [ref=e183]:
+                - generic [ref=e184]: Policy Sub Status
+                - generic [ref=e185]: ":"
+                - generic [ref=e186]: Inforce
+              - paragraph [ref=e187]:
+                - generic [ref=e188]: Customer Nationality
+                - generic [ref=e189]: ":"
+                - generic [ref=e190]: Indian
+              - paragraph [ref=e191]:
+                - generic [ref=e192]: Plan Option
+                - generic [ref=e193]: ":"
+                - generic [ref=e194]: Traditional
+              - paragraph [ref=e195]:
+                - generic [ref=e196]: Risk Category
+                - generic [ref=e197]: ":"
+                - generic [ref=e198]: "-"
+              - paragraph [ref=e199]:
+                - generic [ref=e200]: KYC Valid Till
+                - generic [ref=e201]: ":"
+                - generic [ref=e202]: "-"
+              - paragraph [ref=e203]:
+                - generic [ref=e204]: Policy Classification
+                - generic [ref=e205]: ":"
+                - generic [ref=e206]: Individual
+          - generic [ref=e207]:
+            - generic [ref=e210]:
+              - button "up Request Details" [expanded] [ref=e211] [cursor=pointer]:
+                - img "up" [ref=e213]:
+                  - img [ref=e214]
+                - generic [ref=e216]: Request Details
+              - generic [ref=e220]:
+                - generic [ref=e221]:
+                  - generic [ref=e224]:
+                    - generic [ref=e226] [cursor=pointer]:
+                      - generic "Policyholder" [ref=e227]:
+                        - text: Policyholder
+                        - combobox [ref=e228]
+                      - img "down" [ref=e230]:
+                        - img [ref=e231]
+                    - generic: Request Received From
+                  - generic [ref=e235]:
+                    - generic [ref=e237] [cursor=pointer]:
+                      - generic "By Hand" [ref=e238]:
+                        - text: By Hand
+                        - combobox [ref=e239]
+                      - img "down" [ref=e241]:
+                        - img [ref=e242]
+                    - generic: Received Through
+                  - generic [ref=e247]:
+                    - textbox [ref=e249]: Prathap
+                    - generic: By Hand
+                  - generic [ref=e252]:
+                    - generic [ref=e255]:
+                      - textbox [ref=e256]: 30-07-2026 08:11 AM
+                      - generic:
+                        - img:
+                          - img
+                      - button "Clear":
+                        - img "close-circle":
+                          - img
+                    - generic: Received Date and Time
+                - generic [ref=e257]:
+                  - generic [ref=e259]:
+                    - generic [ref=e260]: Signature Matched
+                    - switch "Yes No" [checked] [ref=e262] [cursor=pointer]:
+                      - generic [ref=e264]:
+                        - generic: "Yes"
+                        - generic: "No"
+                  - generic [ref=e266]:
+                    - generic [ref=e267]: Policy Bond Available
+                    - switch "Yes No" [checked] [ref=e269] [cursor=pointer]:
+                      - generic [ref=e271]:
+                        - generic: "Yes"
+                        - generic: "No"
+                  - generic [ref=e273]:
+                    - generic [ref=e274]: Emergency Aversion
+                    - switch "Yes No" [checked] [ref=e276] [cursor=pointer]:
+                      - generic [ref=e278]:
+                        - generic: "Yes"
+                        - generic: "No"
+            - generic [ref=e281]:
+              - button "up Beneficiary Details" [expanded] [ref=e282] [cursor=pointer]:
+                - img "up" [ref=e284]:
+                  - img [ref=e285]
+                - generic [ref=e287]: Beneficiary Details
+              - generic [ref=e292]:
+                - generic [ref=e295]:
+                  - generic [ref=e297] [cursor=pointer]:
+                    - generic "Life Assured" [ref=e298]:
+                      - text: Life Assured
+                      - combobox [ref=e299]
+                    - img "down" [ref=e301]:
+                      - img [ref=e302]
+                  - generic: Beneficiary Type
+                - generic [ref=e307]:
+                  - textbox [disabled] [ref=e309]: SATHEESKUMAR R
+                  - generic: Beneficiary Name
+                - generic [ref=e312]:
+                  - generic [ref=e314] [cursor=pointer]:
+                    - generic "Indian" [ref=e315]:
+                      - text: Indian
+                      - combobox [ref=e316]
+                    - img "down" [ref=e318]:
+                      - img [ref=e319]
+                  - generic: Residential Status
+                - generic [ref=e323]:
+                  - generic [ref=e324]:
+                    - generic: Cheque
+                    - generic [ref=e325] [cursor=pointer]:
+                      - generic "Cheque" [ref=e326]:
+                        - text: Cheque
+                        - combobox [active] [ref=e327]
+                      - img "down" [ref=e329]:
+                        - img [ref=e330]
+                  - generic: Payment Mode
+                - generic [ref=e334]:
+                  - textbox [ref=e336]
+                  - generic: Confirmation Mobile No.
+                - generic [ref=e338]:
+                  - generic [ref=e340]:
+                    - generic "No" [ref=e341]:
+                      - text: "No"
+                      - combobox [disabled] [ref=e342]
+                    - img "down" [ref=e344]:
+                      - img [ref=e345]
+                  - generic: 80C
+            - button "down Surrender Value" [ref=e350] [cursor=pointer]:
+              - img "down" [ref=e352]:
+                - img [ref=e353]
+              - generic [ref=e355]: Surrender Value
+            - button "down Downloads" [ref=e359] [cursor=pointer]:
+              - img "down" [ref=e361]:
+                - img [ref=e362]
+              - generic [ref=e364]: Downloads
+            - button "down Requirement" [ref=e368] [cursor=pointer]:
+              - img "down" [ref=e370]:
+                - img [ref=e371]
+              - generic [ref=e373]: Requirement
+            - button "down Policy Remarks" [ref=e377] [cursor=pointer]:
+              - img "down" [ref=e379]:
+                - img [ref=e380]
+              - generic [ref=e382]: Policy Remarks
+            - button "down DO Remarks" [ref=e386] [cursor=pointer]:
+              - img "down" [ref=e388]:
+                - img [ref=e389]
+              - generic [ref=e391]: DO Remarks
+          - generic [ref=e392]:
+            - button "save Save" [ref=e395] [cursor=pointer]:
+              - img "save" [ref=e397]:
+                - img [ref=e398]
+              - generic [ref=e400]: Save
+            - button "close-circle Close" [ref=e403] [cursor=pointer]:
+              - img "close-circle" [ref=e405]:
+                - img [ref=e406]
+              - generic [ref=e408]: Close
+```

@@ -1,0 +1,56 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e7]:
+    - banner [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - button "menu" [ref=e13] [cursor=pointer]:
+            - img "menu" [ref=e15]:
+              - img [ref=e16]
+          - img "img" [ref=e19]
+        - generic [ref=e20]:
+          - paragraph [ref=e21]:
+            - img "Location" [ref=e22]
+            - generic [ref=e23]: Head Office
+          - link "HomeIcon" [ref=e24] [cursor=pointer]:
+            - /url: /ServiceExcellence/home
+            - img "HomeIcon" [ref=e25]
+          - link "NotificationIcon" [ref=e26] [cursor=pointer]:
+            - /url: "#"
+            - img "NotificationIcon" [ref=e27]
+          - link "UserIcon Hi Aversion down" [ref=e32] [cursor=pointer]:
+            - /url: "#"
+            - img "UserIcon" [ref=e33]
+            - paragraph [ref=e35]: Hi Aversion
+            - img "down" [ref=e36]:
+              - img [ref=e37]
+    - main [ref=e39]
+  - dialog [ref=e41]:
+    - generic [ref=e43]:
+      - generic [ref=e44]:
+        - generic [ref=e45]: Main Menu
+        - img "close" [ref=e46] [cursor=pointer]:
+          - img [ref=e47]
+      - generic [ref=e50]:
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - generic: Search menu
+            - combobox [ref=e54]
+          - img "down" [ref=e56]:
+            - img [ref=e57]
+        - generic [ref=e59]:
+          - link "TRANSACTIONS icon TRANSACTIONS Submenu arrow" [ref=e60] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e61]:
+              - img "TRANSACTIONS icon" [ref=e62]
+              - generic [ref=e63]: TRANSACTIONS
+            - img "Submenu arrow" [ref=e64]
+          - link "REPORTS icon REPORTS Submenu arrow" [ref=e65] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e66]:
+              - img "REPORTS icon" [ref=e67]
+              - generic [ref=e68]: REPORTS
+            - img "Submenu arrow" [ref=e69]
+```

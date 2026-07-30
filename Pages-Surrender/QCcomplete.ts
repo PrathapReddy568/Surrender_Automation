@@ -30,7 +30,7 @@ export class QCcomplete{
         this.Uname = this.page.locator('#customInputUsername');
         this.Password = this.page.locator('#customInputPassword');
         this.LoginBtn = this.page.locator('#login');
-        this.menu = page.locator("//button[@class='ant-btn css-1m63z2v ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-icon-only']")
+          this.menu = page.locator("button:has(.anticon-menu)").first();
         this.Transactions = page.getByRole('link',{name:'TRANSACTIONS'})
         this.PolicyServices = page.getByRole('link',{name:'POLICY SERVICES'})
         this.Payouts = page.getByRole('link',{name:'PAYOUTS'}).nth(0)
@@ -87,11 +87,12 @@ async QCprocess(PolicyNo:any,DORemarks:any,SelectMonth:any){
     const NoData = await this.NoDataFound.isVisible();
     if(NoData){
         const NoData = await this.NoDataFound.innerText();
-        await this.page.screenshot({path: `Screenshots/QC${NoData}_${PolicyNo}.png`});
-        const excelPath = path.join(__dirname,'..','TestData','SurrenderProcessed.xlsx');
-                            ExcelWriter.SurrnederWrite(excelPath,'QCeligible',PolicyNo,NoData);
-        console.log(`QC data not available `)                    
-                    await this.page.waitForTimeout(3000);    
+        await this.page.screenshot({path:path.join(Config.QC_SCREENSHOT_PATH,`${NoData}_${PolicyNo}.png`)});
+        console.log("Screenshot saved to:",Config.QC_SCREENSHOT_PATH );
+        
+        ExcelWriter.SurrnederWrite(Config.PROCESSED_EXCEL_PATH,'QCeligible',PolicyNo,NoData,NoData);
+        console.log("QC data not available & Data Saved to:",Config.PROCESSED_EXCEL_PATH);                   
+        await this.page.waitForTimeout(3000);    
     }else{
 
     await this.View.click();
@@ -99,14 +100,19 @@ async QCprocess(PolicyNo:any,DORemarks:any,SelectMonth:any){
     await this.DORemarks.click();
     await this.DORemarks1.fill(DORemarks);
     await this.QCcomplete.click();
-    console.log("Screenshot took and saved in :Screenshots/QC/");
-    await this.page.screenshot({path: `Screenshots/QC/${PolicyNo}.png`});
+    await this.page.screenshot({path: path.join(Config.QC_SCREENSHOT_PATH,`${PolicyNo}.png`)});
+    console.log("Screenshot shot saved to:",Config.QC_SCREENSHOT_PATH );
     try{
     await this.QCcomplete1.click();
     await this.page.waitForLoadState('networkidle');
-    console.log(`QC Completed-${PolicyNo}`);
+    await this.page.waitForTimeout(3000);
+    const Data = "QC Completed"
+    ExcelWriter.SurrnederWrite(Config.PROCESSED_EXCEL_PATH,'QCeligible',PolicyNo,Data,Data);
+    console.log(`QC Completed for ${PolicyNo} & Data Saved to :`,Config.PROCESSED_EXCEL_PATH);    
     }catch(error){
-    console.log(`QC not completed-${PolicyNo}`);    
+        const Data = "QC not Completed"
+        ExcelWriter.SurrnederWrite(Config.PROCESSED_EXCEL_PATH,'QCeligible',PolicyNo,Data,Data);
+        console.log(`QC not Completed for ${PolicyNo} & Data Saved to :`,Config.PROCESSED_EXCEL_PATH);  
     }
     }
     

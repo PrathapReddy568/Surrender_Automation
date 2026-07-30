@@ -45,7 +45,7 @@ export class Aversion{
         this.UName = page.locator('#customInputUsername')
         this.Pword = page.locator('#customInputPassword')
         this.Login = page.locator('#login')
-        this.menu = page.locator("//button[@class='ant-btn css-1m63z2v ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-icon-only']")
+        this.menu = page.locator("button:has(.anticon-menu)").first();
         this.Transactions = page.getByRole('link',{name:'TRANSACTIONS'})
         this.PolicyServices = page.getByRole('link',{name:'POLICY SERVICES'})
         this.Payouts = page.getByRole('link',{name:'PAYOUTS'}).nth(0)
@@ -53,16 +53,16 @@ export class Aversion{
         this.Query = page.getByText('Query',{exact:true});
         this.Request = page.getByText('Request',{exact:true});
         this.PolicySearch = page.locator('th',{hasText:'Policy No'}).locator('.ant-dropdown-trigger.ant-table-filter-trigger');
-        this.PolicySearch1 = page.locator("//input[@class='ant-input css-1m63z2v ant-input-outlined']");
-        this.SearchBtn = page.locator("//button[@class='ant-btn css-1m63z2v ant-btn-default ant-btn-color-default ant-btn-variant-outlined custom-antd-button undefined']").nth(0);
+        this.PolicySearch1 = page.locator("//label[normalize-space()='Search Policy No']/preceding-sibling::div//input");
+        this.SearchBtn = page.locator("//button[.//span[normalize-space()='Search']]");
         this.NoDataFound = page.locator("//div[@class='ant-empty-description']");
        //Quotation download
-        this.QuoteDownload = page.locator('td').locator('.ant-btn.css-1m63z2v.ant-btn-default.ant-btn-color-default.ant-btn-variant-outlined.ant-btn-icon-only.custom-antd-button.QuotationBtn')
+        this.QuoteDownload = page.locator("//button[contains(@class,'QuotationBtn')]");
         this.alert =page.locator("//div[@role='alert']")
         this.alertmsg = page.locator("//div[@class='Toastify__toast-body']");
         this.dismissAlert = page.locator("//button[@class='Toastify__close-button Toastify__close-button--light']")
-        this.Edit = page.locator('td').locator('.ant-btn.css-1m63z2v.ant-btn-default.ant-btn-color-default.ant-btn-variant-outlined.ant-btn-icon-only.custom-antd-button.add_btn_save')
-        this.Status = page.locator('td').locator('.ant-select-selection-item').filter({hasText:'Pending'});
+        this.Edit = page.locator("//button[contains(@class,'add_btn_save')]");
+        this.Status = page.locator("//label[normalize-space()='Status']/preceding-sibling::div//div[contains(@class,'ant-select')]").nth(0);
         //Convinced
         this.Consentmethod = page.locator('td', {has: page.locator('label', { hasText: 'Consent Method' })}).locator('.ant-select-selection-item');
         this.ConsentUpload = page.locator('div').locator('[title="Upload Doc"]');
@@ -73,8 +73,8 @@ export class Aversion{
         this.Subvendor = page.locator('td', {has: page.locator('label', { hasText: 'Sub Vendor' })}).locator('.ant-select-selection-item');
         this.Subvendor1 = page.locator('div').locator('[title="RADIANT EQUITY MANAGEMENT PRIVATE LIMITED"]');
 
-        this.Remarks = page.locator('td').locator('.ant-input.css-1m63z2v.ant-input-outlined')
-        this.Submit = page.locator('td').locator('.ant-btn.css-1m63z2v.ant-btn-default.ant-btn-color-default.ant-btn-variant-outlined.ant-btn-icon-only.custom-antd-button.add_btn_save')
+        this.Remarks = page.locator("//label[normalize-space()='Remarks']/preceding-sibling::div//textarea");
+        this.Submit = page.locator("button.add_btn_save");
     
     }
 async AvrLogin(UserName:any,Password:any){
@@ -106,15 +106,18 @@ async AvrProcess(PolicyNo:any,reason:any,Remarks:any,Quote:any,value:any){
     const NoData = await this.NoDataFound.isVisible();
         if(NoData){
             const NoData = await this.NoDataFound.innerText();
-            await this.page.screenshot({path: `Screenshots/Aversion${NoData}_${PolicyNo}.png`});
-            const excelPath = path.join(__dirname,'..','TestData','SurrenderProcessed.xlsx');
-                                ExcelWriter.SurrnederWrite(excelPath,'Aversion',PolicyNo,NoData);
-                        await this.page.waitForTimeout(3000);   
-                        return; 
+            await this.page.screenshot({path: path.join(Config.Aversion_SCREENSHOT_PATH, `${NoData}_${PolicyNo}.png`)});
+            console.log("Srennshot saved to:",Config.Aversion_SCREENSHOT_PATH);
+
+            ExcelWriter.SurrnederWrite(Config.PROCESSED_EXCEL_PATH,'Aversion',PolicyNo,NoData);
+            console.log("Aversion data not available & Data Saved to:",Config.PROCESSED_EXCEL_PATH)
+            await this.page.waitForTimeout(3000);   
+            return; 
         }
 
     // Quote download method we are calling
    await Surrender_Download.Quote_download(this.page,Quote,this.QuoteDownload,PolicyNo,value);
+   //'Value' parameter given, in future if required we can donwload the other documents also.
     
     await this.Edit.click();
     await this.Status.click();
@@ -152,9 +155,31 @@ async AvrProcess(PolicyNo:any,reason:any,Remarks:any,Quote:any,value:any){
             break;
     }
     await this.Remarks.fill(Remarks);
+    try{
+    const responsePromise =  this.page.waitForResponse(response =>
+            response.url().includes("UpdateAVersionTracker") &&
+            response.request().method() === "POST");
+
     await this.Submit.click();
-    console.log(`Aversion: Aversion_${PolicyNo}_Submitted Succefully`)
+    await this.page.waitForLoadState('networkidle');
+    await this.page.waitForTimeout(3000);
+    const response = await responsePromise;
+    if (response.ok()) {
+    const Data = "Aversion Submitted"
+    ExcelWriter.SurrnederWrite(Config.PROCESSED_EXCEL_PATH,'Aversion',PolicyNo,Data,Data);
+    console.log(`Aversion Completed for ${PolicyNo} & Data Saved to :`,Config.PROCESSED_EXCEL_PATH);    
+    }
+    else{ 
+    const Data = `API Failed (${response.status()})`;
+    ExcelWriter.SurrnederWrite(Config.PROCESSED_EXCEL_PATH,'Aversion',PolicyNo,Data,Data);
+    console.log(`Aversion Not Completed for ${PolicyNo} & Data Saved to :`,Config.PROCESSED_EXCEL_PATH);    
+    }
+    }
+    catch(error){
+    const Data = "Aversion not Submitted"
+    ExcelWriter.SurrnederWrite(Config.PROCESSED_EXCEL_PATH,'Aversion',PolicyNo,Data,Data);
+    console.log(`Aversion not Completed for ${PolicyNo} & Data Saved to :`,Config.PROCESSED_EXCEL_PATH);  
 
-}
-
+    }
+    }
 }

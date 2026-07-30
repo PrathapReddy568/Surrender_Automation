@@ -1,0 +1,48 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e7]:
+  - banner [ref=e9]:
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - button "menu" [ref=e13] [cursor=pointer]:
+          - img "menu" [ref=e15]:
+            - img [ref=e16]
+        - img "img" [ref=e19]
+      - generic [ref=e20]:
+        - paragraph [ref=e21]:
+          - img "Location" [ref=e22]
+          - generic [ref=e23]: Secunderabad-DO
+        - link "HomeIcon" [ref=e24] [cursor=pointer]:
+          - /url: /ServiceExcellence/home
+          - img "HomeIcon" [ref=e25]
+        - link "NotificationIcon" [ref=e26] [cursor=pointer]:
+          - /url: "#"
+          - img "NotificationIcon" [ref=e27]
+        - link "UserIcon Hi SecDOAdmin down" [ref=e32] [cursor=pointer]:
+          - /url: "#"
+          - img "UserIcon" [ref=e33]
+          - paragraph [ref=e35]: Hi SecDOAdmin
+          - img "down" [ref=e36]:
+            - img [ref=e37]
+  - main [ref=e39]:
+    - generic [ref=e41]:
+      - generic [ref=e43]:
+        - generic [ref=e44]: Surrender Tracker
+        - img [ref=e47] [cursor=pointer]
+      - generic [ref=e51]:
+        - generic [ref=e54]:
+          - textbox [active] [ref=e56]
+          - generic: Search By
+        - radiogroup [ref=e60]:
+          - generic [ref=e61] [cursor=pointer]:
+            - radio "Query" [ref=e63]
+            - generic [ref=e64]: Query
+          - generic [ref=e65] [cursor=pointer]:
+            - radio "Request" [checked] [ref=e67]
+            - generic [ref=e68]: Request
+        - button "search" [disabled] [ref=e74]:
+          - generic:
+            - img "search":
+              - img
+```

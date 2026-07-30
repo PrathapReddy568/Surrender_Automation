@@ -1,0 +1,612 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e7]:
+    - banner [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - button "menu" [ref=e13] [cursor=pointer]:
+            - img "menu" [ref=e15]:
+              - img [ref=e16]
+          - img "img" [ref=e19]
+        - generic [ref=e20]:
+          - paragraph [ref=e21]:
+            - img "Location" [ref=e22]
+            - generic [ref=e23]: Secunderabad-DO
+          - link "HomeIcon" [ref=e24] [cursor=pointer]:
+            - /url: /ServiceExcellence/home
+            - img "HomeIcon" [ref=e25]
+          - link "NotificationIcon" [ref=e26] [cursor=pointer]:
+            - /url: "#"
+            - img "NotificationIcon" [ref=e27]
+          - link "UserIcon Hi SecDOAdmin down" [ref=e32] [cursor=pointer]:
+            - /url: "#"
+            - img "UserIcon" [ref=e33]
+            - paragraph [ref=e35]: Hi SecDOAdmin
+            - img "down" [ref=e36]:
+              - img [ref=e37]
+    - main [ref=e39]:
+      - generic [ref=e41]:
+        - generic [ref=e43]:
+          - generic [ref=e44]: Surrender Tracker
+          - img [ref=e47] [cursor=pointer]
+        - generic [ref=e49]:
+          - generic [ref=e50]:
+            - generic [ref=e51]:
+              - generic [ref=e54]:
+                - textbox [ref=e56]: NN012305167536
+                - generic: Search By
+              - generic [ref=e60]:
+                - generic [ref=e61]:
+                  - radio "Query" [disabled] [ref=e63]
+                  - generic [ref=e65]: Query
+                - generic [ref=e66]:
+                  - radio "Request" [checked] [disabled] [ref=e68]
+                  - generic [ref=e70]: Request
+              - button "search" [ref=e76] [cursor=pointer]:
+                - img "search" [ref=e78]:
+                  - img [ref=e79]
+            - button "file-text Omini Documents" [ref=e84] [cursor=pointer]:
+              - img "file-text" [ref=e86]:
+                - img [ref=e87]
+              - generic [ref=e89]: Omini Documents
+          - generic [ref=e90]:
+            - generic [ref=e92]:
+              - generic [ref=e93]:
+                - generic [ref=e94]:
+                  - paragraph [ref=e95]:
+                    - generic [ref=e96]: Customer Id
+                    - generic [ref=e97]: ":"
+                    - generic [ref=e98]: U001023575
+                  - paragraph [ref=e99]:
+                    - generic [ref=e100]: Customer Name
+                    - generic [ref=e101]: ":"
+                    - generic [ref=e102]: UTKARSH DIXIT
+                - generic [ref=e103]:
+                  - paragraph [ref=e104]:
+                    - generic [ref=e105]: Policy No
+                    - generic [ref=e106]: ":"
+                    - generic [ref=e107]: NN012305167536
+                  - paragraph [ref=e108]:
+                    - generic [ref=e109]: Plan Name
+                    - generic [ref=e110]: ":"
+                    - generic [ref=e111]: SHRIRAM LIFE ASSURED INCOME PLAN V04
+              - generic [ref=e112]:
+                - paragraph [ref=e113]:
+                  - generic [ref=e114]: Proposer Name
+                  - generic [ref=e115]: ":"
+                  - generic [ref=e116]: "-"
+                - paragraph [ref=e117]:
+                  - generic [ref=e118]: Assignee Name
+                  - generic [ref=e119]: ":"
+                  - generic [ref=e120]: "-"
+                - paragraph [ref=e121]:
+                  - generic [ref=e122]: Mobile No.
+                  - generic [ref=e123]: ":"
+                  - generic [ref=e124]: +91 1111111111
+                - paragraph [ref=e125]:
+                  - generic [ref=e126]: Life Type
+                  - generic [ref=e127]: ":"
+                  - generic [ref=e128]: Own Life
+                - paragraph [ref=e129]:
+                  - generic [ref=e130]: Divisional Office
+                  - generic [ref=e131]: ":"
+                  - generic [ref=e132]: SECUNDERABAD DO
+                - paragraph [ref=e133]:
+                  - generic [ref=e134]: Mobile No. Verified
+                  - generic [ref=e135]: ":"
+                  - generic [ref=e136]: "--"
+                - paragraph [ref=e137]:
+                  - generic [ref=e138]: D.O.C
+                  - generic [ref=e139]: ":"
+                  - generic [ref=e140]: 28-05-2023
+                - paragraph [ref=e141]:
+                  - generic [ref=e142]: F.U.P
+                  - generic [ref=e143]: ":"
+                  - generic [ref=e144]: 28-05-2026
+                - paragraph [ref=e145]:
+                  - generic [ref=e146]: Email ID
+                  - generic [ref=e147]: ":"
+                  - generic [ref=e148]: "-"
+                - paragraph [ref=e149]:
+                  - generic [ref=e150]: Sum Assured
+                  - generic [ref=e151]: ":"
+                  - generic [ref=e152]: "435000"
+                - paragraph [ref=e153]:
+                  - generic [ref=e154]: Policy Term
+                  - generic [ref=e155]: ":"
+                  - generic [ref=e156]: "15"
+                - paragraph [ref=e157]:
+                  - generic [ref=e158]: Email ID Verified
+                  - generic [ref=e159]: ":"
+                  - generic [ref=e160]: "-"
+                - paragraph [ref=e161]:
+                  - generic [ref=e162]: Premium / Payment Term
+                  - generic [ref=e163]: ":"
+                  - generic [ref=e164]: "15"
+                - paragraph [ref=e165]:
+                  - generic [ref=e166]: Premium Mode
+                  - generic [ref=e167]: ":"
+                  - generic [ref=e168]: Yearly
+                - paragraph [ref=e169]:
+                  - generic [ref=e170]: Installment Premium
+                  - generic [ref=e171]: ":"
+                  - generic [ref=e172]: "32124"
+                - paragraph [ref=e173]:
+                  - generic [ref=e174]: Basic Premium
+                  - generic [ref=e175]: ":"
+                  - generic [ref=e176]: "29000"
+                - paragraph [ref=e177]:
+                  - generic [ref=e178]: Annual Premium
+                  - generic [ref=e179]: ":"
+                  - generic [ref=e180]: "29000"
+                - paragraph [ref=e181]:
+                  - generic [ref=e182]: Rider Premium
+                  - generic [ref=e183]: ":"
+                  - generic [ref=e184]: "-"
+                - paragraph [ref=e185]:
+                  - generic [ref=e186]: Policy Status
+                  - generic [ref=e187]: ":"
+                  - generic [ref=e188]: InForce
+                - paragraph [ref=e189]:
+                  - generic [ref=e190]: Policy Sub Status
+                  - generic [ref=e191]: ":"
+                  - generic [ref=e192]: Inforce
+                - paragraph [ref=e193]:
+                  - generic [ref=e194]: Customer Nationality
+                  - generic [ref=e195]: ":"
+                  - generic [ref=e196]: Indian
+                - paragraph [ref=e197]:
+                  - generic [ref=e198]: Plan Option
+                  - generic [ref=e199]: ":"
+                  - generic [ref=e200]: Traditional
+                - paragraph [ref=e201]:
+                  - generic [ref=e202]: Risk Category
+                  - generic [ref=e203]: ":"
+                  - generic [ref=e204]: "-"
+                - paragraph [ref=e205]:
+                  - generic [ref=e206]: KYC Valid Till
+                  - generic [ref=e207]: ":"
+                  - generic [ref=e208]: "-"
+                - paragraph [ref=e209]:
+                  - generic [ref=e210]: Policy Classification
+                  - generic [ref=e211]: ":"
+                  - generic [ref=e212]: Individual
+            - generic [ref=e213]:
+              - generic [ref=e216]:
+                - button "up Request Details" [expanded] [ref=e217] [cursor=pointer]:
+                  - img "up" [ref=e219]:
+                    - img [ref=e220]
+                  - generic [ref=e222]: Request Details
+                - generic [ref=e226]:
+                  - generic [ref=e227]:
+                    - generic [ref=e230]:
+                      - generic [ref=e232] [cursor=pointer]:
+                        - generic [ref=e234]:
+                          - combobox [ref=e236]
+                          - generic "Policyholder" [ref=e237]
+                        - generic:
+                          - img:
+                            - img
+                      - generic: Request Received From
+                    - generic [ref=e240]:
+                      - generic [ref=e242] [cursor=pointer]:
+                        - generic [ref=e244]:
+                          - combobox [ref=e246]
+                          - generic "By Hand" [ref=e247]
+                        - generic:
+                          - img:
+                            - img
+                      - generic: Received Through
+                    - generic [ref=e251]:
+                      - textbox [ref=e253]: Prathap
+                      - generic: By Hand
+                    - generic [ref=e256]:
+                      - generic [ref=e259]:
+                        - textbox [ref=e260]: 21-07-2026 09:39 PM
+                        - generic:
+                          - img "calendar":
+                            - img
+                        - button "close-circle" [ref=e261] [cursor=pointer]:
+                          - img "close-circle" [ref=e262]:
+                            - img [ref=e263]
+                      - generic: Received Date and Time
+                  - generic [ref=e265]:
+                    - generic [ref=e267]:
+                      - generic [ref=e268]: Signature Matched
+                      - switch "Yes No" [checked] [ref=e270] [cursor=pointer]:
+                        - generic [ref=e272]:
+                          - generic: "Yes"
+                          - generic: "No"
+                    - generic [ref=e274]:
+                      - generic [ref=e275]: Policy Bond Available
+                      - switch "Yes No" [checked] [ref=e277] [cursor=pointer]:
+                        - generic [ref=e279]:
+                          - generic: "Yes"
+                          - generic: "No"
+                    - generic [ref=e281]:
+                      - generic [ref=e282]: Emergency Aversion
+                      - switch "Yes No" [checked] [ref=e284] [cursor=pointer]:
+                        - generic [ref=e286]:
+                          - generic: "Yes"
+                          - generic: "No"
+              - generic [ref=e289]:
+                - button "up Beneficiary Details" [expanded] [ref=e290] [cursor=pointer]:
+                  - img "up" [ref=e292]:
+                    - img [ref=e293]
+                  - generic [ref=e295]: Beneficiary Details
+                - generic [ref=e300]:
+                  - generic [ref=e303]:
+                    - generic [ref=e305] [cursor=pointer]:
+                      - generic [ref=e307]:
+                        - combobox [ref=e309]
+                        - generic "Life Assured" [ref=e310]
+                      - generic:
+                        - img:
+                          - img
+                    - generic: Beneficiary Type
+                  - generic [ref=e314]:
+                    - textbox [disabled] [ref=e316]: UTKARSH DIXIT
+                    - generic: Beneficiary Name
+                  - generic [ref=e319]:
+                    - generic [ref=e321] [cursor=pointer]:
+                      - generic [ref=e323]:
+                        - combobox [ref=e325]
+                        - generic "Indian" [ref=e326]
+                      - generic:
+                        - img:
+                          - img
+                    - generic: Residential Status
+                  - generic [ref=e329]:
+                    - generic [ref=e331] [cursor=pointer]:
+                      - generic [ref=e333]:
+                        - combobox [ref=e335]
+                        - generic "Cheque" [ref=e336]
+                      - generic:
+                        - img:
+                          - img
+                    - generic: Payment Mode
+                  - generic [ref=e339]:
+                    - textbox [ref=e341]: "9642914060"
+                    - generic: Confirmation Mobile No.
+                  - generic [ref=e343]:
+                    - generic [ref=e345] [cursor=pointer]:
+                      - generic [ref=e347]:
+                        - combobox [disabled] [ref=e349]
+                        - generic "No" [ref=e350]
+                      - generic:
+                        - img:
+                          - img
+                    - generic: 80C
+              - generic [ref=e353]:
+                - button "up Surrender Value" [expanded] [ref=e354] [cursor=pointer]:
+                  - img "up" [ref=e356]:
+                    - img [ref=e357]
+                  - generic [ref=e359]: Surrender Value
+                - generic [ref=e363]:
+                  - generic [ref=e364]:
+                    - table [ref=e374]:
+                      - rowgroup [ref=e376]:
+                        - row "more Benefit Name Benefit Type search Benefit Amount search" [ref=e377]:
+                          - columnheader "more Benefit Name" [ref=e378]:
+                            - generic [ref=e379]:
+                              - img "more" [ref=e380] [cursor=pointer]:
+                                - img [ref=e381]
+                              - text: Benefit Name
+                          - columnheader "Benefit Type search" [ref=e383]:
+                            - generic [ref=e384]:
+                              - generic [ref=e385]: Benefit Type
+                              - button "search" [ref=e386] [cursor=pointer]:
+                                - img "search" [ref=e387]:
+                                  - img [ref=e388]
+                          - columnheader "Benefit Amount search" [ref=e390]:
+                            - generic [ref=e391]:
+                              - generic [ref=e392]: Benefit Amount
+                              - button "search" [ref=e393] [cursor=pointer]:
+                                - img "search" [ref=e394]:
+                                  - img [ref=e395]
+                      - rowgroup [ref=e397]:
+                        - row "Eligible Surrender Value Basic Benefit 43499.42" [ref=e398]:
+                          - cell "Eligible Surrender Value" [ref=e399]
+                          - cell "Basic Benefit" [ref=e400]:
+                            - generic [ref=e401]: Basic Benefit
+                          - cell "43499.42" [ref=e402]:
+                            - generic [ref=e403]: "43499.42"
+                    - generic [ref=e404]:
+                      - generic [ref=e405]:
+                        - generic [ref=e406]: Bonus Matched Status
+                        - switch "Yes No" [disabled] [ref=e409]:
+                          - generic [ref=e411]:
+                            - generic: "Yes"
+                            - generic: "No"
+                      - table [ref=e421]:
+                        - rowgroup [ref=e423]:
+                          - row "more Description search System Bonus search Actuarial Bonus search" [ref=e424]:
+                            - columnheader "more Description search" [ref=e425]:
+                              - generic [ref=e426]:
+                                - generic [ref=e428]:
+                                  - img "more" [ref=e429] [cursor=pointer]:
+                                    - img [ref=e430]
+                                  - text: Description
+                                - button "search" [ref=e432] [cursor=pointer]:
+                                  - img "search" [ref=e433]:
+                                    - img [ref=e434]
+                            - columnheader "System Bonus search" [ref=e436]:
+                              - generic [ref=e437]:
+                                - generic [ref=e438]: System Bonus
+                                - button "search" [ref=e439] [cursor=pointer]:
+                                  - img "search" [ref=e440]:
+                                    - img [ref=e441]
+                            - columnheader "Actuarial Bonus search" [ref=e443]:
+                              - generic [ref=e444]:
+                                - generic [ref=e445]: Actuarial Bonus
+                                - button "search" [ref=e446] [cursor=pointer]:
+                                  - img "search" [ref=e447]:
+                                    - img [ref=e448]
+                        - rowgroup [ref=e450]:
+                          - row "No data No data" [ref=e451]:
+                            - cell "No data No data" [ref=e452]:
+                              - generic [ref=e453]:
+                                - img "No data" [ref=e455]
+                                - generic [ref=e461]: No data
+                  - generic [ref=e462]:
+                    - generic [ref=e463]:
+                      - text: "Gross Amount Payable :"
+                      - generic [ref=e464]: "43499.42"
+                    - generic [ref=e465]:
+                      - text: "Net Amount Payable :"
+                      - generic [ref=e466]: "43499.42"
+              - button "down Downloads" [ref=e470] [cursor=pointer]:
+                - img "down" [ref=e472]:
+                  - img [ref=e473]
+                - generic [ref=e475]: Downloads
+              - button "down Requirement" [ref=e479] [cursor=pointer]:
+                - img "down" [ref=e481]:
+                  - img [ref=e482]
+                - generic [ref=e484]: Requirement
+              - button "down Policy Remarks" [ref=e488] [cursor=pointer]:
+                - img "down" [ref=e490]:
+                  - img [ref=e491]
+                - generic [ref=e493]: Policy Remarks
+              - button "down DO Remarks" [ref=e497] [cursor=pointer]:
+                - img "down" [ref=e499]:
+                  - img [ref=e500]
+                - generic [ref=e502]: DO Remarks
+            - generic [ref=e503]:
+              - button "save Save" [ref=e506] [cursor=pointer]:
+                - img "save" [ref=e508]:
+                  - img [ref=e509]
+                - generic [ref=e511]: Save
+              - button "close-circle Close" [ref=e514] [cursor=pointer]:
+                - img "close-circle" [ref=e516]:
+                  - img [ref=e517]
+                - generic [ref=e519]: Close
+  - generic [ref=e520]:
+    - dialog "Eligible Surrender Value Calculation":
+      - generic [ref=e521]:
+        - generic [ref=e523]: Eligible Surrender Value Calculation
+        - generic [ref=e526]:
+          - generic [ref=e529]:
+            - generic [ref=e530]:
+              - generic [ref=e531]:
+                - paragraph [ref=e532]:
+                  - generic [ref=e533]: Customer Id
+                  - generic [ref=e534]: ":"
+                  - generic [ref=e535]: U001023575
+                - paragraph [ref=e536]:
+                  - generic [ref=e537]: Customer Name
+                  - generic [ref=e538]: ":"
+                  - generic [ref=e539]: UTKARSH DIXIT
+              - generic [ref=e540]:
+                - paragraph [ref=e541]:
+                  - generic [ref=e542]: Policy No
+                  - generic [ref=e543]: ":"
+                  - generic [ref=e544]: NN012305167536
+                - paragraph [ref=e545]:
+                  - generic [ref=e546]: Plan Name
+                  - generic [ref=e547]: ":"
+                  - generic [ref=e548]: SHRIRAM LIFE ASSURED INCOME PLAN V04
+            - generic [ref=e549]:
+              - paragraph [ref=e550]:
+                - generic [ref=e551]: Proposer Name
+                - generic [ref=e552]: ":"
+                - generic [ref=e553]: "-"
+              - paragraph [ref=e554]:
+                - generic [ref=e555]: Assignee Name
+                - generic [ref=e556]: ":"
+                - generic [ref=e557]: "-"
+              - paragraph [ref=e558]:
+                - generic [ref=e559]: Mobile No.
+                - generic [ref=e560]: ":"
+                - generic [ref=e561]: +91 1111111111
+              - paragraph [ref=e562]:
+                - generic [ref=e563]: Life Type
+                - generic [ref=e564]: ":"
+                - generic [ref=e565]: Own Life
+              - paragraph [ref=e566]:
+                - generic [ref=e567]: Divisional Office
+                - generic [ref=e568]: ":"
+                - generic [ref=e569]: SECUNDERABAD DO
+              - paragraph [ref=e570]:
+                - generic [ref=e571]: Mobile No. Verified
+                - generic [ref=e572]: ":"
+                - generic [ref=e573]: "--"
+              - paragraph [ref=e574]:
+                - generic [ref=e575]: D.O.C
+                - generic [ref=e576]: ":"
+                - generic [ref=e577]: 28-05-2023
+              - paragraph [ref=e578]:
+                - generic [ref=e579]: F.U.P
+                - generic [ref=e580]: ":"
+                - generic [ref=e581]: 28-05-2026
+              - paragraph [ref=e582]:
+                - generic [ref=e583]: Email ID
+                - generic [ref=e584]: ":"
+                - generic [ref=e585]: "-"
+              - paragraph [ref=e586]:
+                - generic [ref=e587]: Sum Assured
+                - generic [ref=e588]: ":"
+                - generic [ref=e589]: "435000"
+              - paragraph [ref=e590]:
+                - generic [ref=e591]: Policy Term
+                - generic [ref=e592]: ":"
+                - generic [ref=e593]: "15"
+              - paragraph [ref=e594]:
+                - generic [ref=e595]: Email ID Verified
+                - generic [ref=e596]: ":"
+                - generic [ref=e597]: "-"
+              - paragraph [ref=e598]:
+                - generic [ref=e599]: Premium / Payment Term
+                - generic [ref=e600]: ":"
+                - generic [ref=e601]: "15"
+              - paragraph [ref=e602]:
+                - generic [ref=e603]: Premium Mode
+                - generic [ref=e604]: ":"
+                - generic [ref=e605]: Yearly
+              - paragraph [ref=e606]:
+                - generic [ref=e607]: Installment Premium
+                - generic [ref=e608]: ":"
+                - generic [ref=e609]: "32124"
+              - paragraph [ref=e610]:
+                - generic [ref=e611]: Basic Premium
+                - generic [ref=e612]: ":"
+                - generic [ref=e613]: "29000"
+              - paragraph [ref=e614]:
+                - generic [ref=e615]: Annual Premium
+                - generic [ref=e616]: ":"
+                - generic [ref=e617]: "29000"
+              - paragraph [ref=e618]:
+                - generic [ref=e619]: Rider Premium
+                - generic [ref=e620]: ":"
+                - generic [ref=e621]: "-"
+              - paragraph [ref=e622]:
+                - generic [ref=e623]: Policy Status
+                - generic [ref=e624]: ":"
+                - generic [ref=e625]: InForce
+              - paragraph [ref=e626]:
+                - generic [ref=e627]: Policy Sub Status
+                - generic [ref=e628]: ":"
+                - generic [ref=e629]: Inforce
+              - paragraph [ref=e630]:
+                - generic [ref=e631]: Customer Nationality
+                - generic [ref=e632]: ":"
+                - generic [ref=e633]: Indian
+              - paragraph [ref=e634]:
+                - generic [ref=e635]: Plan Option
+                - generic [ref=e636]: ":"
+                - generic [ref=e637]: Traditional
+              - paragraph [ref=e638]:
+                - generic [ref=e639]: Risk Category
+                - generic [ref=e640]: ":"
+                - generic [ref=e641]: "-"
+              - paragraph [ref=e642]:
+                - generic [ref=e643]: KYC Valid Till
+                - generic [ref=e644]: ":"
+                - generic [ref=e645]: "-"
+              - paragraph [ref=e646]:
+                - generic [ref=e647]: Policy Classification
+                - generic [ref=e648]: ":"
+                - generic [ref=e649]: Individual
+          - generic [ref=e651]:
+            - generic [ref=e652]: "Date of Commencement: 28-05-2023"
+            - generic [ref=e653]: "Date of Request: 21-07-2026"
+            - generic [ref=e654]: "Difference Days: 3 years, 1 months, 23 days"
+          - generic [ref=e655]:
+            - generic [ref=e657]:
+              - table [ref=e670]:
+                - rowgroup [ref=e672]:
+                  - row "more Description search Value search" [ref=e673]:
+                    - columnheader "more Description search" [ref=e674]:
+                      - generic [ref=e675]:
+                        - generic [ref=e677]:
+                          - img "more" [ref=e678] [cursor=pointer]:
+                            - img [ref=e679]
+                          - text: Description
+                        - button "search" [ref=e681] [cursor=pointer]:
+                          - img "search" [ref=e682]:
+                            - img [ref=e683]
+                    - columnheader "Value search" [ref=e685]:
+                      - generic [ref=e686]:
+                        - generic [ref=e687]: Value
+                        - button "search" [ref=e688] [cursor=pointer]:
+                          - img "search" [ref=e689]:
+                            - img [ref=e690]
+                - rowgroup [ref=e692]:
+                  - row "Total Premium Paid 86998.83" [ref=e693]:
+                    - cell "Total Premium Paid" [ref=e694]:
+                      - generic [ref=e695]: Total Premium Paid
+                    - cell "86998.83" [ref=e696]:
+                      - generic [ref=e697]: "86998.83"
+                  - row "Total Bonus 0" [ref=e698]:
+                    - cell "Total Bonus" [ref=e699]:
+                      - generic [ref=e700]: Total Bonus
+                    - cell "0" [ref=e701]:
+                      - generic [ref=e702]: "0"
+                  - row "GSV Factor 50" [ref=e703]:
+                    - cell "GSV Factor" [ref=e704]:
+                      - generic [ref=e705]: GSV Factor
+                    - cell "50" [ref=e706]:
+                      - generic [ref=e707]: "50"
+                  - row "Guaranteed Surrender Value 43499.42" [ref=e708]:
+                    - cell "Guaranteed Surrender Value" [ref=e709]:
+                      - generic [ref=e710]: Guaranteed Surrender Value
+                    - cell "43499.42" [ref=e711]:
+                      - generic [ref=e712]: "43499.42"
+                  - row "CVB Factor 0" [ref=e713]:
+                    - cell "CVB Factor" [ref=e714]:
+                      - generic [ref=e715]: CVB Factor
+                    - cell "0" [ref=e716]:
+                      - generic [ref=e717]: "0"
+                  - row "Cash Value Bonus 0" [ref=e718]:
+                    - cell "Cash Value Bonus" [ref=e719]:
+                      - generic [ref=e720]: Cash Value Bonus
+                    - cell "0" [ref=e721]:
+                      - generic [ref=e722]: "0"
+              - generic [ref=e723]: GSV
+            - generic [ref=e726]:
+              - table [ref=e739]:
+                - rowgroup [ref=e741]:
+                  - row "more Description search Value search" [ref=e742]:
+                    - columnheader "more Description search" [ref=e743]:
+                      - generic [ref=e744]:
+                        - generic [ref=e746]:
+                          - img "more" [ref=e747] [cursor=pointer]:
+                            - img [ref=e748]
+                          - text: Description
+                        - button "search" [ref=e750] [cursor=pointer]:
+                          - img "search" [ref=e751]:
+                            - img [ref=e752]
+                    - columnheader "Value search" [ref=e754]:
+                      - generic [ref=e755]:
+                        - generic [ref=e756]: Value
+                        - button "search" [ref=e757] [cursor=pointer]:
+                          - img "search" [ref=e758]:
+                            - img [ref=e759]
+                - rowgroup [ref=e761]:
+                  - row "PaidUp Sum Assured 118320" [ref=e762]:
+                    - cell "PaidUp Sum Assured" [ref=e763]:
+                      - generic [ref=e764]: PaidUp Sum Assured
+                    - cell "118320" [ref=e765]:
+                      - generic [ref=e766]: "118320"
+                  - row "Total Bonus 0" [ref=e767]:
+                    - cell "Total Bonus" [ref=e768]:
+                      - generic [ref=e769]: Total Bonus
+                    - cell "0" [ref=e770]:
+                      - generic [ref=e771]: "0"
+                  - row "SSV Factor 0.23" [ref=e772]:
+                    - cell "SSV Factor" [ref=e773]:
+                      - generic [ref=e774]: SSV Factor
+                    - cell "0.23" [ref=e775]:
+                      - generic [ref=e776]: "0.23"
+                  - row "SSV Value 27213.6" [ref=e777]:
+                    - cell "SSV Value" [ref=e778]:
+                      - generic [ref=e779]: SSV Value
+                    - cell "27213.6" [ref=e780]:
+                      - generic [ref=e781]: "27213.6"
+              - generic [ref=e782]: SSV
+        - button "close-circle Close" [ref=e788] [cursor=pointer]:
+          - img "close-circle" [ref=e790]:
+            - img [ref=e791]
+          - generic [ref=e793]: Close
+```

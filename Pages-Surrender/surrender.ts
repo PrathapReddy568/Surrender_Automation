@@ -34,13 +34,13 @@ export class Surrender{
         this.Pword = page.locator('#customInputPassword')
         this.Login = page.locator('#login')
 //Surrender Process
-        this.menu = page.locator("//button[@class='ant-btn css-1m63z2v ant-btn-text ant-btn-color-default ant-btn-variant-text ant-btn-icon-only']")
+        this.menu = page.locator("button:has(.anticon-menu)").first();
         this.Transactions = page.getByRole('link',{name:'TRANSACTIONS'})
         this.PolicyServices = page.getByRole('link',{name:'POLICY SERVICES'})
         this.Payouts = page.getByRole('link',{name:'PAYOUTS'}).nth(0)
         this.SurrenderProcess = page.getByRole('link',{name:'SURRENDER DISCONTINUANCE REQUEST'})
         this.NewRequest = page.getByText('Create New Request',{exact:true})
-        this.enterPolicyNo = page.locator("//input[@class='ant-input css-1m63z2v ant-input-outlined searchby']")
+        this.enterPolicyNo = page.locator('div.float-label').filter({ hasText: 'Search By' }).locator('input');
         this.search = page.locator("//button[@id='undefinedsearchButton']")
         this.alert =page.locator("//div[@role='alert']")
         this.alertmsg = page.locator("//div[@class='Toastify__toast-body']");
@@ -66,19 +66,19 @@ async SurrnederProcess(PolicyNo:string){
     await this.search.click();
     await this.page.waitForLoadState('networkidle');
     const surrendernoteligible =  await this.alert.isVisible();
-    console.log(surrendernoteligible);
+
 // If statement to handle the cases which is not eligible for surrender / already surrender request saved/submited  
-    if(surrendernoteligible){ // NN011809118349
+    if(surrendernoteligible){ 
         const alertmsg = await this.alertmsg.innerText();
-        console.log(`${alertmsg}-${PolicyNo}`);
-        await this.page.screenshot({path: `Screenshots/SurrenderTracker/${alertmsg}_${PolicyNo}.png`});
-       
-        const excelPath = path.join(__dirname,'..','TestData','SurrenderProcessed.xlsx');
-                    ExcelWriter.SurrnederWrite(excelPath,'Eligible',PolicyNo,alertmsg);
-            await this.page.waitForTimeout(3000);   
+        await this.page.screenshot({path: path.join(Config.Surrender_SCREENSHOT_PATH, `${alertmsg}_${PolicyNo}.png`)});      
+        console.log("Screenshot saved to:",Config.Surrender_SCREENSHOT_PATH );
+        ExcelWriter.SurrnederWrite(Config.PROCESSED_EXCEL_PATH,'Eligible',PolicyNo,alertmsg,alertmsg);
+        console.log(`Policy No ${PolicyNo} is not eligible for surrender & Data saved to Excel file - ${Config.PROCESSED_EXCEL_PATH}`);
+        await this.page.waitForTimeout(3000);   
         await this.dismissAlert.click();
       return true;
     } return false;
+        
 }
 
 }

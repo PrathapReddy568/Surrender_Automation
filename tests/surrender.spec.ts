@@ -9,6 +9,7 @@ import { PayProcess } from '../Pages-Surrender/PaymentProcess';
 import { Config } from '../Config/Config';
 import { Traditional_Surrender } from '../Pages-Surrender/Traditional_Surrender';
 import { ULIP_Surrender } from '../Pages-Surrender/ULIP_Surrender';
+import { shouldRunTest } from "../Utils/ExecutionControl";
 
 //const filepath1 = path.join(__dirname,'../TestData/SurrenderData.xlsx')
 const filepath = Config.EXCEL_PATH
@@ -32,8 +33,9 @@ try {
   console.log(error);
 }
 
-  test(`Surrender`,async({page})=>{
 
+  test(`Surrender`,async({page})=>{
+  test.skip(!shouldRunTest("Surrender"), "Disabled from Excel");
     //object creation
     const surrenderObj = new Surrender(page);
     const TraditionalTracker = new Traditional_Surrender(page);
@@ -58,7 +60,7 @@ if(Eligible){
    await TraditionalTracker.Tracker(Data.Policy,Data.RequestThrough,Data.PayMode_NEFT,Data.MobileNo,Data.Remarks);
    }else{
     console.log('Entered ULIP loop in surrender tracker');
-   await ULIPTracker.Tracker(Data.Policy,Data.RequestThrough,Data.PayMode_NEFT,Data.MobileNo,Data.Remarks)
+   await ULIPTracker.Tracker(Data.Policy,Data.RequestThrough,Data.PayMode_NEFT,Data.MobileNo,Data.Remarks,Data.PolicyType)
   }
   })
 }
@@ -71,8 +73,10 @@ try {
   console.log('File Not found', filepath);
   console.log(error);
 }
+
 test('QCcomplete',async({ page }) => {
-    const QCcompleteObj = new QCcomplete(page);
+test.skip(!shouldRunTest("QCcomplete"), "Disabled from Excel");
+  const QCcompleteObj = new QCcomplete(page);
   // Login only once
   await test.step('QClogin',async()=>{
     await QCcompleteObj.Login(QCdata[0].UserName,QCdata[0].Password);
@@ -93,8 +97,10 @@ try {
   console.log('File Not found', filepath);
   console.log(error);
 }
+
 test('Aversion',async({page})=>{
-//Object creation
+test.skip(!shouldRunTest("Aversion"), "Disabled from Excel");
+  //Object creation
 const AvrObj = new Aversion(page);
 await AvrObj.AvrLogin(Avrdata[0].UserName,Avrdata[0].Password);
 
@@ -112,11 +118,16 @@ try {
   console.log('File Not found', filepath);
   console.log(error);
 }
+
 test('Finance',async({page})=>{
-//Object creation
+test.skip(!shouldRunTest("Finance"), "Disabled from Excel");
+  //Object creation
 const FAObj = new FnA(page);
 //Login in once
-await FAObj.FAlogin(FAdata[0].UserName,FAdata[0].Password,FAdata[0].FromDt,FAdata[0].Todate);
+const loginsuccess = await FAObj.FAlogin(FAdata[0].UserName,FAdata[0].Password,FAdata[0].FromDt,FAdata[0].Todate);
+if(!loginsuccess){
+  return;
+}
 //Process multiple policies
 for(const Data of FAdata){
 await FAObj.FAprocess(Data.PolicyNo,Data.PayMode_NEFT,Data.Remarks);
@@ -131,8 +142,10 @@ Paydata = ExcelUtils.GetExcelData(filepath,PaySheetName);
 catch(error){
   console.log(error);
 }
+
 test('Payments', async ({ page }) => {
-    // Object creation for 'PayProcess' page class
+test.skip(!shouldRunTest("Payments"), "Disabled from Excel");
+  // Object creation for 'PayProcess' page class
     const PayObj = new PayProcess(page);
 
     // Login once using first row

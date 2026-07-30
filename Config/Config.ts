@@ -21,8 +21,20 @@ export const Config = {
     DEPLOY_URL: process.env.DEPLOY_URL!,
     
     EXCEL_PATH: process.env.EXCEL_PATH!,
+    
+    ULIP_EXCEL_PATH : process.env.ULIP_EXCEL_PATH!,
+    
+    TRADITIONAL_EXCEL_PATH : process.env.TRADITIONAL_EXCEL_PATH!,
 
-    SCREENSHOT_PATH: process.env.SCREENSHOT_PATH!,
+    PROCESSED_EXCEL_PATH : process.env.PROCESSED_EXCEL_PATH!,
+
+    Surrender_SCREENSHOT_PATH: process.env.Surrender_SCREENSHOT_PATH!,
+
+    QC_SCREENSHOT_PATH: process.env.QC_SCREENSHOT_PATH!,
+
+    Aversion_SCREENSHOT_PATH: process.env.Aversion_SCREENSHOT_PATH!,
+
+    Finance_SCREENSHOT_PATH:process.env.Finance_SCREENSHOT_PATH!,
 
     DOWNLOAD_PATH: process.env.DOWNLOAD_PATH!,
 

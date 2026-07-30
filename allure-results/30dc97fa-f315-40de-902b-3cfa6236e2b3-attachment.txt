@@ -1,0 +1,5 @@
+Searching: Surrender
+Matched Row: { TestName: 'Surrender', Execute: 'Yes' }
+Result = true
+Logged in to DO user
+Entered Traditional loop in surrender tracker

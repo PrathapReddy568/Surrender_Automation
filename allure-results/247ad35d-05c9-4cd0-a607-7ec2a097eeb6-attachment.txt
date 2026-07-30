@@ -1,0 +1,6 @@
+Searching: Aversion
+Matched Row: { TestName: 'Aversion', Execute: 'Yes' }
+Result = true
+Aversion User logged in
+UnableToDownload_Surrender Quotation_NN012601004458_Problem Occured while Processing
+Aversion Completed for NN012601004458 & Data Saved to : ./Reports/SurrenderProcessed.xlsx

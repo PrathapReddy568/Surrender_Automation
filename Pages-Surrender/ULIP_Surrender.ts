@@ -2,6 +2,7 @@ import { expect, Page } from "@playwright/test";
 import path from "node:path";
 import { ExcelWriter } from "../Utils/ExcelWriteProposal";
 import { log } from "node:console";
+import { Config } from "../Config/Config";
 
 export class ULIP_Surrender{
     page: Page;
@@ -44,37 +45,37 @@ export class ULIP_Surrender{
     constructor(page:Page){
         this.page = page;
         this.ReqDetails = page.getByText('Request Details',{exact:true});
-        this.ReqReceivedFrom = page.locator("//span[@class='ant-select-selection-item']").nth(0);
+         this.ReqReceivedFrom = page.locator('div.float-label').filter({ hasText: 'Request Received From' }).locator('.ant-select-content');
         this.PolicyHolder = page.getByText('Policyholder',{exact:true})
-        this.ReqRecThrought = page.locator("//span[@class='ant-select-selection-item']").nth(1);
+        this.ReqRecThrought = page.locator('div.float-label').filter({ hasText: 'Received Through' }).locator('.ant-select-content');
         this.ByHand = page.getByText('By Hand',{exact:true});
-        this.ByHandName = page.locator("//input[@class='ant-input css-1m63z2v ant-input-outlined']");
+        this.ByHandName = page.locator('div.float-label').filter({ hasText: 'By Hand'}).locator('.ant-input');
         this.DateTime = page.locator("//div[@class='ant-picker-input']");
         this.DateNow = page.getByText('Now',{exact:true});
-        this.signYes = page.locator("//button[@class='ant-switch css-1m63z2v']").nth(0);
-        this.BondYes = page.locator("//button[@class='ant-switch css-1m63z2v']").nth(1);
-        this.aversionYes = page.locator("//button[@class='ant-switch css-1m63z2v']").nth(0);
+        this.signYes = page.locator("//span[normalize-space()='Signature Matched']/following-sibling::div//button[@role='switch']");
+        this.BondYes = page.locator("//span[normalize-space()='Policy Bond Available']/following-sibling::div//button[@role='switch']");
+        this.aversionYes = page.locator("//span[normalize-space()='Emergency Aversion']/following-sibling::div//button[@role='switch']");
 
         this.BenDetails = page.getByText('Beneficiary Details',{exact:true});
-        this.nationality = page.locator("//span[@class='ant-select-selection-item']").nth(3);
+        this.nationality = page.locator('div.float-label').filter({ hasText: 'Residential Status' }).locator('.ant-select-content');
         this.indian = page.locator("//div[@title='Indian']");
-        this.payMode = page.locator("//span[@class='ant-select-selection-item']").nth(4);
-        this.mobileNo = page.locator("//input[@class='ant-input css-1m63z2v ant-input-outlined']").nth(1);
+        this.payMode = page.locator('div.float-label').filter({ hasText: 'Payment Mode' }).locator('.ant-select-content');
+        this.mobileNo = page.locator('div.float-label').filter({ hasText: 'Confirmation Mobile No.'}).locator('input[type="text"]');
         this.cheque = page.getByText('Cheque',{exact:true});
         this.NEFT = page.getByText('EFT',{exact:true});
         this.NoDataFound = page.locator("//div[@class='ant-empty-description']");
         this.SurrenderValue = page.getByText('Surrender Value',{exact:true});
         this.EligibleSV = page.getByText('Eligible Surrender Value',{exact:true});
-        this.PopCls = page.locator("//span[@class='anticon anticon-close-circle']").nth(2);
+        this.PopCls = page.locator('button:has-text("Close")').nth(0);
 
         this.docs = page.getByText('Requirement',{exact:true});
-        this.DocStatus = page.locator("//span[@class='ant-select-selection-item']").nth(6);
+        this.DocStatus = page.locator('div.float-label').filter({ hasText: 'Status'}).locator('.ant-select-content').nth(1);
         this.DocReceived = page.getByText('Received',{exact:true});
-        this.ReceiveDate = page.locator("//div[@class='ant-picker ant-picker-outlined css-1m63z2v']").nth(1);
+        this.ReceiveDate = page.locator('div.float-label').filter({ hasText: 'Received Date and Time'}).locator('.custom-datepicker').nth(1);
         this.ReceiveDate1 = page.getByText('Now',{exact:true}).last();
         this.remark = page.locator("#surrender-entry-column-remarks-0");
         this.Upload = page.locator("//input[@type='file']")
-        this.Save = page.locator("//button[@class='ant-btn css-1m63z2v ant-btn-round ant-btn-default ant-btn-color-default ant-btn-variant-outlined custom-antd-button undefined']").nth(0)
+        this.Save = page.locator('button:has-text("Save")');
         this.alert =page.locator("//div[@role='alert']")
         this.alertmsg = page.locator("//div[@class='Toastify__toast-body']");
         this.dismissAlert = page.locator("//button[@class='Toastify__close-button Toastify__close-button--light']")
@@ -82,7 +83,7 @@ export class ULIP_Surrender{
 
     }
 
-async Tracker(Policy:any,RequestThrough:string,PayMode_NEFT:any,MobileNo:any,Remarks:string){
+async Tracker(Policy:any,RequestThrough:string,PayMode_NEFT:any,MobileNo:any,Remarks:string,PolicyType:string){
 // //Request Details
 //     await this.ReqDetails.click();
 //     await this.ReqReceivedFrom.click();
@@ -144,12 +145,12 @@ await this.SurrenderValue.click();
      const NetAmt = await this.page.locator('span').filter({hasText:'Net Amount Payable :'}).locator('span.readonly-values').textContent();
 
 console.log("Surrender policy data captured")
-    
-const rows = this.page.locator("table").first().locator("tbody.ant-table-tbody tr");
+// Capturing the Surrende Benefit details  
+const BenefitRows = this.page.locator("table").first().locator("tbody.ant-table-tbody tr");
 const DynamicTable: Record<string, any> = {};
 
-for (let i = 0; i < await rows.count(); i++) {
-    const cols = rows.nth(i).locator("td");
+for (let i = 0; i < await BenefitRows.count(); i++) {
+    const cols = BenefitRows.nth(i).locator("td");
     const key = (await cols.nth(0).textContent())?.trim() ?? "";
     const value = (await cols.nth(2).textContent())?.trim() ?? "";
     DynamicTable[key] = value;
@@ -157,37 +158,41 @@ for (let i = 0; i < await rows.count(); i++) {
 console.log("Surrender Benefit details captured")
 
  //Clicking on Hyperlink
- await this.page.pause();
 await this.EligibleSV.click();
-//await this.page.mouse.wheel(0,300);
-//Capture the Fund Info
-const rows1 = this.page.locator("table").nth(2).locator("tbody.ant-table-tbody tr");
-const DynamicTable1: Record<string, any> = {};
 
-for (let i = 0; i < await rows1.count(); i++) {
-    const cols = rows1.nth(i).locator("td");
-    const key = (await cols.nth(0).textContent())?.trim() ?? "";
-    const values : string[] = [];
-    for(let j=1;j < await cols.count(); j++){
-        values.push((await cols.nth(j).textContent())?.trim() ?? "")
-        console.log(values);
+
+//Fund Details capture
+
+const table = this.page.locator("table").nth(2);
+const headers = await table.locator("thead th").allTextContents();
+console.log(headers);
+
+const FundRows = table.locator("tbody tr");
+const FundTable: Record<string, any>[] = [];
+
+for (let i = 0; i < await FundRows.count(); i++) {
+    const cols = FundRows.nth(i).locator("td");
+    const rowData: Record<string, any> = {};
+    for (let j = 0; j < await cols.count(); j++) {
+        const header = headers[j];
+        const value =(await cols.nth(j).textContent())?.trim() ?? "";
+        rowData[header] = value;
     }
-    DynamicTable1[key] = values;
+    FundTable.push(rowData);
 }
 
-console.log(DynamicTable1);
 console.log("Policy Fund details captured")
-
 
     
 //Excel writing the values    
-    const excelPath = path.join(__dirname,'..','TestData','ULIP','SurrenderProcessed.xlsx');
-            ExcelWriter.SurrnederWrite(excelPath,'ULIP',PolicyNo,PlanName,Status,DOC,
+    //const excelPath = path.join(__dirname,'..','TestData','ULIP','SurrenderProcessed.xlsx');
+            ExcelWriter.SurrnederWrite(Config.ULIP_EXCEL_PATH,'ULIP',PolicyType,PolicyNo,PlanName,Status,DOC,
                 FUP,SA,PT,PPT,Frequency,Installment,BasicPrem,AnnualPrem,RiderPrem,DO,GrossAmt,NetAmt,
-                DynamicTable,DynamicTable1);
+                DynamicTable,FundTable);
     await this.page.waitForTimeout(3000);            
     await this.PopCls.click();
-console.log("all the values captured to //SurrenderEnd2End1/TestData/SurrenderProcessed.xlsx")
+console.log(`All the details captured to ${Config.ULIP_EXCEL_PATH}`);
+
 //Document Details
     await this.docs.click();
     await this.DocStatus.click();

@@ -1,0 +1,8 @@
+Searching: Finance
+Matched Row: { TestName: 'Finance', Execute: 'Yes' }
+Result = true
+No Data Found
+Srennshot saved to: ./Screenshots/Finance
+true
+Srennshot saved to: ./Screenshots/Finance
+Aversion data not available & Data Saved to: ./Reports/SurrenderProcessed.xlsx

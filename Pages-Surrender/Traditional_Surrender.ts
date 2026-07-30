@@ -1,7 +1,9 @@
 import { expect, Page } from "@playwright/test";
 import path from "node:path";
-import { ExcelWriter } from "../Utils/ExcelWriteProposal";
+import { ExcelWriter } from "../Utils/ExcelWriteProposal-Traditional";
 import { log } from "node:console";
+import { Config } from '../Config/Config';
+import { config } from "dotenv";
 
 export class Traditional_Surrender{
     page: Page;
@@ -44,37 +46,38 @@ export class Traditional_Surrender{
     constructor(page:Page){
         this.page = page;
         this.ReqDetails = page.getByText('Request Details',{exact:true});
-        this.ReqReceivedFrom = page.locator("//span[@class='ant-select-selection-item']").nth(0);
+        this.ReqReceivedFrom = page.locator('div.float-label').filter({ hasText: 'Request Received From' }).locator('.ant-select-content');
         this.PolicyHolder = page.getByText('Policyholder',{exact:true})
-        this.ReqRecThrought = page.locator("//span[@class='ant-select-selection-item']").nth(1);
+        this.ReqRecThrought = page.locator('div.float-label').filter({ hasText: 'Received Through' }).locator('.ant-select-content');
         this.ByHand = page.getByText('By Hand',{exact:true});
-        this.ByHandName = page.locator("//input[@class='ant-input css-1m63z2v ant-input-outlined']");
+        this.ByHandName = page.locator('div.float-label').filter({ hasText: 'By Hand'}).locator('.ant-input');
         this.DateTime = page.locator("//div[@class='ant-picker-input']");
         this.DateNow = page.getByText('Now',{exact:true});
-        this.signYes = page.locator("//button[@class='ant-switch css-1m63z2v']").nth(0);
-        this.BondYes = page.locator("//button[@class='ant-switch css-1m63z2v']").nth(1);
-        this.aversionYes = page.locator("//button[@class='ant-switch css-1m63z2v']").nth(0);
+        this.signYes = page.locator("//span[normalize-space()='Signature Matched']/following-sibling::div//button[@role='switch']");
+        this.BondYes = page.locator("//span[normalize-space()='Policy Bond Available']/following-sibling::div//button[@role='switch']");
+        this.aversionYes = page.locator("//span[normalize-space()='Emergency Aversion']/following-sibling::div//button[@role='switch']");
 
         this.BenDetails = page.getByText('Beneficiary Details',{exact:true});
-        this.nationality = page.locator("//span[@class='ant-select-selection-item']").nth(3);
+        this.nationality = page.locator('div.float-label').filter({ hasText: 'Residential Status' }).locator('.ant-select-content');
         this.indian = page.locator("//div[@title='Indian']");
-        this.payMode = page.locator("//span[@class='ant-select-selection-item']").nth(4);
-        this.mobileNo = page.locator("//input[@class='ant-input css-1m63z2v ant-input-outlined']").nth(1);
+        this.payMode = page.locator('div.float-label').filter({ hasText: 'Payment Mode' }).locator('.ant-select-content');
+        this.mobileNo = page.locator('div.float-label').filter({ hasText: 'Confirmation Mobile No.'}).locator('input[type="text"]');
         this.cheque = page.getByText('Cheque',{exact:true});
         this.NEFT = page.getByText('EFT',{exact:true});
+        
         this.NoDataFound = page.locator("//div[@class='ant-empty-description']");
         this.SurrenderValue = page.getByText('Surrender Value',{exact:true});
         this.EligibleSV = page.getByText('Eligible Surrender Value',{exact:true});
-        this.PopCls = page.locator("//span[@class='anticon anticon-close-circle']").nth(2);
+        this.PopCls = page.locator('button:has-text("Close")').nth(1); 
 
         this.docs = page.getByText('Requirement',{exact:true});
-        this.DocStatus = page.locator("//span[@class='ant-select-selection-item']").nth(6);
+        this.DocStatus = page.locator('div.float-label').filter({ hasText: 'Status'}).locator('.ant-select-content').nth(1);
         this.DocReceived = page.getByText('Received',{exact:true});
-        this.ReceiveDate = page.locator("//div[@class='ant-picker ant-picker-outlined css-1m63z2v']").nth(1);
+        this.ReceiveDate = page.locator('div.float-label').filter({ hasText: 'Received Date and Time'}).locator('.custom-datepicker').nth(1);
         this.ReceiveDate1 = page.getByText('Now',{exact:true}).last();
         this.remark = page.locator("#surrender-entry-column-remarks-0");
         this.Upload = page.locator("//input[@type='file']")
-        this.Save = page.locator("//button[@class='ant-btn css-1m63z2v ant-btn-round ant-btn-default ant-btn-color-default ant-btn-variant-outlined custom-antd-button undefined']").nth(0)
+        this.Save = page.locator('button:has-text("Save")');     
         this.alert =page.locator("//div[@role='alert']")
         this.alertmsg = page.locator("//div[@class='Toastify__toast-body']");
         this.dismissAlert = page.locator("//button[@class='Toastify__close-button Toastify__close-button--light']")
@@ -175,13 +178,14 @@ async Tracker(Policy:any,RequestThrough:string,PayMode_NEFT:any,MobileNo:any,Rem
     const SSVvalue1 = await SSVvalue.locator('td').nth(1).innerText();
     console.log("SSV values captured to excel file")
 //Excel writing the values    
-    const excelPath = path.join(__dirname,'..','TestData','SurrenderProcessed.xlsx');
-            ExcelWriter.SurrnederWrite(excelPath,'SurrenderData',PolicyNo,DO,PlanName,Status,DOC,SurrenderDate,DifferenceDays,
+   // const excelPath = path.join(__dirname,'..','TestData','Traditional','SurrenderProcessed.xlsx');
+            ExcelWriter.SurrnederWrite(Config.TRADITIONAL_EXCEL_PATH,'SurrenderData',PolicyNo,DO,PlanName,Status,DOC,SurrenderDate,DifferenceDays,
                 FUP,SA,PT,PPT,Frequency,Installment,BasicPrem,AnnualPrem,RiderPrem,TolPremPaidValue,GSVtolBonusValue,
             GSVfactorValue,GSVvalue,CVBfactor,CVBvalue,PaidUpSAValue,SSVBonus,SSVfactorValue,SSVvalue1,GrossAmt,NetAmt);
     await this.page.waitForTimeout(3000);            
     await this.PopCls.click();
-console.log("all the values captured to //SurrenderEnd2End1/TestData/SurrenderProcessed.xlsx")
+    await this.page.pause();
+console.log(`all the values captured to ${Config.TRADITIONAL_EXCEL_PATH}`);
 //Document Details
     await this.docs.click();
     await this.DocStatus.click();

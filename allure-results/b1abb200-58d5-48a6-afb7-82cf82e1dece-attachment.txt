@@ -1,0 +1,6 @@
+Searching: Finance
+Matched Row: { TestName: 'Finance', Execute: 'Yes' }
+Result = true
+No Data Found
+Srennshot saved to: ./Screenshots/Finance
+No Data available in selected date Range: 28-07-2026 && 28-07-2026 data saved to : ./Reports/SurrenderProcessed.xlsx
