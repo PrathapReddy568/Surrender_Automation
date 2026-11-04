@@ -1,0 +1,11 @@
+Searching: Surrender
+Matched Row: { TestName: 'Surrender', Execute: 'Yes' }
+Result = true
+Logged in to DO user
+Entered Traditional loop in surrender tracker
+Captured the Request Details card
+Captured the Beneficiary Details card
+Cheque Payment mode selected
+Surrender policy data captured
+Surrender Benefit details captured
+GSV values captured to excel file

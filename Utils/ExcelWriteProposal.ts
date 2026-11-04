@@ -1,14 +1,10 @@
 import * as XLSX from 'xlsx';
 import fs from 'fs';
-import { Config } from '../Config/Config';
-import { ExcelUtils } from './ExcelUtils';
-
 
 export class ExcelWriter {
 
   
-
-  static SurrnederWrite(filePath: string,sheetName: string,PolicyNo:any,PolicyType:string,Comments?:any,PlanName?: any,
+  static SurrnederWrite(filePath: string,sheetName: string,PolicyNo:string,Comments?:any,PlanName?: any,
     Status?:any,DOC?:any,FUP?:any,SA?:any,PT?:any,PPT?:any,
     Frequency?:any,Installment?:any,BasicPremium?:any,AnnualPremium?:any,RiderPremium?:any,
     DO?:any,GrossAmt?:any,NetAmt?:any,DynamicTable?:Record<string, any>,FundTable?: Record<string, any>[],)
@@ -36,7 +32,8 @@ export class ExcelWriter {
   CapturedOn: new Date().toLocaleString()
 };
     if(PolicyNo!==undefined) row.PolicyNo=PolicyNo;
-    if(Comments!==undefined) row.Comments=Comments;
+    //if(Comments!==undefined) row.Comments=Comments;
+    row.Comments = Comments ?? null;
     if(PlanName!==undefined) row.PlanName=PlanName;
     if(Status!==undefined) row.Status=Status;
     if(DOC!==undefined) row.DOC=DOC;
@@ -55,6 +52,7 @@ export class ExcelWriter {
     //Benefit Dynamic table
     if(DynamicTable){Object.assign(row, DynamicTable);}
     //Fund Dynamic table
+    const PolicyType = sheetName; // Assuming PolicyType is determined by the sheet name or another variable
     if(PolicyType ==='ULIP'){
     if (FundTable?.length) {
     FundTable.forEach((fund, index) => {
@@ -68,7 +66,7 @@ export class ExcelWriter {
 
 
   data.push(row);
-  //console.log(row);
+//  console.log(row);
     // Convert back to sheet
     const newSheet = XLSX.utils.json_to_sheet(data);
 

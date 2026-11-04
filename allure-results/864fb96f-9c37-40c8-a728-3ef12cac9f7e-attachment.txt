@@ -1,0 +1,82 @@
+Searching: Surrender
+Matched Row: { TestName: 'Surrender', Execute: 'Yes' }
+Result = true
+Logged in to DO user
+Entered ULIP loop in surrender tracker
+Captured the Request Details card
+Captured the Beneficiary Details card
+Cheque Payment mode selected
+Surrender Value card opened
+Surrender policy data captured
+Surrender Benefit details captured
+[
+  'Su', 'Mo',
+  'Tu', 'We',
+  'Th', 'Fr',
+  'Sa'
+]
+Policy Fund details captured
+{
+  '0': {
+    Su: '26',
+    Mo: '27',
+    Tu: '28',
+    We: '29',
+    Th: '30',
+    Fr: '31',
+    Sa: '1'
+  },
+  '1': { Su: '2', Mo: '3', Tu: '4', We: '5', Th: '6', Fr: '7', Sa: '8' },
+  '2': {
+    Su: '9',
+    Mo: '10',
+    Tu: '11',
+    We: '12',
+    Th: '13',
+    Fr: '14',
+    Sa: '15'
+  },
+  '3': {
+    Su: '16',
+    Mo: '17',
+    Tu: '18',
+    We: '19',
+    Th: '20',
+    Fr: '21',
+    Sa: '22'
+  },
+  '4': {
+    Su: '23',
+    Mo: '24',
+    Tu: '25',
+    We: '26',
+    Th: '27',
+    Fr: '28',
+    Sa: '29'
+  },
+  '5': { Su: '30', Mo: '31', Tu: '1', We: '2', Th: '3', Fr: '4', Sa: '5' },
+  Sno: 1,
+  CapturedOn: '6/8/2026, 8:08:35 am',
+  PolicyNo: 'LN012304068174',
+  Comments: 'SHRIRAM LIFE WEALTH PLUS V03',
+  PlanName: 'InForce',
+  Status: '26-04-2023',
+  DOC: '26-04-2026',
+  FUP: '300000',
+  SA: '20',
+  PT: '5',
+  PPT: 'Yearly',
+  Frequency: '30000',
+  Installment: '30000',
+  BasicPremium: '-',
+  AnnualPremium: '-',
+  RiderPremium: 'MUMBAI DO',
+  DO: ' 94889.65',
+  GrossAmt: ' 93708.7011035',
+  NetAmt: {
+    'Eligible Surrender Value': '94889.65',
+    'Surrender Charges': '1000',
+    'GST On Surrender Charges': '180',
+    'Securities Transaction Tax': '0.9488965'
+  }
+}

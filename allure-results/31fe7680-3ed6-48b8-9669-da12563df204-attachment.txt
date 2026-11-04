@@ -1,0 +1,6 @@
+Searching: Surrender
+Matched Row: { TestName: 'Surrender', Execute: 'Yes' }
+Result = true
+Logged in to DO user
+Screenshot saved to: ./Screenshots/SurrenderTracker
+Policy No NN012305155638 is not eligible for surrender & Data saved to Excel file - ./Reports/SurrenderProcessed.xlsx

@@ -1,0 +1,206 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e5]:
+  - generic [ref=e7]:
+    - banner [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - button "menu" [ref=e13] [cursor=pointer]:
+            - img "menu" [ref=e15]:
+              - img [ref=e16]
+          - img "img" [ref=e19]
+        - generic [ref=e20]:
+          - paragraph [ref=e21]:
+            - img "Location" [ref=e22]
+            - generic [ref=e23]: Secunderabad-DO
+          - link "HomeIcon" [ref=e24] [cursor=pointer]:
+            - /url: /ServiceExcellence/home
+            - img "HomeIcon" [ref=e25]
+          - link "NotificationIcon" [ref=e26] [cursor=pointer]:
+            - /url: "#"
+            - img "NotificationIcon" [ref=e27]
+          - link "UserIcon Hi SecDOAdmin down" [ref=e32] [cursor=pointer]:
+            - /url: "#"
+            - img "UserIcon" [ref=e33]
+            - paragraph [ref=e35]: Hi SecDOAdmin
+            - img "down" [ref=e36]:
+              - img [ref=e37]
+    - main [ref=e39]:
+      - generic [ref=e42]:
+        - generic [ref=e44]:
+          - generic [ref=e45]: Surrender Tracker
+          - img [ref=e48] [cursor=pointer]
+        - generic [ref=e50]:
+          - generic [ref=e51]:
+            - generic [ref=e52]:
+              - generic [ref=e55]:
+                - textbox [ref=e57]: NN012305045821
+                - generic: Search By
+              - radiogroup [ref=e61]:
+                - generic [ref=e62]:
+                  - generic:
+                    - radio "Query" [checked] [disabled]
+                  - generic [ref=e63]: Query
+                - generic [ref=e64]:
+                  - generic:
+                    - radio "Request" [disabled]
+                  - generic [ref=e65]: Request
+              - button "search" [ref=e71] [cursor=pointer]:
+                - img "search" [ref=e73]:
+                  - img [ref=e74]
+            - button "file-text Omini Documents" [ref=e79] [cursor=pointer]:
+              - img "file-text" [ref=e81]:
+                - img [ref=e82]
+              - generic [ref=e84]: Omini Documents
+          - generic [ref=e85]:
+            - generic [ref=e87]:
+              - generic [ref=e88]:
+                - generic [ref=e89]:
+                  - paragraph [ref=e90]:
+                    - generic [ref=e91]: Customer Id
+                    - generic [ref=e92]: ":"
+                    - generic [ref=e93]: R001223008
+                  - paragraph [ref=e94]:
+                    - generic [ref=e95]: Customer Name
+                    - generic [ref=e96]: ":"
+                    - generic [ref=e97]: RUPALI HIRE
+                - generic [ref=e98]:
+                  - paragraph [ref=e99]:
+                    - generic [ref=e100]: Policy No
+                    - generic [ref=e101]: ":"
+                    - generic [ref=e102]: NN012305045821
+                  - paragraph [ref=e103]:
+                    - generic [ref=e104]: Plan Name
+                    - generic [ref=e105]: ":"
+                    - generic [ref=e106]: Shriram Life Premier Assured Benefit V03
+              - generic [ref=e107]:
+                - paragraph [ref=e108]:
+                  - generic [ref=e109]: Proposer Name
+                  - generic [ref=e110]: ":"
+                  - generic [ref=e111]: "-"
+                - paragraph [ref=e112]:
+                  - generic [ref=e113]: Assignee Name
+                  - generic [ref=e114]: ":"
+                  - generic [ref=e115]: "-"
+                - paragraph [ref=e116]:
+                  - generic [ref=e117]: Mobile No.
+                  - generic [ref=e118]: ":"
+                  - generic [ref=e119]: +91 1111111111
+                - paragraph [ref=e120]:
+                  - generic [ref=e121]: Life Type
+                  - generic [ref=e122]: ":"
+                  - generic [ref=e123]: Own Life
+                - paragraph [ref=e124]:
+                  - generic [ref=e125]: Divisional Office
+                  - generic [ref=e126]: ":"
+                  - generic [ref=e127]: MUMBAI DO
+                - paragraph [ref=e128]:
+                  - generic [ref=e129]: Mobile No. Verified
+                  - generic [ref=e130]: ":"
+                  - generic [ref=e131]: "--"
+                - paragraph [ref=e132]:
+                  - generic [ref=e133]: D.O.C
+                  - generic [ref=e134]: ":"
+                  - generic [ref=e135]: 13-05-2023
+                - paragraph [ref=e136]:
+                  - generic [ref=e137]: F.U.P
+                  - generic [ref=e138]: ":"
+                  - generic [ref=e139]: 13-05-2026
+                - paragraph [ref=e140]:
+                  - generic [ref=e141]: Email ID
+                  - generic [ref=e142]: ":"
+                  - generic [ref=e143]: RUPSLICINDIA@GMAIL.COM
+                - paragraph [ref=e144]:
+                  - generic [ref=e145]: Sum Assured
+                  - generic [ref=e146]: ":"
+                  - generic [ref=e147]: "625000"
+                - paragraph [ref=e148]:
+                  - generic [ref=e149]: Policy Term
+                  - generic [ref=e150]: ":"
+                  - generic [ref=e151]: "20"
+                - paragraph [ref=e152]:
+                  - generic [ref=e153]: Email ID Verified
+                  - generic [ref=e154]: ":"
+                  - generic [ref=e155]: "--"
+                - paragraph [ref=e156]:
+                  - generic [ref=e157]: Premium / Payment Term
+                  - generic [ref=e158]: ":"
+                  - generic [ref=e159]: "10"
+                - paragraph [ref=e160]:
+                  - generic [ref=e161]: Premium Mode
+                  - generic [ref=e162]: ":"
+                  - generic [ref=e163]: Yearly
+                - paragraph [ref=e164]:
+                  - generic [ref=e165]: Installment Premium
+                  - generic [ref=e166]: ":"
+                  - generic [ref=e167]: "62500"
+                - paragraph [ref=e168]:
+                  - generic [ref=e169]: Basic Premium
+                  - generic [ref=e170]: ":"
+                  - generic [ref=e171]: "62500"
+                - paragraph [ref=e172]:
+                  - generic [ref=e173]: Annual Premium
+                  - generic [ref=e174]: ":"
+                  - generic [ref=e175]: "62500"
+                - paragraph [ref=e176]:
+                  - generic [ref=e177]: Rider Premium
+                  - generic [ref=e178]: ":"
+                  - generic [ref=e179]: "-"
+                - paragraph [ref=e180]:
+                  - generic [ref=e181]: Policy Status
+                  - generic [ref=e182]: ":"
+                  - generic [ref=e183]: InForce
+                - paragraph [ref=e184]:
+                  - generic [ref=e185]: Policy Sub Status
+                  - generic [ref=e186]: ":"
+                  - generic [ref=e187]: Inforce
+                - paragraph [ref=e188]:
+                  - generic [ref=e189]: Customer Nationality
+                  - generic [ref=e190]: ":"
+                  - generic [ref=e191]: Indian
+                - paragraph [ref=e192]:
+                  - generic [ref=e193]: Plan Option
+                  - generic [ref=e194]: ":"
+                  - generic [ref=e195]: Traditional
+                - paragraph [ref=e196]:
+                  - generic [ref=e197]: Risk Category
+                  - generic [ref=e198]: ":"
+                  - generic [ref=e199]: "-"
+                - paragraph [ref=e200]:
+                  - generic [ref=e201]: KYC Valid Till
+                  - generic [ref=e202]: ":"
+                  - generic [ref=e203]: "-"
+                - paragraph [ref=e204]:
+                  - generic [ref=e205]: Policy Classification
+                  - generic [ref=e206]: ":"
+                  - generic [ref=e207]: Individual
+            - generic [ref=e211]:
+              - button "up Downloads" [expanded] [ref=e212] [cursor=pointer]:
+                - img "up" [ref=e214]:
+                  - img [ref=e215]
+                - generic [ref=e217]: Downloads
+              - generic [ref=e221]:
+                - generic [ref=e223]:
+                  - generic [ref=e225] [cursor=pointer]:
+                    - generic "Surrender Quotation" [ref=e226]:
+                      - text: Surrender Quotation
+                      - combobox [ref=e227]
+                    - img "down" [ref=e229]:
+                      - img [ref=e230]
+                  - generic: Downloads
+                - button "download Download" [active] [ref=e236] [cursor=pointer]:
+                  - img "download" [ref=e238]:
+                    - img [ref=e239]
+                  - generic [ref=e241]: Download
+            - button "close-circle Close" [ref=e245] [cursor=pointer]:
+              - img "close-circle" [ref=e247]:
+                - img [ref=e248]
+              - generic [ref=e250]: Close
+  - generic [ref=e252]:
+    - alert [ref=e253]:
+      - img [ref=e255]
+      - generic [ref=e257]: Problem Occured while Processing
+    - button "close" [ref=e258] [cursor=pointer]:
+      - img [ref=e259]
+```

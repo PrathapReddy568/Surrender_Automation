@@ -1,35 +1,34 @@
-import { Page, Locator, expect } from "@playwright/test";
-import { Config } from "../Config/Config";
-import path from "node:path";
-import { ExcelWriter } from "../Utils/ExcelWriteProposal";
+import { Page, Locator, expect }    from "@playwright/test";
+import { Config }                   from "../Config/Config";
+import path                         from "node:path";
+import { ExcelWriter }              from "../Utils/ExcelWriteProposal-Traditional";
 
 export class PayProcess {
-
-    page: Page;
-    login: Locator;
-    Uname: Locator;
-    Pword: Locator;
-    Menu: Locator;
-    PayOuts: Locator;
-    Server: Locator;
-    SelectPayOut: Locator;
-    ProcessPayOut: Locator;
-    ProcessStatus: Locator;
-    ReverseFeedUpload: Locator;
+page: Page;
+    login:              import("playwright-core").Locator;
+    Uname:              import("playwright-core").Locator;
+    Pword:              import("playwright-core").Locator;
+    Menu:               import("playwright-core").Locator;
+    PayOuts:            import("playwright-core").Locator;
+    Server:             import("playwright-core").Locator;
+    SelectPayOut:       import("playwright-core").Locator;
+    ProcessPayOut:      import("playwright-core").Locator;
+    ProcessStatus:      import("playwright-core").Locator;
+    ReverseFeedUpload:  import("playwright-core").Locator;
 
     constructor(page: Page) {
 
         this.page = page;
-        this.Uname = page.locator('#UserName');
-        this.Pword = page.locator('#Password');
-        this.login = page.getByText('Login');
-        this.Menu = page.locator('#openSidebarBtn');
-        this.PayOuts = page.getByRole('link', { name: 'Payouts' });
-        this.Server = page.locator('#SelectedDBServer');
-        this.SelectPayOut = page.locator('#SelectedActionItemId');
-        this.ProcessPayOut = page.getByText('Process Payout',{ exact: true });
-        this.ProcessStatus = page.locator("//*[@id='metaStatus']");
-        this.ReverseFeedUpload = page.locator("//*[@id='ReverseFeedFile']");
+        this.Uname =              page.locator('#UserName');
+        this.Pword =              page.locator('#Password');
+        this.login =              page.getByText('Login');
+        this.Menu =               page.locator('#openSidebarBtn');
+        this.PayOuts =            page.getByRole('link', { name: 'Payouts' });
+        this.Server =             page.locator('#SelectedDBServer');
+        this.SelectPayOut =       page.locator('#SelectedActionItemId');
+        this.ProcessPayOut =      page.getByText('Process Payout',{ exact: true });
+        this.ProcessStatus =      page.locator("//*[@id='metaStatus']");
+        this.ReverseFeedUpload =  page.locator("//*[@id='ReverseFeedFile']");
     }
 //Login once  using 'Login' method & process multiple steps using 'BatchIDGen' function.
 
@@ -54,16 +53,14 @@ export class PayProcess {
             }
         await this.page.waitForTimeout(3000);    
         await this.ProcessPayOut.click();
-        await this.page.waitForTimeout(3000);
+        await this.page.waitForTimeout(15000);
         await expect.poll(async () => (await this.ProcessStatus.textContent())?.trim(),{ timeout: 300000 }).toMatch(/Completed|Failed/);
-const status =(await this.ProcessStatus.textContent())?.trim();
-
-console.log(`Final Status-${PayOuts}: ${status}`);
-
-const excelPath = path.join(__dirname,'..','TestData','SurrenderProcessed.xlsx');
-                    ExcelWriter.SurrnederWrite(excelPath,'PaymentProcess',PayOuts,status);
-            await this.page.waitForTimeout(7000);
-        await this.page.screenshot({path: `Screenshots/PaymentProcess/${PayOuts}_${status}.png`});
+const status =(await this.ProcessStatus.textContent())?.trim() ?? "";
+//console.log(`Final Status-${PayOuts}: ${status}`);
+        ExcelWriter.SurrnederWrite(Config.PROCESSED_EXCEL_PATH,'PaymentProcess',PayOuts,status);
+        await this.page.waitForTimeout(7000);
+        await this.page.screenshot({path: path.join(Config.Payment_SCREENSHOT_PATH,`${PayOuts}_${status}.png`)});
+console.log(`Screenshot captured for ${PayOuts} with status ${status} and Saved at ${Config.Payment_SCREENSHOT_PATH}`);        
         await this.page.waitForTimeout(3000);
     }
 

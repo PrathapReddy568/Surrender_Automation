@@ -1,35 +1,35 @@
-import { Page } from "@playwright/test";   
-import { ExcelWriter } from "../Utils/ExcelWriteProposal";
-import path from "node:path";
-import { Config } from "../Config/Config";
+import { Page }             from "@playwright/test";   
+import { ExcelWriter }      from "../Utils/ExcelWriteProposal";
+import path                 from "node:path";
+import { Config }           from "../Config/Config";
 
 export class FnA {
     page: Page;
-    FNA: import("playwright-core").Locator;
-    UName: import("playwright-core").Locator;
-    Pword: import("playwright-core").Locator;
-    Login: import("playwright-core").Locator;
-    menu: import("playwright-core").Locator;
-    Transactions: import("playwright-core").Locator;
+    FNA:        import("playwright-core").Locator;
+    UName:      import("playwright-core").Locator;
+    Pword:      import("playwright-core").Locator;
+    Login:      import("playwright-core").Locator;
+    menu:       import("playwright-core").Locator;
+    Transactions:import("playwright-core").Locator;
     PolicyServices: import("playwright-core").Locator;
-    Payouts: import("playwright-core").Locator;
-    PayType: import("playwright-core").Locator;
+    Payouts:    import("playwright-core").Locator;
+    PayType:    import("playwright-core").Locator;
     TypeSurrender: import("playwright-core").Locator;
-    FromDt: import("playwright-core").Locator;
-    Todate: import("playwright-core").Locator;
-    Search: import("playwright-core").Locator;
-    alert: import("playwright-core").Locator;
-    alertmsg: import("playwright-core").Locator;
+    FromDt:     import("playwright-core").Locator;
+    Todate:     import("playwright-core").Locator;
+    Search:     import("playwright-core").Locator;
+    alert:      import("playwright-core").Locator;
+    alertmsg:   import("playwright-core").Locator;
     dismissAlert: import("playwright-core").Locator;
     poliSearch: import("playwright-core").Locator;
     poli_Enter: import("playwright-core").Locator;
-    Poli_Search: import("playwright-core").Locator;
-    checkbox: import("playwright-core").Locator;
-    Verify: import("playwright-core").Locator;
-    NoDataFound: import("playwright-core").Locator;
-    Remarks: import("playwright-core").Locator;
-    PaymentMode: import("playwright-core").Locator;
-    AutoPayment: import("playwright-core").Locator;
+    Poli_Search:import("playwright-core").Locator;
+    checkbox:   import("playwright-core").Locator;
+    Verify:     import("playwright-core").Locator;
+    NoDataFound:import("playwright-core").Locator;
+    Remarks:    import("playwright-core").Locator;
+    PaymentMode:import("playwright-core").Locator;
+    AutoPayment:import("playwright-core").Locator;
     
 
 
@@ -65,6 +65,7 @@ export class FnA {
     }
 async FAlogin(UserName:any,Password:any,FromDt:any,Todate:any){
     await this.page.goto(Config.BASE_URL);
+    
     await this.page.waitForLoadState('networkidle');
     await this.UName.fill(UserName)
     await this.Pword.fill(Password)
@@ -91,7 +92,7 @@ async FAlogin(UserName:any,Password:any,FromDt:any,Todate:any){
             await this.page.screenshot({path: path.join(Config.Finance_SCREENSHOT_PATH,`${alertmsg}.png`)});
             console.log("Srennshot saved to:",Config.Finance_SCREENSHOT_PATH);
            
-            ExcelWriter.SurrnederWrite(Config.PROCESSED_EXCEL_PATH,'Finance',null,alertmsg,alertmsg);
+            ExcelWriter.SurrnederWrite(Config.PROCESSED_EXCEL_PATH,'Finance',alertmsg,alertmsg);
             console.log(`No Data available in selected date Range: ${FromDt} && ${Todate}  & data saved to :`,Config.PROCESSED_EXCEL_PATH)
                 await this.page.waitForTimeout(3000);    
             await this.dismissAlert.click();

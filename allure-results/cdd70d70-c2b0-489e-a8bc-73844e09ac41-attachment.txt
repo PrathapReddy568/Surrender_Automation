@@ -1,0 +1,8 @@
+Searching: Payments
+Matched Row: { TestName: 'Payments', Execute: 'Yes' }
+Result = true
+Saved at ./Screenshots/PaymentProcess
+Saved at ./Screenshots/PaymentProcess
+Reverse Feed File Uploaded
+Saved at ./Screenshots/PaymentProcess
+Saved at ./Screenshots/PaymentProcess

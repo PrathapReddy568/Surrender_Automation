@@ -1,0 +1,8 @@
+Searching: QCcomplete
+Matched Row: { TestName: 'Qccomplete', Execute: 'Yes' }
+Result = true
+QC Logged in
+Screenshot shot saved to: ./Screenshots/QC
+Same user can't process QC completion
+Screenshot shot saved to: ./Screenshots/QC
+QC not Completed for LN101609010723 & Data Saved to : ./Reports/SurrenderProcessed.xlsx

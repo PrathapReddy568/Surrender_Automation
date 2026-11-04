@@ -1,0 +1,7 @@
+Searching: QCcomplete
+Matched Row: { TestName: 'Qccomplete', Execute: 'Yes' }
+Result = true
+QC Logged in
+Screenshot shot saved to: ./Screenshots/QC
+Error occurred on excuting the rule and test
+QC not Completed for NN012202127763 & Data Saved to : ./Reports/SurrenderProcessed.xlsx

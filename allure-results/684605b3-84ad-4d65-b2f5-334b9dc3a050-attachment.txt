@@ -1,0 +1,85 @@
+Searching: Surrender
+Matched Row: { TestName: 'Surrender', Execute: 'Yes' }
+Result = true
+Logged in to DO user
+Entered ULIP loop in surrender tracker
+Captured the Request Details card
+Captured the Beneficiary Details card
+Cheque Payment mode selected
+Surrender Value card opened
+Surrender policy data captured
+Surrender Benefit details captured
+[
+  'Su', 'Mo',
+  'Tu', 'We',
+  'Th', 'Fr',
+  'Sa'
+]
+Policy Fund details captured
+{
+  Sno: 1,
+  CapturedOn: '6/8/2026, 8:14:33 am',
+  PolicyNo: 'LN012304068174',
+  Comments: 'Comments',
+  PlanName: 'SHRIRAM LIFE WEALTH PLUS V03',
+  Status: 'InForce',
+  DOC: '26-04-2023',
+  FUP: '26-04-2026',
+  SA: '300000',
+  PT: '20',
+  PPT: '5',
+  Frequency: 'Yearly',
+  Installment: '30000',
+  BasicPremium: '30000',
+  AnnualPremium: '-',
+  RiderPremium: '-',
+  DO: 'MUMBAI DO',
+  GrossAmt: ' 94889.65',
+  NetAmt: ' 93708.7011035',
+  'Eligible Surrender Value': '94889.65',
+  'Surrender Charges': '1000',
+  'GST On Surrender Charges': '180',
+  'Securities Transaction Tax': '0.9488965',
+  Fund1_Su: '26',
+  Fund1_Mo: '27',
+  Fund1_Tu: '28',
+  Fund1_We: '29',
+  Fund1_Th: '30',
+  Fund1_Fr: '31',
+  Fund1_Sa: '1',
+  Fund2_Su: '2',
+  Fund2_Mo: '3',
+  Fund2_Tu: '4',
+  Fund2_We: '5',
+  Fund2_Th: '6',
+  Fund2_Fr: '7',
+  Fund2_Sa: '8',
+  Fund3_Su: '9',
+  Fund3_Mo: '10',
+  Fund3_Tu: '11',
+  Fund3_We: '12',
+  Fund3_Th: '13',
+  Fund3_Fr: '14',
+  Fund3_Sa: '15',
+  Fund4_Su: '16',
+  Fund4_Mo: '17',
+  Fund4_Tu: '18',
+  Fund4_We: '19',
+  Fund4_Th: '20',
+  Fund4_Fr: '21',
+  Fund4_Sa: '22',
+  Fund5_Su: '23',
+  Fund5_Mo: '24',
+  Fund5_Tu: '25',
+  Fund5_We: '26',
+  Fund5_Th: '27',
+  Fund5_Fr: '28',
+  Fund5_Sa: '29',
+  Fund6_Su: '30',
+  Fund6_Mo: '31',
+  Fund6_Tu: '1',
+  Fund6_We: '2',
+  Fund6_Th: '3',
+  Fund6_Fr: '4',
+  Fund6_Sa: '5'
+}

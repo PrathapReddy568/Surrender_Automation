@@ -1,20 +1,20 @@
-import{test,expect} from '@playwright/test'
-import { Surrender } from '../Pages-Surrender/surrender'
-import { QCcomplete } from '../Pages-Surrender/QCcomplete';
-import { ExcelUtils } from '../Utils/ExcelUtils';
-import path from 'node:path';
-import { Aversion } from '../Pages-Surrender/Aversion';
-import { FnA } from '../Pages-Surrender/Finance';
-import { PayProcess } from '../Pages-Surrender/PaymentProcess';
-import { Config } from '../Config/Config';
+import{test,expect}           from '@playwright/test'
+import { Surrender }          from '../Pages-Surrender/surrender'
+import { QCcomplete }         from '../Pages-Surrender/QCcomplete';
+import { ExcelUtils }         from '../Utils/ExcelUtils';
+import path                   from 'node:path';
+import { Aversion }           from '../Pages-Surrender/Aversion';
+import { FnA }                from '../Pages-Surrender/Finance';
+import { PayProcess }         from '../Pages-Surrender/PaymentProcess';
+import { Config }             from '../Config/Config';
 import { Traditional_Surrender } from '../Pages-Surrender/Traditional_Surrender';
-import { ULIP_Surrender } from '../Pages-Surrender/ULIP_Surrender';
-import { shouldRunTest } from "../Utils/ExecutionControl";
+import { ULIP_Surrender }     from '../Pages-Surrender/ULIP_Surrender';
+import { shouldRunTest }      from "../Utils/ExecutionControl";
 
 //const filepath1 = path.join(__dirname,'../TestData/SurrenderData.xlsx')
-const filepath = Config.EXCEL_PATH
-const sheetname = 'SurrenderReq'
-const QCsheetname = 'QCComplete'
+const filepath =      Config.EXCEL_PATH
+const sheetname =    'SurrenderReq'
+const QCsheetname =  'QCComplete'
 const Avrsheetname = 'Aversion'
 const FinSheetName = 'Finance'
 const PaySheetName = 'Payment'
@@ -37,9 +37,9 @@ try {
   test(`Surrender`,async({page})=>{
   test.skip(!shouldRunTest("Surrender"), "Disabled from Excel");
     //object creation
-    const surrenderObj = new Surrender(page);
-    const TraditionalTracker = new Traditional_Surrender(page);
-    const ULIPTracker = new ULIP_Surrender(page);
+    const surrenderObj =        new Surrender(page);
+    const TraditionalTracker =  new Traditional_Surrender(page);
+    const ULIPTracker =         new ULIP_Surrender(page);
 
    //function calling using object, if dont mentioned await then test will fail with  timeout
   await test.step('Surrender_DOLogin',async()=>{

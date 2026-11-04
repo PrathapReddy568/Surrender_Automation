@@ -1,0 +1,21 @@
+Searching: Surrender
+Matched Row: { TestName: 'Surrender', Execute: 'Yes' }
+Result = true
+Logged in to DO user
+Entered ULIP loop in surrender tracker
+Captured the Request Details card
+Captured the Beneficiary Details card
+Cheque Payment mode selected
+Surrender Value card opened
+Surrender policy data captured
+Surrender Benefit details captured
+[
+  'Fund Name',
+  'Closing Unit',
+  'NAV',
+  'Amount',
+  'Base Fund Amount',
+  'Top-Up fund Amount',
+  'NAV Date'
+]
+Policy Fund details captured

@@ -1,10 +1,10 @@
-import{test,expect} from '@playwright/test'
-import { TransReport } from '../Pages-Shrilife/PolicyWiseTrans';
-import { Config } from '../Config/Config';
-import { ExcelUtils } from '../Utils/ExcelUtils';
+import{test,expect}     from '@playwright/test'
+import { TransReport }  from '../Pages-Shrilife/PolicyWiseTrans';
+import { Config }       from '../Config/Config';
+import { ExcelUtils }   from '../Utils/ExcelUtils';
 
-const filepath = Config.EXCEL_PATH
-const sheetname = 'AccountReport'
+const filepath =    Config.EXCEL_PATH
+const sheetname =  'AccountReport'
 
 let AccData:any
 

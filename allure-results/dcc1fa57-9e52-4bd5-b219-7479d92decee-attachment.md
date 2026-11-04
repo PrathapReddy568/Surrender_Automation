@@ -1,0 +1,462 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e7]:
+    - banner [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - button "menu" [ref=e13] [cursor=pointer]:
+            - img "menu" [ref=e15]:
+              - img [ref=e16]
+          - img "img" [ref=e19]
+        - generic [ref=e20]:
+          - paragraph [ref=e21]:
+            - img "Location" [ref=e22]
+            - generic [ref=e23]: Secunderabad-DO
+          - link "HomeIcon" [ref=e24] [cursor=pointer]:
+            - /url: /ServiceExcellence/home
+            - img "HomeIcon" [ref=e25]
+          - link "NotificationIcon" [ref=e26] [cursor=pointer]:
+            - /url: "#"
+            - img "NotificationIcon" [ref=e27]
+          - link "UserIcon Hi BUSABOINA MANASA down" [ref=e32] [cursor=pointer]:
+            - /url: "#"
+            - img "UserIcon" [ref=e33]
+            - paragraph [ref=e35]: Hi BUSABOINA MANASA
+            - img "down" [ref=e36]:
+              - img [ref=e37]
+    - main [ref=e39]:
+      - generic [ref=e41]:
+        - generic [ref=e44]: Surrender Tracker
+        - generic [ref=e46]:
+          - generic [ref=e47]:
+            - generic [ref=e49]:
+              - generic [ref=e51] [cursor=pointer]:
+                - generic "Month and Year" [ref=e52]:
+                  - text: Month and Year
+                  - combobox [ref=e53]
+                - img "down" [ref=e55]:
+                  - img [ref=e56]
+              - generic: Search By
+            - generic [ref=e59]:
+              - generic [ref=e62]:
+                - textbox [ref=e63]: Jul-2026
+                - generic:
+                  - img:
+                    - img
+                - button "Clear":
+                  - img "close-circle":
+                    - img
+              - generic: Select Month & year
+            - button "search Search" [ref=e66] [cursor=pointer]:
+              - img "search" [ref=e68]:
+                - img [ref=e69]
+              - generic [ref=e71]: Search
+            - button "download Download" [ref=e74] [cursor=pointer]:
+              - img "download" [ref=e76]:
+                - img [ref=e77]
+              - generic [ref=e79]: Download
+            - button "snippets Create New Request" [ref=e82] [cursor=pointer]:
+              - img "snippets" [ref=e84]:
+                - img [ref=e85]
+              - generic [ref=e87]: Create New Request
+          - generic [ref=e92]:
+            - generic [ref=e94]:
+              - table [ref=e96]:
+                - rowgroup [ref=e113]:
+                  - row "more Request ID search Request Date search Division search Policy Number search Life Assured search Aversion Status filter QC Status filter Indemnity status filter Surrender status search DO Maker search FR Status Service Ready Payout Ready View" [ref=e114]:
+                    - columnheader "more Request ID search" [ref=e115]:
+                      - generic [ref=e116]:
+                        - generic [ref=e118]:
+                          - img "more" [ref=e119] [cursor=pointer]:
+                            - img [ref=e120]
+                          - text: Request ID
+                        - button "search" [ref=e122] [cursor=pointer]:
+                          - img "search" [ref=e123]:
+                            - img [ref=e124]
+                    - columnheader "Request Date search" [ref=e126]:
+                      - generic [ref=e127]:
+                        - generic [ref=e128]: Request Date
+                        - button "search" [ref=e129] [cursor=pointer]:
+                          - img "search" [ref=e130]:
+                            - img [ref=e131]
+                    - columnheader "Division search" [ref=e133]:
+                      - generic [ref=e134]:
+                        - generic [ref=e135]: Division
+                        - button "search" [ref=e136] [cursor=pointer]:
+                          - img "search" [ref=e137]:
+                            - img [ref=e138]
+                    - columnheader "Policy Number search" [ref=e140]:
+                      - generic [ref=e141]:
+                        - generic [ref=e142]: Policy Number
+                        - button "search" [ref=e143] [cursor=pointer]:
+                          - img "search" [ref=e144]:
+                            - img [ref=e145]
+                    - columnheader "Life Assured search" [ref=e147]:
+                      - generic [ref=e148]:
+                        - generic [ref=e149]: Life Assured
+                        - button "search" [ref=e150] [cursor=pointer]:
+                          - img "search" [ref=e151]:
+                            - img [ref=e152]
+                    - columnheader "Aversion Status filter" [ref=e154]:
+                      - generic [ref=e155]:
+                        - generic [ref=e156]: Aversion Status
+                        - button "filter" [ref=e157] [cursor=pointer]:
+                          - img "filter" [ref=e158]:
+                            - img [ref=e159]
+                    - columnheader "QC Status filter" [ref=e161]:
+                      - generic [ref=e162]:
+                        - generic [ref=e163]: QC Status
+                        - button "filter" [ref=e164] [cursor=pointer]:
+                          - img "filter" [ref=e165]:
+                            - img [ref=e166]
+                    - columnheader "Indemnity status filter" [ref=e168]:
+                      - generic [ref=e169]:
+                        - generic [ref=e170]: Indemnity status
+                        - button "filter" [ref=e171] [cursor=pointer]:
+                          - img "filter" [ref=e172]:
+                            - img [ref=e173]
+                    - columnheader "Surrender status search" [ref=e175]:
+                      - generic [ref=e176]:
+                        - generic [ref=e177]: Surrender status
+                        - button "search" [ref=e178] [cursor=pointer]:
+                          - img "search" [ref=e179]:
+                            - img [ref=e180]
+                    - columnheader "DO Maker search" [ref=e182]:
+                      - generic [ref=e183]:
+                        - generic [ref=e184]: DO Maker
+                        - button "search" [ref=e185] [cursor=pointer]:
+                          - img "search" [ref=e186]:
+                            - img [ref=e187]
+                    - columnheader "FR Status" [ref=e189]
+                    - columnheader "Service Ready" [ref=e190]
+                    - columnheader "Payout Ready" [ref=e191]
+                    - columnheader "View" [ref=e192]
+                    - columnheader [ref=e193]
+              - table [ref=e195]:
+                - rowgroup [ref=e211]:
+                  - generic [ref=e212]:
+                    - generic [ref=e214]:
+                      - img [ref=e215] [cursor=pointer]:
+                        - img [ref=e216]
+                      - text: Request ID
+                    - button [ref=e218] [cursor=pointer]:
+                      - img [ref=e219]:
+                        - img [ref=e220]
+                  - generic [ref=e222]:
+                    - generic [ref=e223]: Request Date
+                    - button [ref=e224] [cursor=pointer]:
+                      - img [ref=e225]:
+                        - img [ref=e226]
+                  - generic [ref=e228]:
+                    - generic [ref=e229]: Division
+                    - button [ref=e230] [cursor=pointer]:
+                      - img [ref=e231]:
+                        - img [ref=e232]
+                  - generic [ref=e234]:
+                    - generic [ref=e235]: Policy Number
+                    - button [ref=e236] [cursor=pointer]:
+                      - img [ref=e237]:
+                        - img [ref=e238]
+                  - generic [ref=e240]:
+                    - generic [ref=e241]: Life Assured
+                    - button [ref=e242] [cursor=pointer]:
+                      - img [ref=e243]:
+                        - img [ref=e244]
+                  - generic [ref=e246]:
+                    - generic [ref=e247]: Aversion Status
+                    - button [ref=e248] [cursor=pointer]:
+                      - img [ref=e249]:
+                        - img [ref=e250]
+                  - generic [ref=e252]:
+                    - generic [ref=e253]: QC Status
+                    - button [ref=e254] [cursor=pointer]:
+                      - img [ref=e255]:
+                        - img [ref=e256]
+                  - generic [ref=e258]:
+                    - generic [ref=e259]: Indemnity status
+                    - button [ref=e260] [cursor=pointer]:
+                      - img [ref=e261]:
+                        - img [ref=e262]
+                  - generic [ref=e264]:
+                    - generic [ref=e265]: Surrender status
+                    - button [ref=e266] [cursor=pointer]:
+                      - img [ref=e267]:
+                        - img [ref=e268]
+                  - generic [ref=e270]:
+                    - generic [ref=e271]: DO Maker
+                    - button [ref=e272] [cursor=pointer]:
+                      - img [ref=e273]:
+                        - img [ref=e274]
+                  - row "770786 30/07/2026 SECUNDERABAD DO LN101609010723 VIMALA KUMARI IPPILI Not Convinced Pending Not Applicable Pending B594V07 No FR 0 33 eye" [ref=e276]:
+                    - cell "770786" [ref=e277]:
+                      - generic [ref=e278]: "770786"
+                    - cell "30/07/2026" [ref=e279]:
+                      - generic [ref=e280]: 30/07/2026
+                    - cell "SECUNDERABAD DO" [ref=e281]:
+                      - generic [ref=e282]: SECUNDERABAD DO
+                    - cell "LN101609010723" [ref=e283]:
+                      - generic [ref=e284]: LN101609010723
+                    - cell "VIMALA KUMARI IPPILI" [ref=e285]:
+                      - generic [ref=e286]: VIMALA KUMARI IPPILI
+                    - cell "Not Convinced" [ref=e287]:
+                      - generic [ref=e288]: Not Convinced
+                    - cell "Pending" [ref=e289]:
+                      - generic [ref=e290]: Pending
+                    - cell "Not Applicable" [ref=e291]:
+                      - generic [ref=e292]: Not Applicable
+                    - cell "Pending" [ref=e293]:
+                      - generic [ref=e294]: Pending
+                    - cell "B594V07" [ref=e295]:
+                      - generic [ref=e296]: B594V07
+                    - cell "No FR" [ref=e297]
+                    - cell "0" [ref=e298]:
+                      - progressbar [ref=e300] [cursor=pointer]:
+                        - generic "0%" [ref=e305]
+                    - cell "33" [ref=e306]:
+                      - progressbar [ref=e308] [cursor=pointer]:
+                        - generic "33%" [ref=e313]
+                    - cell "eye" [ref=e314]:
+                      - img "eye" [ref=e316] [cursor=pointer]:
+                        - img [ref=e317]
+                  - row "770785 30/07/2026 SECUNDERABAD DO LN071609002974 DINESH K N Not Convinced Pending Not Applicable Pending SecDOAdmin No FR 0 33 eye" [ref=e319]:
+                    - cell "770785" [ref=e320]:
+                      - generic [ref=e321]: "770785"
+                    - cell "30/07/2026" [ref=e322]:
+                      - generic [ref=e323]: 30/07/2026
+                    - cell "SECUNDERABAD DO" [ref=e324]:
+                      - generic [ref=e325]: SECUNDERABAD DO
+                    - cell "LN071609002974" [ref=e326]:
+                      - generic [ref=e327]: LN071609002974
+                    - cell "DINESH K N" [ref=e328]:
+                      - generic [ref=e329]: DINESH K N
+                    - cell "Not Convinced" [ref=e330]:
+                      - generic [ref=e331]: Not Convinced
+                    - cell "Pending" [ref=e332]:
+                      - generic [ref=e333]: Pending
+                    - cell "Not Applicable" [ref=e334]:
+                      - generic [ref=e335]: Not Applicable
+                    - cell "Pending" [ref=e336]:
+                      - generic [ref=e337]: Pending
+                    - cell "SecDOAdmin" [ref=e338]:
+                      - generic [ref=e339]: SecDOAdmin
+                    - cell "No FR" [ref=e340]
+                    - cell "0" [ref=e341]:
+                      - progressbar [ref=e343] [cursor=pointer]:
+                        - generic "0%" [ref=e348]
+                    - cell "33" [ref=e349]:
+                      - progressbar [ref=e351] [cursor=pointer]:
+                        - generic "33%" [ref=e356]
+                    - cell "eye" [ref=e357]:
+                      - img "eye" [ref=e359] [cursor=pointer]:
+                        - img [ref=e360]
+                  - row "770633 24/07/2026 CHENNAI DO NN012202127763 NAKUL BEHERA Not Convinced Pending Not Applicable Pending SecDOAdmin No FR 0 0 eye" [ref=e362]:
+                    - cell "770633" [ref=e363]:
+                      - generic [ref=e364]: "770633"
+                    - cell "24/07/2026" [ref=e365]:
+                      - generic [ref=e366]: 24/07/2026
+                    - cell "CHENNAI DO" [ref=e367]:
+                      - generic [ref=e368]: CHENNAI DO
+                    - cell "NN012202127763" [ref=e369]:
+                      - generic [ref=e370]: NN012202127763
+                    - cell "NAKUL BEHERA" [ref=e371]:
+                      - generic [ref=e372]: NAKUL BEHERA
+                    - cell "Not Convinced" [ref=e373]:
+                      - generic [ref=e374]: Not Convinced
+                    - cell "Pending" [ref=e375]:
+                      - generic [ref=e376]: Pending
+                    - cell "Not Applicable" [ref=e377]:
+                      - generic [ref=e378]: Not Applicable
+                    - cell "Pending" [ref=e379]:
+                      - generic [ref=e380]: Pending
+                    - cell "SecDOAdmin" [ref=e381]:
+                      - generic [ref=e382]: SecDOAdmin
+                    - cell "No FR" [ref=e383]
+                    - cell "0" [ref=e384]:
+                      - progressbar [ref=e386] [cursor=pointer]:
+                        - generic "0%" [ref=e391]
+                    - cell "0" [ref=e392]:
+                      - progressbar [ref=e394] [cursor=pointer]:
+                        - generic "0%" [ref=e399]
+                    - cell "eye" [ref=e400]:
+                      - img "eye" [ref=e402] [cursor=pointer]:
+                        - img [ref=e403]
+                  - row "770632 24/07/2026 SECUNDERABAD DO NN012202121182 GITA DEVI Pending Pending Not Applicable Pending SecDOAdmin No FR 0 0 eye" [ref=e405]:
+                    - cell "770632" [ref=e406]:
+                      - generic [ref=e407]: "770632"
+                    - cell "24/07/2026" [ref=e408]:
+                      - generic [ref=e409]: 24/07/2026
+                    - cell "SECUNDERABAD DO" [ref=e410]:
+                      - generic [ref=e411]: SECUNDERABAD DO
+                    - cell "NN012202121182" [ref=e412]:
+                      - generic [ref=e413]: NN012202121182
+                    - cell "GITA DEVI" [ref=e414]:
+                      - generic [ref=e415]: GITA DEVI
+                    - cell "Pending" [ref=e416]:
+                      - generic [ref=e417]: Pending
+                    - cell "Pending" [ref=e418]:
+                      - generic [ref=e419]: Pending
+                    - cell "Not Applicable" [ref=e420]:
+                      - generic [ref=e421]: Not Applicable
+                    - cell "Pending" [ref=e422]:
+                      - generic [ref=e423]: Pending
+                    - cell "SecDOAdmin" [ref=e424]:
+                      - generic [ref=e425]: SecDOAdmin
+                    - cell "No FR" [ref=e426]
+                    - cell "0" [ref=e427]:
+                      - progressbar [ref=e429] [cursor=pointer]:
+                        - generic "0%" [ref=e434]
+                    - cell "0" [ref=e435]:
+                      - progressbar [ref=e437] [cursor=pointer]:
+                        - generic "0%" [ref=e442]
+                    - cell "eye" [ref=e443]:
+                      - img "eye" [ref=e445] [cursor=pointer]:
+                        - img [ref=e446]
+                  - row "770627 21/07/2026 SECUNDERABAD DO NN012305167536 UTKARSH DIXIT Pending Pending Not Applicable Pending SecDOAdmin No FR 0 0 eye" [ref=e448]:
+                    - cell "770627" [ref=e449]:
+                      - generic [ref=e450]: "770627"
+                    - cell "21/07/2026" [ref=e451]:
+                      - generic [ref=e452]: 21/07/2026
+                    - cell "SECUNDERABAD DO" [ref=e453]:
+                      - generic [ref=e454]: SECUNDERABAD DO
+                    - cell "NN012305167536" [ref=e455]:
+                      - generic [ref=e456]: NN012305167536
+                    - cell "UTKARSH DIXIT" [ref=e457]:
+                      - generic [ref=e458]: UTKARSH DIXIT
+                    - cell "Pending" [ref=e459]:
+                      - generic [ref=e460]: Pending
+                    - cell "Pending" [ref=e461]:
+                      - generic [ref=e462]: Pending
+                    - cell "Not Applicable" [ref=e463]:
+                      - generic [ref=e464]: Not Applicable
+                    - cell "Pending" [ref=e465]:
+                      - generic [ref=e466]: Pending
+                    - cell "SecDOAdmin" [ref=e467]:
+                      - generic [ref=e468]: SecDOAdmin
+                    - cell "No FR" [ref=e469]
+                    - cell "0" [ref=e470]:
+                      - progressbar [ref=e472] [cursor=pointer]:
+                        - generic "0%" [ref=e477]
+                    - cell "0" [ref=e478]:
+                      - progressbar [ref=e480] [cursor=pointer]:
+                        - generic "0%" [ref=e485]
+                    - cell "eye" [ref=e486]:
+                      - img "eye" [ref=e488] [cursor=pointer]:
+                        - img [ref=e489]
+                  - row "770626 20/07/2026 SECUNDERABAD DO LN071610016001 BHARAT ASWANI Not Convinced Pending Not Applicable Pending SecDOAdmin No FR 0 0 eye" [ref=e491]:
+                    - cell "770626" [ref=e492]:
+                      - generic [ref=e493]: "770626"
+                    - cell "20/07/2026" [ref=e494]:
+                      - generic [ref=e495]: 20/07/2026
+                    - cell "SECUNDERABAD DO" [ref=e496]:
+                      - generic [ref=e497]: SECUNDERABAD DO
+                    - cell "LN071610016001" [ref=e498]:
+                      - generic [ref=e499]: LN071610016001
+                    - cell "BHARAT ASWANI" [ref=e500]:
+                      - generic [ref=e501]: BHARAT ASWANI
+                    - cell "Not Convinced" [ref=e502]:
+                      - generic [ref=e503]: Not Convinced
+                    - cell "Pending" [ref=e504]:
+                      - generic [ref=e505]: Pending
+                    - cell "Not Applicable" [ref=e506]:
+                      - generic [ref=e507]: Not Applicable
+                    - cell "Pending" [ref=e508]:
+                      - generic [ref=e509]: Pending
+                    - cell "SecDOAdmin" [ref=e510]:
+                      - generic [ref=e511]: SecDOAdmin
+                    - cell "No FR" [ref=e512]
+                    - cell "0" [ref=e513]:
+                      - progressbar [ref=e515] [cursor=pointer]:
+                        - generic "0%" [ref=e520]
+                    - cell "0" [ref=e521]:
+                      - progressbar [ref=e523] [cursor=pointer]:
+                        - generic "0%" [ref=e528]
+                    - cell "eye" [ref=e529]:
+                      - img "eye" [ref=e531] [cursor=pointer]:
+                        - img [ref=e532]
+                  - row "770524 16/07/2026 SECUNDERABAD DO NN012512162657 NAGARATHNA M R Not Convinced Pending Pending Pending SecDOAdmin No FR 0 0 eye" [ref=e534]:
+                    - cell "770524" [ref=e535]:
+                      - generic [ref=e536]: "770524"
+                    - cell "16/07/2026" [ref=e537]:
+                      - generic [ref=e538]: 16/07/2026
+                    - cell "SECUNDERABAD DO" [ref=e539]:
+                      - generic [ref=e540]: SECUNDERABAD DO
+                    - cell "NN012512162657" [ref=e541]:
+                      - generic [ref=e542]: NN012512162657
+                    - cell "NAGARATHNA M R" [ref=e543]:
+                      - generic [ref=e544]: NAGARATHNA M R
+                    - cell "Not Convinced" [ref=e545]:
+                      - generic [ref=e546]: Not Convinced
+                    - cell "Pending" [ref=e547]:
+                      - generic [ref=e548]: Pending
+                    - cell "Pending" [ref=e549]:
+                      - generic [ref=e550]: Pending
+                    - cell "Pending" [ref=e551]:
+                      - generic [ref=e552]: Pending
+                    - cell "SecDOAdmin" [ref=e553]:
+                      - generic [ref=e554]: SecDOAdmin
+                    - cell "No FR" [ref=e555]
+                    - cell "0" [ref=e556]:
+                      - progressbar [ref=e558] [cursor=pointer]:
+                        - generic "0%" [ref=e563]
+                    - cell "0" [ref=e564]:
+                      - progressbar [ref=e566] [cursor=pointer]:
+                        - generic "0%" [ref=e571]
+                    - cell "eye" [ref=e572]:
+                      - img "eye" [ref=e574] [cursor=pointer]:
+                        - img [ref=e575]
+                  - row "770427 03/07/2026 SECUNDERABAD DO NN012304057288 MAHENDRA PASWAN Pending Pending Not Applicable Pending SecDOAdmin No FR 0 0 eye" [ref=e577]:
+                    - cell "770427" [ref=e578]:
+                      - generic [ref=e579]: "770427"
+                    - cell "03/07/2026" [ref=e580]:
+                      - generic [ref=e581]: 03/07/2026
+                    - cell "SECUNDERABAD DO" [ref=e582]:
+                      - generic [ref=e583]: SECUNDERABAD DO
+                    - cell "NN012304057288" [ref=e584]:
+                      - generic [ref=e585]: NN012304057288
+                    - cell "MAHENDRA PASWAN" [ref=e586]:
+                      - generic [ref=e587]: MAHENDRA PASWAN
+                    - cell "Pending" [ref=e588]:
+                      - generic [ref=e589]: Pending
+                    - cell "Pending" [ref=e590]:
+                      - generic [ref=e591]: Pending
+                    - cell "Not Applicable" [ref=e592]:
+                      - generic [ref=e593]: Not Applicable
+                    - cell "Pending" [ref=e594]:
+                      - generic [ref=e595]: Pending
+                    - cell "SecDOAdmin" [ref=e596]:
+                      - generic [ref=e597]: SecDOAdmin
+                    - cell "No FR" [ref=e598]
+                    - cell "0" [ref=e599]:
+                      - progressbar [ref=e601] [cursor=pointer]:
+                        - generic "0%" [ref=e606]
+                    - cell "0" [ref=e607]:
+                      - progressbar [ref=e609] [cursor=pointer]:
+                        - generic "0%" [ref=e614]
+                    - cell "eye" [ref=e615]:
+                      - img "eye" [ref=e617] [cursor=pointer]:
+                        - img [ref=e618]
+            - list [ref=e620]:
+              - listitem "Previous Page" [ref=e621]:
+                - button "left" [disabled] [ref=e622]:
+                  - img "left" [ref=e623]:
+                    - img [ref=e624]
+              - listitem "1" [ref=e626] [cursor=pointer]:
+                - generic [ref=e627]: "1"
+              - listitem "Next Page" [ref=e628]:
+                - button "right" [disabled] [ref=e629]:
+                  - img "right" [ref=e630]:
+                    - img [ref=e631]
+  - generic [ref=e634]:
+    - generic [ref=e636]:
+      - textbox [active] [ref=e638]: NN012202127763
+      - generic: Search Policy Number
+    - generic [ref=e639]:
+      - button "search Search" [ref=e641] [cursor=pointer]:
+        - img "search" [ref=e643]:
+          - img [ref=e644]
+        - generic [ref=e646]: Search
+      - button "Reset" [ref=e648] [cursor=pointer]:
+        - generic [ref=e649]: Reset
+```

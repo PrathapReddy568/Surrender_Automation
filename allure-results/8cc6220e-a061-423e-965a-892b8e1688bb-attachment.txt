@@ -1,0 +1,8 @@
+Searching: Payments
+Matched Row: { TestName: 'Payments', Execute: 'Yes' }
+Result = true
+Final Status-BatchID Generation: Failed
+Final Status-EFT File Generation: Failed
+Reverse Feed File Uploaded
+Final Status-HDFC reverse feed upload: Failed
+Final Status-Payment reversal entries for all payouts: Completed

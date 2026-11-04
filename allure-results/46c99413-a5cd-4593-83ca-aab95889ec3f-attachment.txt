@@ -1,0 +1,8 @@
+Searching: Payments
+Matched Row: { TestName: 'Payments', Execute: 'Yes' }
+Result = true
+Screenshot captured for BatchID Generation with status Failed and Saved at ./Screenshots/PaymentProcess
+Screenshot captured for EFT File Generation with status Failed and Saved at ./Screenshots/PaymentProcess
+Reverse Feed File Uploaded
+Screenshot captured for HDFC reverse feed upload with status Failed and Saved at ./Screenshots/PaymentProcess
+Screenshot captured for Payment reversal entries for all payouts with status Completed and Saved at ./Screenshots/PaymentProcess

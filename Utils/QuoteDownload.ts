@@ -1,6 +1,8 @@
 import { Page, Locator, Response } from "@playwright/test";
 import fs from "fs";
 import { Config } from "../Config/Config";
+import { ExcelWriter } from "./ExcelWriteProposal-Traditional";
+import path from "path";
 
 export class Surrender_Download {
 
@@ -25,7 +27,10 @@ return "Quote Download selected as 'NO' ";
             const AltDismiss = page.locator("//button[@class='Toastify__close-button Toastify__close-button--light']")
             await ValidationMsg.waitFor({state: "visible",timeout: 60000});
             const msg = await ValidationMsg.textContent();
-            console.log(`UnableToDownload_${value}_${PolicyNo}_Error Message: ${msg}`);
+            console.log(`Unable To Download_${value}_${PolicyNo}_Error Message: ${msg}`);
+            ExcelWriter.SurrnederWrite(Config.PROCESSED_EXCEL_PATH,'Query',PolicyNo,msg);
+            await page.screenshot({path: path.join(Config.quote_SCREENSHOT_PATH, `${value}_${PolicyNo}.png`)});
+            console.log(`Screenshot saved in '${Config.quote_SCREENSHOT_PATH}' folder for ${value}_${PolicyNo}`);
             await AltDismiss.click();
             return `Download Failed - ${msg}`;
             
@@ -33,8 +38,11 @@ return "Quote Download selected as 'NO' ";
     
         const response = await responsePromise;
         const pdfBase64 = await response.text();
-        fs.writeFileSync(`${Config.DOWNLOAD_PATH}/${PolicyNo}_${value}.pdf`,Buffer.from(pdfBase64, "base64"));
-        console.log(`${value}-${PolicyNo} Saved to:`, Config.DOWNLOAD_PATH);
+        fs.writeFileSync(`${Config.Quote_Download_Path}/${PolicyNo}_${value}.pdf`,Buffer.from(pdfBase64, "base64"));
+        const msg = `Quote Downloaded for ${PolicyNo}`;
+        console.log(msg);    
+        ExcelWriter.SurrnederWrite(Config.PROCESSED_EXCEL_PATH,'Query',PolicyNo,msg);
+        console.log(`Quote Saved to '${Config.Quote_Download_Path}' ${PolicyNo}`);
         return 'Quote Downloaded'
 
         }

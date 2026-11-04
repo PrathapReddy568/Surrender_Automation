@@ -1,7 +1,7 @@
-import{test,expect,} from '@playwright/test'
-import { Query } from '../Pages-Query/Query'
-import { Config } from '../Config/Config'
-import { ExcelUtils } from '../Utils/ExcelUtils'
+import{test,expect,}    from '@playwright/test'
+import { Query }        from '../Pages-Query/Query'
+import { Config }       from '../Config/Config'
+import { ExcelUtils }   from '../Utils/ExcelUtils'
 
 const filepath = Config.EXCEL_PATH
 const sheetname = 'Query'

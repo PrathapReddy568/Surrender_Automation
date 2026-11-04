@@ -1,0 +1,10 @@
+Searching: Aversion
+Matched Row: { TestName: 'Aversion', Execute: 'Yes' }
+Result = true
+Aversion User logged in
+Unable To Download_Surrender Quotation_NN012304085577_Error Message: Problem Occured while Processing
+Screenshot saved in './Screenshots/Quote' folder for Surrender Quotation_NN012304085577
+Aversion Completed for NN012304085577 & Data Saved to : ./Reports/SurrenderProcessed.xlsx
+Quote Downloaded for NP012304099896
+Quote Saved to './download/Quote' NP012304099896
+Aversion Completed for NP012304099896 & Data Saved to : ./Reports/SurrenderProcessed.xlsx

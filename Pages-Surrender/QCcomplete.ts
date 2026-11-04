@@ -1,54 +1,58 @@
-import{Page,expect} from '@playwright/test'
-import { ExcelWriter } from '../Utils/ExcelWriteProposal';
-import path from 'node:path';
-import { Config } from '../Config/Config';
+import{Page,expect}         from '@playwright/test';
+import { ExcelWriter }      from '../Utils/ExcelWriteProposal';
+import path                 from 'node:path';
+import { Config }           from '../Config/Config';
 export class QCcomplete{
     page: Page;
-    Uname: import("playwright-core").Locator;
-    Password: import("playwright-core").Locator;
-    LoginBtn: import("playwright-core").Locator;
-    menu: import("playwright-core").Locator;
-    Transactions: import("playwright-core").Locator;
+    Uname:          import("playwright-core").Locator;
+    Password:       import("playwright-core").Locator;
+    LoginBtn:       import("playwright-core").Locator;
+    menu:           import("playwright-core").Locator;
+    Transactions:   import("playwright-core").Locator;
     PolicyServices: import("playwright-core").Locator;
-    Payouts: import("playwright-core").Locator;
-    SurrenderProcess: import("playwright-core").Locator;
-    PolicySearch: import("playwright-core").Locator;
-    PolicySearch1: import("playwright-core").Locator;
-    SearchBtn: import("playwright-core").Locator;
-    viewIcon: import("playwright-core").Locator;
-    View: import("playwright-core").Locator;
-    DORemarks: import("playwright-core").Locator;
-    DORemarks1: import("playwright-core").Locator;
-    QCcomplete: import("playwright-core").Locator;
-    QCcomplete1: import("playwright-core").Locator;
-    NoDataFound: import("playwright-core").Locator;
-    SelectMonth: import("playwright-core").Locator;
-    Searchmonth: import("playwright-core").Locator;
+    Payouts:        import("playwright-core").Locator;
+    SurrenderProcess:import("playwright-core").Locator;
+    PolicySearch:   import("playwright-core").Locator;
+    PolicySearch1:  import("playwright-core").Locator;
+    SearchBtn:      import("playwright-core").Locator;
+    viewIcon:       import("playwright-core").Locator;
+    View:           import("playwright-core").Locator;
+    DORemarks:      import("playwright-core").Locator;
+    DORemarks1:     import("playwright-core").Locator;
+    QCcomplete:     import("playwright-core").Locator;
+    QCcomplete1:    import("playwright-core").Locator;
+    NoDataFound:    import("playwright-core").Locator;
+    SelectMonth:    import("playwright-core").Locator;
+    Searchmonth:    import("playwright-core").Locator;
+    alert: import("playwright-core").Locator;
+    alertmsg: import("playwright-core").Locator;
+    dismissAlert: import("playwright-core").Locator;
 
     constructor(page:Page){
         this.page=page;
-        this.Uname = this.page.locator('#customInputUsername');
-        this.Password = this.page.locator('#customInputPassword');
-        this.LoginBtn = this.page.locator('#login');
-          this.menu = page.locator("button:has(.anticon-menu)").first();
-        this.Transactions = page.getByRole('link',{name:'TRANSACTIONS'})
-        this.PolicyServices = page.getByRole('link',{name:'POLICY SERVICES'})
-        this.Payouts = page.getByRole('link',{name:'PAYOUTS'}).nth(0)
+        this.Uname =            page.locator('#customInputUsername');
+        this.Password =         page.locator('#customInputPassword');
+        this.LoginBtn =         page.locator('#login');
+        this.menu =             page.locator("button:has(.anticon-menu)").first();
+        this.Transactions =     page.getByRole('link',{name:'TRANSACTIONS'})
+        this.PolicyServices =   page.getByRole('link',{name:'POLICY SERVICES'})
+        this.Payouts =          page.getByRole('link',{name:'PAYOUTS'}).nth(0)
         this.SurrenderProcess = page.getByRole('link',{name:'SURRENDER DISCONTINUANCE REQUEST'})
-        this.PolicySearch = page.locator('th',{hasText:'Policy Number'}).locator('span.ant-dropdown-trigger.ant-table-filter-trigger')
-        this.PolicySearch1 = page.locator("//input[@class='ant-input css-1m63z2v ant-input-outlined']")
-        this.SearchBtn = page.locator("//button[@class='ant-btn css-1m63z2v ant-btn-default ant-btn-color-default ant-btn-variant-outlined custom-antd-button undefined']").nth(0);
-        this.NoDataFound = page.locator("//div[@class='ant-empty-description']");
-        this.viewIcon = page.locator("//span[@class='anticon anticon-eye mx-4']");
-        this.View = page.locator('tr').locator('td').filter({has:this.viewIcon})
-        this.DORemarks = page.getByText('DO Remarks',{exact:true});
-        this.DORemarks1 = page.locator('.ant-input.css-1m63z2v.ant-input-outlined').nth(1);
-        this.QCcomplete = page.getByText('QC Completed',{exact:true});
-        this.QCcomplete1 = page.locator('button').filter({hasText:'Yes'});
-        this.SelectMonth = page.locator('.ant-picker-input').locator('input')
-        this.Searchmonth = page.locator('.ant-btn.css-1m63z2v.ant-btn-round.ant-btn-default.ant-btn-color-default.ant-btn-variant-outlined.custom-antd-button.undefined').nth(0)
-        
-        
+        this.PolicySearch =     page.locator('th',{hasText:'Policy Number'}).locator('span.ant-dropdown-trigger.ant-table-filter-trigger')
+        this.PolicySearch1 =    page.locator('div.float-label').filter({ hasText: 'Search Policy Number' }).locator('input');
+        this.SearchBtn =        page.getByRole('button', { name: 'Search' }).nth(8);
+        this.NoDataFound =      page.locator("//div[@class='ant-empty-description']");
+        this.viewIcon =         page.locator("//span[@class='anticon anticon-eye mx-4']");
+        this.View =             page.locator('tr').locator('td').filter({has:this.viewIcon})
+        this.DORemarks =        page.getByText('DO Remarks',{exact:true});
+        this.DORemarks1 =       page.locator('div.float-label').filter({ hasText: 'Remarks' }).locator('textarea');
+        this.QCcomplete =       page.getByText('QC Completed',{exact:true});
+        this.QCcomplete1 =      page.locator('button').filter({hasText:'Yes'});
+        this.SelectMonth =      page.locator('.ant-picker-input').locator('input')
+        this.Searchmonth =      page.locator("button").filter({ hasText: "Search" });
+        this.alert =            page.locator("//div[@role='alert']")
+        this.alertmsg =         page.locator("//div[@class='Toastify__toast-body']");
+        this.dismissAlert =     page.locator("//button[@class='Toastify__close-button Toastify__close-button--light']")
     }
 async Login(UserName:any,Password:any){
     await this.page.goto(Config.BASE_URL);
@@ -63,8 +67,7 @@ async Login(UserName:any,Password:any){
     await this.Payouts.click();
     await this.SurrenderProcess.click();
     await this.page.waitForLoadState('networkidle');
-    console.log("QC Logged in")
-    
+    console.log("QC Logged in");
 }
 
 async QCprocess(PolicyNo:any,DORemarks:any,SelectMonth:any){
@@ -73,6 +76,7 @@ async QCprocess(PolicyNo:any,DORemarks:any,SelectMonth:any){
     await this.Searchmonth.click();
     await this.page.waitForTimeout(10000);
     await this.Searchmonth.click();
+    await this.page.waitForTimeout(5000);
     await this.page.waitForLoadState('networkidle');
         const NoData1 = await this.NoDataFound.isVisible();
     if(NoData1){
@@ -102,19 +106,24 @@ async QCprocess(PolicyNo:any,DORemarks:any,SelectMonth:any){
     await this.QCcomplete.click();
     await this.page.screenshot({path: path.join(Config.QC_SCREENSHOT_PATH,`${PolicyNo}.png`)});
     console.log("Screenshot shot saved to:",Config.QC_SCREENSHOT_PATH );
-    try{
     await this.QCcomplete1.click();
-    await this.page.waitForLoadState('networkidle');
-    await this.page.waitForTimeout(3000);
-    const Data = "QC Completed"
-    ExcelWriter.SurrnederWrite(Config.PROCESSED_EXCEL_PATH,'QCeligible',PolicyNo,Data,Data);
+    const Validations =  await this.alert.isVisible();
+    if(Validations){
+            const alrMsg = await this.alertmsg.innerText();
+            console.log(alrMsg);
+            if(!alrMsg?.includes('Request saved successfully')){
+                ExcelWriter.SurrnederWrite(Config.PROCESSED_EXCEL_PATH,'QCeligible',PolicyNo,alrMsg,alrMsg);
+                await this.page.screenshot({path: path.join(Config.QC_SCREENSHOT_PATH,`${PolicyNo}.png`)});
+                console.log("Screenshot shot saved to:",Config.QC_SCREENSHOT_PATH );
+                await this.dismissAlert.click();
+                console.log(`QC not Completed for ${PolicyNo} & Data Saved to :`,Config.PROCESSED_EXCEL_PATH);  
+                return;
+            }else{
+                const Data = "QC Completed"
+ExcelWriter.SurrnederWrite(Config.PROCESSED_EXCEL_PATH,'QCeligible',PolicyNo,Data,Data);
     console.log(`QC Completed for ${PolicyNo} & Data Saved to :`,Config.PROCESSED_EXCEL_PATH);    
-    }catch(error){
-        const Data = "QC not Completed"
-        ExcelWriter.SurrnederWrite(Config.PROCESSED_EXCEL_PATH,'QCeligible',PolicyNo,Data,Data);
-        console.log(`QC not Completed for ${PolicyNo} & Data Saved to :`,Config.PROCESSED_EXCEL_PATH);  
-    }
     }
     
+    
 }
-}
+}}}

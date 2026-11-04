@@ -1,0 +1,328 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e7]:
+      - banner [ref=e9]:
+        - generic [ref=e10]:
+          - generic [ref=e11]:
+            - button "menu" [ref=e13] [cursor=pointer]:
+              - img "menu" [ref=e15]:
+                - img [ref=e16]
+            - img "img" [ref=e19]
+          - generic [ref=e20]:
+            - paragraph [ref=e21]:
+              - img "Location" [ref=e22]
+              - generic [ref=e23]: Secunderabad-DO
+            - link "HomeIcon" [ref=e24] [cursor=pointer]:
+              - /url: /ServiceExcellence/home
+              - img "HomeIcon" [ref=e25]
+            - link "NotificationIcon" [ref=e26] [cursor=pointer]:
+              - /url: "#"
+              - img "NotificationIcon" [ref=e27]
+            - link "UserIcon Hi BUSABOINA MANASA down" [ref=e32] [cursor=pointer]:
+              - /url: "#"
+              - img "UserIcon" [ref=e33]
+              - paragraph [ref=e35]: Hi BUSABOINA MANASA
+              - img "down" [ref=e36]:
+                - img [ref=e37]
+      - main [ref=e39]:
+        - generic [ref=e42]:
+          - generic [ref=e44]:
+            - generic [ref=e45]: Surrender Tracker
+            - img [ref=e48] [cursor=pointer]
+          - generic [ref=e50]:
+            - generic [ref=e51]:
+              - generic [ref=e55]:
+                - textbox [disabled] [ref=e57]: LN101609010723
+                - generic: Search By
+              - generic [ref=e58]:
+                - button "file-text Omini Documents" [ref=e61] [cursor=pointer]:
+                  - img "file-text" [ref=e63]:
+                    - img [ref=e64]
+                  - generic [ref=e66]: Omini Documents
+                - button "history Remarks History" [ref=e69] [cursor=pointer]:
+                  - img "history" [ref=e71]:
+                    - img [ref=e72]
+                  - generic [ref=e74]: Remarks History
+            - generic [ref=e75]:
+              - generic [ref=e77]:
+                - generic [ref=e78]:
+                  - generic [ref=e79]:
+                    - paragraph [ref=e80]:
+                      - generic [ref=e81]: Customer Id
+                      - generic [ref=e82]: ":"
+                      - generic [ref=e83]: V001026402
+                    - paragraph [ref=e84]:
+                      - generic [ref=e85]: Customer Name
+                      - generic [ref=e86]: ":"
+                      - generic [ref=e87]: VIMALA KUMARI IPPILI
+                  - generic [ref=e88]:
+                    - paragraph [ref=e89]:
+                      - generic [ref=e90]: Policy No
+                      - generic [ref=e91]: ":"
+                      - generic [ref=e92]: LN101609010723
+                    - paragraph [ref=e93]:
+                      - generic [ref=e94]: Plan Name
+                      - generic [ref=e95]: ":"
+                      - generic [ref=e96]: SHRIRAM FORTUNE BUILDER INSURANCE PLAN 128L038V02
+                - generic [ref=e97]:
+                  - paragraph [ref=e98]:
+                    - generic [ref=e99]: Proposer Name
+                    - generic [ref=e100]: ":"
+                    - generic [ref=e101]: "-"
+                  - paragraph [ref=e102]:
+                    - generic [ref=e103]: Assignee Name
+                    - generic [ref=e104]: ":"
+                    - generic [ref=e105]: "-"
+                  - paragraph [ref=e106]:
+                    - generic [ref=e107]: Mobile No.
+                    - generic [ref=e108]: ":"
+                    - generic [ref=e109]: +91 1111111111
+                  - paragraph [ref=e110]:
+                    - generic [ref=e111]: Life Type
+                    - generic [ref=e112]: ":"
+                    - generic [ref=e113]: Own Life
+                  - paragraph [ref=e114]:
+                    - generic [ref=e115]: Divisional Office
+                    - generic [ref=e116]: ":"
+                    - generic [ref=e117]: SECUNDERABAD DO
+                  - paragraph [ref=e118]:
+                    - generic [ref=e119]: Mobile No. Verified
+                    - generic [ref=e120]: ":"
+                    - generic [ref=e121]: "--"
+                  - paragraph [ref=e122]:
+                    - generic [ref=e123]: D.O.C
+                    - generic [ref=e124]: ":"
+                    - generic [ref=e125]: 27-09-2016
+                  - paragraph [ref=e126]:
+                    - generic [ref=e127]: F.U.P
+                    - generic [ref=e128]: ":"
+                    - generic [ref=e129]: 27-10-2016
+                  - paragraph [ref=e130]:
+                    - generic [ref=e131]: Email ID
+                    - generic [ref=e132]: ":"
+                    - generic [ref=e133]: "-"
+                  - paragraph [ref=e134]:
+                    - generic [ref=e135]: Sum Assured
+                    - generic [ref=e136]: ":"
+                    - generic [ref=e137]: "45000"
+                  - paragraph [ref=e138]:
+                    - generic [ref=e139]: Policy Term
+                    - generic [ref=e140]: ":"
+                    - generic [ref=e141]: "10"
+                  - paragraph [ref=e142]:
+                    - generic [ref=e143]: Email ID Verified
+                    - generic [ref=e144]: ":"
+                    - generic [ref=e145]: "-"
+                  - paragraph [ref=e146]:
+                    - generic [ref=e147]: Premium / Payment Term
+                    - generic [ref=e148]: ":"
+                    - generic [ref=e149]: "1"
+                  - paragraph [ref=e150]:
+                    - generic [ref=e151]: Premium Mode
+                    - generic [ref=e152]: ":"
+                    - generic [ref=e153]: Single
+                  - paragraph [ref=e154]:
+                    - generic [ref=e155]: Installment Premium
+                    - generic [ref=e156]: ":"
+                    - generic [ref=e157]: "30000"
+                  - paragraph [ref=e158]:
+                    - generic [ref=e159]: Basic Premium
+                    - generic [ref=e160]: ":"
+                    - generic [ref=e161]: "30000"
+                  - paragraph [ref=e162]:
+                    - generic [ref=e163]: Annual Premium
+                    - generic [ref=e164]: ":"
+                    - generic [ref=e165]: "-"
+                  - paragraph [ref=e166]:
+                    - generic [ref=e167]: Rider Premium
+                    - generic [ref=e168]: ":"
+                    - generic [ref=e169]: "-"
+                  - paragraph [ref=e170]:
+                    - generic [ref=e171]: Policy Status
+                    - generic [ref=e172]: ":"
+                    - generic [ref=e173]: InForce
+                  - paragraph [ref=e174]:
+                    - generic [ref=e175]: Policy Sub Status
+                    - generic [ref=e176]: ":"
+                    - generic [ref=e177]: Inforce
+                  - paragraph [ref=e178]:
+                    - generic [ref=e179]: Customer Nationality
+                    - generic [ref=e180]: ":"
+                    - generic [ref=e181]: Indian
+                  - paragraph [ref=e182]:
+                    - generic [ref=e183]: Plan Option
+                    - generic [ref=e184]: ":"
+                    - generic [ref=e185]: Ulip
+                  - paragraph [ref=e186]:
+                    - generic [ref=e187]: Risk Category
+                    - generic [ref=e188]: ":"
+                    - generic [ref=e189]: "-"
+                  - paragraph [ref=e190]:
+                    - generic [ref=e191]: KYC Valid Till
+                    - generic [ref=e192]: ":"
+                    - generic [ref=e193]: "-"
+                  - paragraph [ref=e194]:
+                    - generic [ref=e195]: Policy Classification
+                    - generic [ref=e196]: ":"
+                    - generic [ref=e197]: Non-Individual
+              - generic [ref=e198]:
+                - button "down Request Details" [ref=e202] [cursor=pointer]:
+                  - img "down" [ref=e204]:
+                    - img [ref=e205]
+                  - generic [ref=e207]: Request Details
+                - button "down Beneficiary Details" [ref=e211] [cursor=pointer]:
+                  - img "down" [ref=e213]:
+                    - img [ref=e214]
+                  - generic [ref=e216]: Beneficiary Details
+                - button "down Surrender Value" [ref=e220] [cursor=pointer]:
+                  - img "down" [ref=e222]:
+                    - img [ref=e223]
+                  - generic [ref=e225]: Surrender Value
+                - button "down Downloads" [ref=e229] [cursor=pointer]:
+                  - img "down" [ref=e231]:
+                    - img [ref=e232]
+                  - generic [ref=e234]: Downloads
+                - button "down Requirement" [ref=e238] [cursor=pointer]:
+                  - img "down" [ref=e240]:
+                    - img [ref=e241]
+                  - generic [ref=e243]: Requirement
+                - button "down Policy Remarks" [ref=e247] [cursor=pointer]:
+                  - img "down" [ref=e249]:
+                    - img [ref=e250]
+                  - generic [ref=e252]: Policy Remarks
+                - generic [ref=e255]:
+                  - button "up DO Remarks" [expanded] [ref=e256] [cursor=pointer]:
+                    - img "up" [ref=e258]:
+                      - img [ref=e259]
+                    - generic [ref=e261]: DO Remarks
+                  - generic [ref=e266]:
+                    - textbox [ref=e268]: test
+                    - generic: Remarks
+              - generic [ref=e269]:
+                - button "save Save" [ref=e272] [cursor=pointer]:
+                  - img "save" [ref=e274]:
+                    - img [ref=e275]
+                  - generic [ref=e277]: Save
+                - button "user Refer To HO" [ref=e280] [cursor=pointer]:
+                  - img "user" [ref=e282]:
+                    - img [ref=e283]
+                  - generic [ref=e285]: Refer To HO
+                - button "check-circle QC Completed" [ref=e288] [cursor=pointer]:
+                  - img "check-circle" [ref=e290]:
+                    - img [ref=e291]
+                  - generic [ref=e294]: QC Completed
+                - button "Reject Icon Reject" [ref=e297] [cursor=pointer]:
+                  - img "Reject Icon" [ref=e299]
+                  - generic [ref=e300]: Reject
+                - button "close-circle Close" [ref=e303] [cursor=pointer]:
+                  - img "close-circle" [ref=e305]:
+                    - img [ref=e306]
+                  - generic [ref=e308]: Close
+    - generic [ref=e310]:
+      - alert [ref=e311]:
+        - img [ref=e313]
+        - generic [ref=e315]: Same user can't process QC completion
+      - button "close" [ref=e316] [cursor=pointer]:
+        - img [ref=e317]
+  - generic [ref=e321]:
+    - dialog "Ready to Complete QC":
+      - generic [ref=e322]:
+        - generic [ref=e324]: Ready to Complete QC
+        - generic [ref=e325]:
+          - generic [ref=e326]:
+            - text: Entered Beneficiary Details
+            - separator [ref=e327]
+            - generic [ref=e328]:
+              - generic [ref=e329]:
+                - generic [ref=e330]: Beneficiary Type
+                - paragraph [ref=e331]: Life Assured
+              - generic [ref=e332]:
+                - generic [ref=e333]: Beneficiary Name
+                - paragraph [ref=e334]: VIMALA KUMARI IPPILI
+              - generic [ref=e335]:
+                - generic [ref=e336]: Residential Status
+                - paragraph [ref=e337]: Indian
+              - generic [ref=e338]:
+                - generic [ref=e339]: Payment Mode
+                - paragraph [ref=e340]: EFT
+              - generic [ref=e341]:
+                - generic [ref=e342]: Confirmation Mobile No.
+                - paragraph [ref=e343]: "8436346346"
+          - table [ref=e353]:
+            - rowgroup [ref=e354]:
+              - row "more Account Number search Bank Name search IFSC Code search Account Type search NRI search UPI Details search Penny Drop Status" [ref=e355]:
+                - columnheader "more Account Number search" [ref=e356]:
+                  - generic [ref=e357]:
+                    - generic [ref=e359]:
+                      - img "more" [ref=e360] [cursor=pointer]:
+                        - img [ref=e361]
+                      - text: Account Number
+                    - button "search" [ref=e363] [cursor=pointer]:
+                      - img "search" [ref=e364]:
+                        - img [ref=e365]
+                - columnheader "Bank Name search" [ref=e367]:
+                  - generic [ref=e368]:
+                    - generic [ref=e369]: Bank Name
+                    - button "search" [ref=e370] [cursor=pointer]:
+                      - img "search" [ref=e371]:
+                        - img [ref=e372]
+                - columnheader "IFSC Code search" [ref=e374]:
+                  - generic [ref=e375]:
+                    - generic [ref=e376]: IFSC Code
+                    - button "search" [ref=e377] [cursor=pointer]:
+                      - img "search" [ref=e378]:
+                        - img [ref=e379]
+                - columnheader "Account Type search" [ref=e381]:
+                  - generic [ref=e382]:
+                    - generic [ref=e383]: Account Type
+                    - button "search" [ref=e384] [cursor=pointer]:
+                      - img "search" [ref=e385]:
+                        - img [ref=e386]
+                - columnheader "NRI search" [ref=e388]:
+                  - generic [ref=e389]:
+                    - generic [ref=e390]: NRI
+                    - button "search" [ref=e391] [cursor=pointer]:
+                      - img "search" [ref=e392]:
+                        - img [ref=e393]
+                - columnheader "UPI Details search" [ref=e395]:
+                  - generic [ref=e396]:
+                    - generic [ref=e397]: UPI Details
+                    - button "search" [ref=e398] [cursor=pointer]:
+                      - img "search" [ref=e399]:
+                        - img [ref=e400]
+                - columnheader "Penny Drop Status" [ref=e402]
+            - rowgroup [ref=e403]:
+              - row "10846498883 STATE BANK OF INDIA SBIN0000952 Savings No No Yes" [ref=e404]:
+                - cell "10846498883" [ref=e405]:
+                  - generic [ref=e406]: "10846498883"
+                - cell "STATE BANK OF INDIA" [ref=e407]:
+                  - generic [ref=e408]: STATE BANK OF INDIA
+                - cell "SBIN0000952" [ref=e409]:
+                  - generic [ref=e410]: SBIN0000952
+                - cell "Savings" [ref=e411]:
+                  - generic [ref=e412]: Savings
+                - cell "No" [ref=e413]:
+                  - generic [ref=e414]: "No"
+                - cell "No" [ref=e415]:
+                  - generic [ref=e416]: "No"
+                - cell "Yes" [ref=e417]
+          - generic [ref=e418]:
+            - generic [ref=e419]:
+              - text: "Gross Amount Payable :"
+              - generic [ref=e420]: "44875.93"
+            - generic [ref=e421]:
+              - text: "Net Amount Payable :"
+              - generic [ref=e422]: "44875.4812407"
+        - generic [ref=e425]:
+          - button "check Yes" [active] [ref=e428] [cursor=pointer]:
+            - img "check" [ref=e430]:
+              - img [ref=e431]
+            - generic [ref=e433]: "Yes"
+          - button "close No" [ref=e436] [cursor=pointer]:
+            - img "close" [ref=e438]:
+              - img [ref=e439]
+            - generic [ref=e441]: "No"
+```

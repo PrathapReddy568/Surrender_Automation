@@ -1,0 +1,6 @@
+Searching: Aversion
+Matched Row: { TestName: 'Aversion', Execute: 'Yes' }
+Result = true
+Aversion User logged in
+Surrender Quotation-LN031000127028 Saved to: ./Download
+Aversion Completed for LN031000127028 & Data Saved to : ./Reports/SurrenderProcessed.xlsx

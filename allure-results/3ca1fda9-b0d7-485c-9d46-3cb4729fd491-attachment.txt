@@ -1,0 +1,40 @@
+Searching: Surrender
+Matched Row: { TestName: 'Surrender', Execute: 'Yes' }
+Result = true
+Logged in to DO user
+Entered Traditional loop in surrender tracker
+Captured the Request Details card
+Captured the Beneficiary Details card
+Cheque Payment mode selected
+Surrender policy data captured
+Surrender Benefit details captured
+GSV values captured to excel file
+SSV values captured to excel file
+{
+  Sno: 1,
+  CapturedOn: '10/8/2026, 10:38:53 pm',
+  PolicyNo: 'NP012304099896',
+  PlanName: 'SHRIRAM NEW SHRI LIFE PLAN V02',
+  Status: 'PaidUp',
+  DOC: '28-04-2023',
+  SurrenderDate: '10-08-2026',
+  DifferenceDays: '3 years, 3 months, 13 days',
+  FUP: '28-04-2026',
+  SA: '1290000',
+  PT: '15',
+  PPT: '15',
+  Frequency: 'Yearly',
+  Installment: '94867',
+  BasicPremium: '93383.1',
+  AnnualPremium: '-',
+  RiderPremium: '-',
+  GrossAmt: ' 161128.05',
+  NetAmt: ' 161128.05',
+  'Eligible Surrender Value': '161128.05',
+  Bonus1_Description: 'Vested Bonus',
+  'Bonus1_System Bonus': '131580',
+  'Bonus1_Actuarial Bonus': '0',
+  'Total Premium Paid': '280150.5'
+}
+all the values captured to ./Reports/Traditional/TRAD_DATA.xlsx
+Document uploaded

@@ -19,6 +19,8 @@ export const Config = {
     BASE_URL: process.env.BASE_URL!,
 
     DEPLOY_URL: process.env.DEPLOY_URL!,
+
+    ShriLife_URL: process.env.ShriLife_URL!,
     
     EXCEL_PATH: process.env.EXCEL_PATH!,
     
@@ -36,7 +38,11 @@ export const Config = {
 
     Finance_SCREENSHOT_PATH:process.env.Finance_SCREENSHOT_PATH!,
 
-    DOWNLOAD_PATH: process.env.DOWNLOAD_PATH!,
+    Payment_SCREENSHOT_PATH:process.env.Payment_SCREENSHOT_PATH!,
 
-    REPORT_PATH: process.env.REPORT_PATH!
+    quote_SCREENSHOT_PATH:process.env.quote_SCREENSHOT_PATH!,
+
+    Acc_Download_Path:process.env.Acc_Download_Path!,
+
+    Quote_Download_Path:process.env.Quote_Download_Path!,
 };

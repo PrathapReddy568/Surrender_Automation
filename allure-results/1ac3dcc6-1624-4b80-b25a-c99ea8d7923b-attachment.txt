@@ -1,0 +1,6 @@
+Searching: QCcomplete
+Matched Row: { TestName: 'Qccomplete', Execute: 'Yes' }
+Result = true
+QC Logged in
+Screenshot shot saved to: ./Screenshots/QC
+Same user can't process QC completion

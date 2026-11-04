@@ -1,0 +1,152 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - button "☰ Menu" [ref=e2] [cursor=pointer]:
+    - generic [ref=e3]: ☰
+    - generic [ref=e4]: Menu
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - heading "Operations Menu" [level=5] [ref=e8]
+        - button "×" [ref=e9] [cursor=pointer]
+      - paragraph [ref=e10]: Navigate across deployment and policy support tools.
+    - generic [ref=e11]:
+      - generic [ref=e12]: Workspace
+      - link "🏠 Dashboard Overview" [ref=e13] [cursor=pointer]:
+        - /url: /UAT_Deployment/Dashboard/Index
+        - generic [ref=e14]: 🏠
+        - generic [ref=e16]: Dashboard Overview
+      - link "📊 Channel and Plan Wise UserIDs" [ref=e17] [cursor=pointer]:
+        - /url: /UAT_Deployment/LoginIdReport/Index
+        - generic [ref=e18]: 📊
+        - generic [ref=e20]: Channel and Plan Wise UserIDs
+      - link "📱 Mobile No Update" [ref=e21] [cursor=pointer]:
+        - /url: /UAT_Deployment/MobileNoUpdate/Index
+        - generic [ref=e22]: 📱
+        - generic [ref=e24]: Mobile No Update
+      - link "🧾 Proposal Journey Tracker" [ref=e25] [cursor=pointer]:
+        - /url: /UAT_Deployment/Policy/Index
+        - generic [ref=e26]: 🧾
+        - generic [ref=e28]: Proposal Journey Tracker
+      - link "📑 Policy Dump" [ref=e29] [cursor=pointer]:
+        - /url: /UAT_Deployment/PolicyDump/Index
+        - generic [ref=e30]: 📑
+        - generic [ref=e32]: Policy Dump
+      - link "IS Instascan" [ref=e33] [cursor=pointer]:
+        - /url: /UAT_Deployment/Instascan
+        - generic [ref=e34]: IS
+        - generic [ref=e36]: Instascan
+      - link "👤 Customer Portal Users" [ref=e37] [cursor=pointer]:
+        - /url: /UAT_Deployment/CustomerPortalUsers/Index
+        - generic [ref=e38]: 👤
+        - generic [ref=e40]: Customer Portal Users
+      - link "💰 Payouts" [ref=e41] [cursor=pointer]:
+        - /url: /UAT_Deployment/Payouts/Index
+        - generic [ref=e42]: 💰
+        - generic [ref=e44]: Payouts
+      - link "CM Case Movement" [ref=e45] [cursor=pointer]:
+        - /url: /UAT_Deployment/CaseMovement/Index
+        - generic [ref=e46]: CM
+        - generic [ref=e48]: Case Movement
+      - link "📦 UNO Package" [ref=e49] [cursor=pointer]:
+        - /url: /UAT_Deployment/UNO/Index
+        - generic [ref=e50]: 📦
+        - generic [ref=e52]: UNO Package
+      - link "UL ULIP Process" [ref=e53] [cursor=pointer]:
+        - /url: /UAT_Deployment/UlipProcess/Index
+        - generic [ref=e54]: UL
+        - generic [ref=e56]: ULIP Process
+      - link "📋 CRM Request" [ref=e57] [cursor=pointer]:
+        - /url: /UAT_Deployment/CRMRequest/Index
+        - generic [ref=e58]: 📋
+        - generic [ref=e60]: CRM Request
+    - link "🚪 Logout End your current session" [ref=e63] [cursor=pointer]:
+      - /url: /UAT_Deployment/Account/Logout
+      - generic [ref=e64]: 🚪
+      - generic [ref=e65]:
+        - generic [ref=e66]: Logout
+        - generic [ref=e67]: End your current session
+  - generic [ref=e68]:
+    - generic [ref=e69]:
+      - heading "Payouts" [level=1] [ref=e74]
+      - generic [ref=e77]:
+        - generic [ref=e78]: Payout process completed successfully.
+        - generic [ref=e79]:
+          - generic [ref=e80]:
+            - generic [ref=e82]:
+              - generic [ref=e83]: DB Server
+              - combobox "DB Server" [ref=e84]:
+                - option "Select DB Server"
+                - option "10.6.3.61"
+                - option "10.6.3.62"
+                - option "10.6.3.63"
+                - option "10.6.2.144"
+                - option "10.6.2.175"
+                - option "10.6.2.244"
+                - option "10.6.2.151"
+                - option "10.6.2.20"
+                - option "10.6.2.227"
+                - option "10.6.2.3"
+                - option "10.6.3.64" [selected]
+                - option "10.6.2.167"
+                - option "10.6.3.65"
+            - generic [ref=e86]:
+              - generic [ref=e87]: Payout Option
+              - combobox "Payout Option" [ref=e88]:
+                - option "Select Payout Option"
+                - option "Maturity Basic"
+                - option "Survival Benefit"
+                - option "Bonus"
+                - option "Annuity Payouts"
+                - option "BatchID Generation"
+                - option "Payment entries for all payouts"
+                - option "Payment reversal entries for all payouts" [selected]
+                - option "SCB Reverse File Process"
+                - option "EFT File Generation"
+                - option "HDFC reverse feed upload"
+                - option "ECP-Due Generation V03"
+                - option "ECP-Due Generation V01 and V02"
+                - option "Periodic payments F & A movement overall job"
+            - generic [ref=e90]:
+              - generic [ref=e91]: Process Date
+              - textbox "Process Date" [ref=e92]
+          - button "Process Payout" [ref=e95] [cursor=pointer]
+        - generic [ref=e96]:
+          - generic [ref=e97]:
+            - heading "Execution Progress" [level=2] [ref=e98]
+            - generic [ref=e99]: Payout process completed successfully.
+          - generic [ref=e103]: 100%
+          - generic [ref=e104]:
+            - generic [ref=e105]:
+              - generic [ref=e106]: Run ID
+              - generic [ref=e107]: a8fc1629-b337-401b-b712-acc66d31254b
+            - generic [ref=e108]:
+              - generic [ref=e109]: Payout Option
+              - generic [ref=e110]: Payment reversal entries for all payouts
+            - generic [ref=e111]:
+              - generic [ref=e112]: DB Server
+              - generic [ref=e113]: 10.6.3.64\sql2022
+            - generic [ref=e114]:
+              - generic [ref=e115]: Status
+              - generic [ref=e117]: Completed
+          - table [ref=e119]:
+            - rowgroup [ref=e120]:
+              - row "Step Type Process Status Message Completed At" [ref=e121]:
+                - columnheader "Step" [ref=e122]
+                - columnheader "Type" [ref=e123]
+                - columnheader "Process" [ref=e124]
+                - columnheader "Status" [ref=e125]
+                - columnheader "Message" [ref=e126]
+                - columnheader "Completed At" [ref=e127]
+            - rowgroup [ref=e128]:
+              - row "1 SQLJob EXEC shrilife..USP_SL_EFTFILEGENERATION_REVACCENTRY Completed Completed 2026-08-04 21:56:17" [ref=e129]:
+                - cell "1" [ref=e130]
+                - cell "SQLJob" [ref=e131]
+                - cell "EXEC shrilife..USP_SL_EFTFILEGENERATION_REVACCENTRY" [ref=e132]
+                - cell "Completed" [ref=e133]:
+                  - generic [ref=e134]: Completed
+                - cell "Completed" [ref=e135]
+                - cell "2026-08-04 21:56:17" [ref=e136]
+    - separator [ref=e137]
+```

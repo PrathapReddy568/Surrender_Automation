@@ -1,0 +1,48 @@
+Searching: Surrender
+Matched Row: { TestName: 'Surrender', Execute: 'Yes' }
+Result = true
+Logged in to DO user
+Entered Traditional loop in surrender tracker
+Captured the Request Details card
+Captured the Beneficiary Details card
+Cheque Payment mode selected
+Surrender policy data captured
+Surrender Benefit details captured
+Surrender Bonus details captured
+SSV & GSV Hyperlink clicked & captured the Surrender Date & Difference Days
+GSV values captured to excel file
+SSV values captured to excel file
+{
+  Sno: 2,
+  CapturedOn: '10/8/2026, 10:56:00 pm',
+  PolicyNo: 'NN012304085577',
+  PlanName: 'Shriram Life Premier Assured Benefit V03',
+  Status: 'PaidUp',
+  DOC: '28-04-2023',
+  SurrenderDate: '10-08-2026',
+  DifferenceDays: '3 years, 3 months, 13 days',
+  FUP: '28-04-2026',
+  SA: '1000000',
+  PT: '20',
+  PPT: '10',
+  Frequency: 'Yearly',
+  Installment: '100000',
+  BasicPremium: '100000',
+  AnnualPremium: '100000',
+  RiderPremium: '-',
+  GrossAmt: ' 150000',
+  NetAmt: ' 150000',
+  'Eligible Surrender Value': '150000',
+  Bonus1_Description: 'No dataNo data',
+  'Total Premium Paid': '300000',
+  'Total Bonus': '0',
+  'GSV Factor': '50',
+  'Guaranteed Surrender Value': '150000',
+  'CVB Factor': '0',
+  'Cash Value Bonus': '0',
+  'PaidUp Sum Assured': '300000',
+  'SSV Factor': '0',
+  'SSV Value': '0'
+}
+all the values captured to ./Reports/Traditional/TRAD_DATA.xlsx
+Document uploaded
